@@ -309,12 +309,16 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
 .status{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
 .status.ok i{background:var(--great)} .status.warn i{background:var(--mixed)}
-.tray #openTools{margin-left:auto}
+.tacts{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-left:auto}
+.tbtn[aria-expanded="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tbtn .sm{display:none}
+@media (max-width:480px){
+  .tacts{width:100%;flex-wrap:nowrap;gap:6px}
+  .tacts .btn{flex:1 1 auto;justify-content:center;padding:7px 8px;font-size:12.5px;gap:5px}
+  .tbtn .ic{display:none} .tbtn .lg{display:none} .tbtn .sm{display:inline}
+}
 .thead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
 .thead h2{margin:0}
-.ttabs{display:inline-flex;margin-bottom:14px}
-.ttabs button{font-size:13.5px;padding:6px 12px}
-@media (max-width:480px){ .ttabs{display:flex;flex-wrap:nowrap} .ttabs button{flex:1;justify-content:center;padding:6px 8px} .ttabs button .ic{display:none} }
 .tpanel .dact:first-child{margin-top:0}
 .drawer{position:fixed;left:0;right:0;bottom:calc(var(--tray-h) + env(safe-area-inset-bottom,0px));z-index:19;max-height:68vh;overflow:auto;
   background:var(--card);border-top:1px solid var(--line);box-shadow:0 -12px 40px rgba(0,0,0,.18)}
@@ -419,7 +423,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
 
     <section class="tool" id="toolsEnd">
       <h2>Trip tools</h2>
-      <p class="sub">Distances between places, flight times and the Google Maps file. Open them any time with <b>Trip tools</b> at the bottom of the screen.</p>
+      <p class="sub">Distances between places, flight times and the Google Maps file. You can also open them any time from the bottom of the screen.</p>
       <div class="dact">
         <button class="btn" type="button" data-tools="dist"><span data-ic="route"></span>How far is it?</button>
         <button class="btn" type="button" data-tools="fly"><span data-ic="plane"></span>Flights</button>
@@ -456,12 +460,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
 
 <div class="drawer" id="toolsDrawer" hidden role="region" aria-label="Trip tools">
   <div class="drawer-in">
-    <div class="thead"><h2>Trip tools</h2><button class="btn" type="button" id="closeTools">Close</button></div>
-    <div class="seg ttabs" id="toolTabs" role="group" aria-label="Choose a tool">
-      <button type="button" data-tab="dist" aria-pressed="true"><span data-ic="route"></span>How far?</button>
-      <button type="button" data-tab="fly" aria-pressed="false"><span data-ic="plane"></span>Flights</button>
-      <button type="button" data-tab="gm" aria-pressed="false"><span data-ic="pin"></span>Google Maps</button>
-    </div>
+    <div class="thead"><h2 id="toolTitle">How far is it?</h2><button class="btn" type="button" id="closeTools">Close</button></div>
 
     <div class="tpanel" id="tp-dist">
       <p class="sub">Pick two places. The map draws the line and gives the usual way to travel.</p>
@@ -503,8 +502,12 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
       <div class="mtext"><span id="mText">10-day trip = 9 nights</span></div>
     </div>
     <span class="status" id="tStatus"><i></i><span>Picks save in this browser</span></span>
-    <button class="btn" type="button" id="openTools" aria-expanded="false" aria-controls="toolsDrawer"><span data-ic="route"></span>Trip tools</button>
-    <button class="btn primary" id="openDrawer" aria-expanded="false" aria-controls="drawer"></button>
+    <div class="tacts">
+      <button class="btn tbtn" type="button" data-tools="dist" aria-expanded="false" aria-controls="toolsDrawer"><span data-ic="route"></span>How far</button>
+      <button class="btn tbtn" type="button" data-tools="fly" aria-expanded="false" aria-controls="toolsDrawer"><span data-ic="plane"></span>Flights</button>
+      <button class="btn tbtn" type="button" data-tools="gm" aria-expanded="false" aria-controls="toolsDrawer"><span data-ic="pin"></span><span class="lg">Google Maps</span><span class="sm">Maps</span></button>
+      <button class="btn primary" id="openDrawer" aria-expanded="false" aria-controls="drawer"></button>
+    </div>
   </div>
 </div>
 
@@ -1544,22 +1547,27 @@ function renderDrawer(by, lo, hi){
 var drawer = $("#drawer"), openBtn = $("#openDrawer");
 function setDrawer(open){ if (open) setTools(false); drawer.hidden = !open; openBtn.setAttribute("aria-expanded", String(open)); if (!open){ $("#copyBox").hidden = true; $("#copyMsg").lastElementChild.textContent = ""; } }
 
-/* Trip tools panel: How far, Flights and Google Maps, one tab each. It opens from the bottom bar and from the card at the end of the list. */
-var toolsD = $("#toolsDrawer"), toolsBtn = $("#openTools");
+/* How far, Flights and Google Maps: one button each in the bottom bar, beside Review picks.
+   Each opens the same panel at its own tool; pressing the open tool's button again closes it.
+   The card at the end of the list opens the same panel. */
+var toolsD = $("#toolsDrawer"), toolTab = "dist";
+var TOOL_TITLE = { dist:"How far is it?", fly:"Main flights inside Vietnam", gm:"Open it in Google Maps" };
 $$("[data-ic]").forEach(function(s){ s.outerHTML = icon(s.getAttribute("data-ic")); });
-function showToolTab(t){
-  $$("#toolTabs [data-tab]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.dataset.tab === t)); });
-  ["dist", "fly", "gm"].forEach(function(id){ $("#tp-" + id).hidden = id !== t; });
-}
 function setTools(open, tab){
   if (open && !drawer.hidden) setDrawer(false);
-  if (tab) showToolTab(tab);
-  toolsD.hidden = !open; toolsBtn.setAttribute("aria-expanded", String(open));
+  if (tab){
+    toolTab = tab; $("#toolTitle").textContent = TOOL_TITLE[tab];
+    ["dist", "fly", "gm"].forEach(function(id){ $("#tp-" + id).hidden = id !== tab; });
+  }
+  toolsD.hidden = !open;
+  $$(".tacts [data-tools]").forEach(function(b){ b.setAttribute("aria-expanded", String(open && b.dataset.tools === toolTab)); });
 }
-toolsBtn.addEventListener("click", function(){ setTools(toolsD.hidden); });
 $("#closeTools").addEventListener("click", function(){ setTools(false); });
-$("#toolTabs").addEventListener("click", function(ev){ var b = ev.target.closest("[data-tab]"); if (b) showToolTab(b.dataset.tab); });
-document.addEventListener("click", function(ev){ var b = ev.target.closest && ev.target.closest("[data-tools]"); if (b) setTools(true, b.dataset.tools); });
+document.addEventListener("click", function(ev){
+  var b = ev.target.closest && ev.target.closest("[data-tools]"); if (!b) return;
+  var t = b.dataset.tools;
+  if (!toolsD.hidden && toolTab === t && b.closest(".tacts")) setTools(false); else setTools(true, t);
+});
 document.addEventListener("keydown", function(ev){ if (ev.key === "Escape" && !toolsD.hidden) setTools(false); });
 $("#dShow").addEventListener("click", function(){
   measureRun(true); setTools(false);
