@@ -25,7 +25,7 @@ function doPost(e) {
     const at = ids.indexOf(id);
     if (at >= 0) sh.getRange(at + 2, 1, 1, row.length).setValues([row]);
     else sh.appendRow(row);
-    return json_({ ok: true, people: readPeople_() });
+    return json_({ ok: true, you: pub_(id), people: readPeople_() });
   } finally {
     lock.releaseLock();
   }
@@ -37,7 +37,14 @@ function readPeople_() {
   if (last < 2) return [];
   return sh.getRange(2, 1, last - 1, 3).getValues()
     .filter(function (r) { return r[0]; })
-    .map(function (r) { return { id: String(r[0]), name: String(r[1]), items: String(r[2]).split(',').filter(String) }; });
+    .map(function (r) { return { id: pub_(String(r[0])), name: String(r[1]), items: String(r[2]).split(',').filter(String) }; });
+}
+
+// The Person ID column is each browser's private key: only that browser can change its row.
+// Visitors see only this public id, a short SHA-256 hash that cannot be turned back into the key.
+function pub_(id) {
+  return Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, id, Utilities.Charset.UTF_8)
+    .slice(0, 8).map(function (b) { return ('0' + (b & 255).toString(16)).slice(-2); }).join('');
 }
 
 // Text that starts with = + - @ would run as a formula in the sheet; store it as plain text.

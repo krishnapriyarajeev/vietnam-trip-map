@@ -1365,11 +1365,13 @@ function randId(){ var a = new Uint8Array(10); try { crypto.getRandomValues(a); 
   return Array.prototype.map.call(a, function(b){ return ("0" + b.toString(36)).slice(-2); }).join(""); }
 var myId = (function(){ var v = null; try { v = localStorage.getItem("vn-pick-map:id"); } catch (e){}
   if (!v || !/^[a-z0-9]{12,40}$/.test(v)){ v = randId(); try { localStorage.setItem("vn-pick-map:id", v); } catch (e){} } return v; })();
+// The sheet shows other people only a public id (a hash of their private id). The script tells us ours when we save.
+var myPub = (function(){ var v = null; try { v = localStorage.getItem("vn-pick-map:pub"); } catch (e){} return v && /^[a-f0-9]{16}$/.test(v) ? v : null; })();
 function askName(){ if (askedName || nameIn.value.trim()) return; askedName = true; setDrawer(true); nameIn.focus(); }
 function applyPeople(people){
   others = {}; sheetNames = {};
   (Array.isArray(people) ? people : []).forEach(function(pp){
-    if (!pp || !pp.id || pp.id === myId) return;
+    if (!pp || !pp.id || pp.id === myId || pp.id === myPub) return;
     others[pp.id] = new Set((Array.isArray(pp.items) ? pp.items : []).filter(function(x){ return EXP[x]; }));
     sheetNames[pp.id] = String(pp.name || "").slice(0, 40);
   });
@@ -1392,6 +1394,9 @@ function sheetFlush(){
     body: JSON.stringify({ id:myId, name:who, items:Array.from(mine), titles:titles.join(" | "), places:places.join(", ") }) })
   .then(function(r){ return r.json(); }).then(function(d){
     sheetSaving = false;
+    if (d && typeof d.you === "string" && /^[a-f0-9]{16}$/.test(d.you) && d.you !== myPub){
+      myPub = d.you; try { localStorage.setItem("vn-pick-map:pub", myPub); } catch (e){}
+    }
     if (d && d.ok){ applyPeople(d.people); setStatus("sheet"); } else setStatus("error");
     if (sheetDirty) sheetFlush();
   }).catch(function(){ sheetSaving = false; sheetDirty = true; setStatus("sheetoff"); });
