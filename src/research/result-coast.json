@@ -1,0 +1,800 @@
+{
+ "existing": [
+  {
+   "id": "nt-dive",
+   "status": "fix",
+   "issue": "Diving at the Hon Mun dive sites has been suspended since 27 Jun 2022. A 19 Nov 2026 provincial plan keeps limits on underwater tourism at Hon Mun. Some operators run limited, controlled dives and rules have changed several times. Title and text should not promise Hon Mun diving.",
+   "fix": {
+    "t": "Scuba and PADI courses, Nha Trang Bay",
+    "d": "Diving at Hon Mun is limited since 2022. Ask the school which sites are open. PADI courses take 3 to 4 days.",
+    "f": "check"
+   },
+   "loc_src": "pin kept: centre of OSM relation/6726645 'Hòn Mun' (12.16669,109.30494)",
+   "sources": [
+    "https://localvietnam.com/khanh-hoa/nha-trang/hon-mun-island/",
+    "https://travelto.ru/blog/snorkling-i-dayving-u-khonmuna-usloviya-ogranicheniya-i-alternativy/",
+    "https://saigoneer.com/saigon-environment/25617-scuba-diving-at-nha-trang-island-temporarily-banned-due-to-poor-coral-health"
+   ]
+  },
+  {
+   "id": "nt-snorkel",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "pin ok: 160 m from OSM way/147536067 'Hòn Tằm' (12.17479,109.24315), a standard island-hopping stop",
+   "sources": [
+    "https://localvietnam.com/khanh-hoa/nha-trang/hon-mun-island/",
+    "https://travelto.ru/blog/snorkling-i-dayving-u-khonmuna-usloviya-ogranicheniya-i-alternativy/"
+   ]
+  },
+  {
+   "id": "nt-vin",
+   "status": "ok",
+   "issue": "Adult ticket is 1,050,000 VND and includes the round-trip cable car (official price list, 2026). New rides opened in Feb 2026.",
+   "loc_src": "pin ok: OSM way/1353575545 'VinWonders' (12.21740,109.24122), same point",
+   "sources": [
+    "https://vinwonders.com/en/wonderpedia/news/vinwonders-nha-trang-ticket-price/",
+    "https://vinpearl.com/en/vinwonders-nha-trang-ticket-the-up-to-date-information",
+    "https://vinwonders.com/vi/wonderpedia/news/vinwonders-nha-trang-2026-sieu-pham-tai-xuat-dinh-cao-trai-nghiem-moi/"
+   ]
+  },
+  {
+   "id": "nt-bungee",
+   "status": "remove",
+   "issue": "No bungee jump in VinWonders' own ride lists. The Dec 2025 adventure-ride guide lists Vũ khúc trên mây, Chuyến phiêu lưu hầm mỏ, a 3-record zipline, Đường lượn nhớ đời and the Sky Wheel. The Feb 2026 new-ride list has no bungee either. The July 2025 'bungee' article is a generic recommendation with no ride name or location. Suggest dropping it, or replacing it with the zipline (tickets are not included in park entry; a combo with buggy costs 1,500,000 VND).",
+   "loc_src": "",
+   "sources": [
+    "https://vinwonders.com/vi/wonderpedia/news/tro-choi-mao-hiem-o-vinwonders-nha-trang/",
+    "https://vinwonders.com/vi/wonderpedia/news/vinwonders-nha-trang-2026-sieu-pham-tai-xuat-dinh-cao-trai-nghiem-moi/",
+    "https://vinwonders.com/vi/bai-viet-du-lich/nhay-bungee-o-nha-trang/"
+   ]
+  },
+  {
+   "id": "nt-mud",
+   "status": "fix",
+   "issue": "Pin was about 285 m from the mud bath site. Moved onto the OSM object. Thap Ba pools are open 07:00-17:30 and a shared mud bath costs from about 120,000 VND.",
+   "fix": {
+    "lat": 12.27044,
+    "lon": 109.17704
+   },
+   "loc_src": "OSM way/397966701 'Bùn khoáng Tháp Bà' (centre 12.27044,109.17704)",
+   "sources": [
+    "https://www.vietnamairlines.com/ch/en/plan-book/travel/travel-guide/mud-bath-in-nha-trang",
+    "https://www.aaa.com/tripcanvas/thing-to-do/thap-ba-mud-bath-experience-in-nha-trang-vietnam-74457P96"
+   ]
+  },
+  {
+   "id": "nt-ponagar",
+   "status": "ok",
+   "issue": "Still an active place of worship. Ticket 30,000 VND, open about 06:00 to 17:30 or 18:00.",
+   "loc_src": "pin ok: OSM way/146780347 'Tháp Po Nagar' (12.26528,109.19513)",
+   "sources": [
+    "https://www.vietnamtourism.com/en/po-nagar-cham-towers-nha-trang-history-visiting-guide",
+    "https://localvietnam.com/khanh-hoa/nha-trang/po-nagar-cham-towers/"
+   ]
+  },
+  {
+   "id": "nt-night",
+   "status": "fix",
+   "issue": "Text is fine, but the pin was empty. Added a representative pin at the night market near April 2 Square and the Trần Phú beach bars.",
+   "fix": {
+    "lat": 12.23965,
+    "lon": 109.19579
+   },
+   "loc_src": "OSM way/196749901 'Night market' (marketplace), centre 12.23965,109.19579; April 2 Square is 80 m away",
+   "sources": [
+    "https://crystalbay.com/68-10-most-beautiful-cafes-in-nha-trang-for-your-daily-dose-of-caffein-n60871.html",
+    "https://vinwonders.com/vi/wonderpedia/news/cafe-view-bien-nha-trang/",
+    "https://www.vietnamairlines.com/in/en/useful-information/travel-guide/check-in-nha-trang"
+   ]
+  },
+  {
+   "id": "dl-canyon",
+   "status": "ok",
+   "issue": "Tours run about 3 to 6 hours on the water. Full-day prices are roughly 1,050,000-1,836,000 VND. Rain from May to October raises the chance of cancellation after storms, so book with room to reschedule.",
+   "loc_src": "pin ok: OSM node/4502225092 'Thác Datanla' (11.90118,108.44884), same point",
+   "sources": [
+    "https://www.vietnamtourism.com/en/canyoning-in-da-lat-datanla-falls-prices-operators",
+    "https://vinpearl.com/en/da-lat-canyoning"
+   ]
+  },
+  {
+   "id": "dl-coaster",
+   "status": "fix",
+   "issue": "Pin was about 770 m from the OSM alpine coaster. Moved to OSM 'Alpine Coaster 1'. Tickets sell from about 210,000 VND on resellers.",
+   "fix": {
+    "lat": 11.90294,
+    "lon": 108.44997
+   },
+   "loc_src": "OSM node/12774624722 'Alpine Coaster 1' (11.90294,108.44997), inside the Datanla tourist area",
+   "sources": [
+    "https://www.tiqets.com/en/datanla-new-alpine-coaster-tickets-l276533/",
+    "https://traveloka.com/en-vn/activities/vietnam/product/datanla-alpine-coaster-in-da-lat-2001020533470",
+    "https://rcdb.com/18600.htm"
+   ]
+  },
+  {
+   "id": "dl-cafe",
+   "status": "fix",
+   "issue": "'Best cafe scene in Vietnam' is a claim no source supports. Reworded with a price fact. Pin left empty (a general activity).",
+   "fix": {
+    "d": "Hillside and pine-forest cafes with valley views. Drinks cost about 40,000-80,000 VND."
+   },
+   "loc_src": "",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602",
+    "https://www.vietnamairlines.com/at/en/useful-information/travel-guide/cafe-da-lat",
+    "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+   ]
+  },
+  {
+   "id": "dl-market",
+   "status": "ok",
+   "issue": "Night market stalls sell bánh tráng nướng and hot soy milk (sữa đậu nành).",
+   "loc_src": "pin ok: OSM node/1152317883 'Chợ Đà Lạt' (11.94352,108.43721). The night market (OSM way/407704132) is 190 m away.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/da-lat-food-scene-coffee-hot-pot-and-street-food",
+    "https://mia.vn/cam-nang-du-lich/bo-tui-ngay-dia-chi-10-quan-ban-banh-trang-nuong-ngon-xuat-sac-giua-long-da-lat-1283",
+    "https://dalat.app/en/blog/guides/da-lat-photography-spots-instagram-worthy-locations-guide"
+   ]
+  },
+  {
+   "id": "dl-jeep",
+   "status": "fix",
+   "issue": "The jeep does not reach the summit. It stops at Radar Hill viewpoint (about 15 min). The summit is a further 2.5 km trail. Jeep about 120,000 VND per person, or 720,000 VND for a private jeep of 6. Park entry 50,000 VND. Best in the dry season, Nov to Mar; the rainy season brings mud and cloud.",
+   "fix": {
+    "t": "Jeep and hike up Langbiang mountain",
+    "d": "Jeeps stop at Radar Hill viewpoint, about 15 min up. The summit is a 2.5 km walk beyond. Jeep about 120,000 VND each.",
+    "f": "check"
+   },
+   "loc_src": "pin ok: OSM node/2688028631 'Núi Lang Biang' peak (12.04726,108.44058), the end of the hike",
+   "sources": [
+    "https://www.vietnamtourism.com/en/lang-biang-mountain-near-da-lat-the-legend-hike-or-jeep-fees",
+    "https://www.klook.com/activity/43934-langbiang-da-lat/"
+   ]
+  },
+  {
+   "id": "dl-crazy",
+   "status": "ok",
+   "issue": "Adult ticket 80,000 VND (one 2026 guide still says 40,000), open about 08:30 to 18:30. It is a working guesthouse, so some rooms can be closed.",
+   "loc_src": "pin ok: OSM node/11359650522 'Crazy House' (11.93476,108.43093), 5 m away",
+   "sources": [
+    "https://nashaplaneta.net/vopros-otvet/7603-vopros-skolko-stoit-vhod-v-kreyzi-haus-v-dalate-i-kakoe-vremya-raboty-v-2026-godu_en",
+    "https://vinwonders.com/en/wonderpedia/news/dalat-crazy-house/"
+   ]
+  },
+  {
+   "id": "dl-farms",
+   "status": "fix",
+   "issue": "The pin sat exactly on the Dalat Flower Park (a city garden, now its own item). Moved to Vạn Thành, the main flower-growing area. Text updated with a useful fact.",
+   "fix": {
+    "d": "Vạn Thành is the main flower-growing area, with greenhouses and roses. Strawberry and coffee farms are nearby.",
+    "lat": 11.9493,
+    "lon": 108.40552
+   },
+   "loc_src": "OSM way/172307603 'Vạn Thành' (centre 11.94930,108.40552), the flower-village ward",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/top-vuon-hoa-da-lat-19402",
+    "https://vinwonders.com/en/wonderpedia/news/dalat-flower-gardens/"
+   ]
+  },
+  {
+   "id": "dl-bars",
+   "status": "fix",
+   "issue": "It is a maze-like bar with a rooftop garden (sign reads Maze Bar and Cafe), open about 08:30 to midnight. You must order a drink to go in. No source confirms live music, so the title no longer says it. Reviews from Feb 2025, Nov 2025 and Oct 2026 show it is open.",
+   "fix": {
+    "t": "100 Roofs maze bar",
+    "d": "A maze of tunnels and stairs with a rooftop garden. Open until midnight. You must order a drink to go in."
+   },
+   "loc_src": "pin ok: OSM node/4589456390 '100 Roofs Café', 57 Phan Bội Châu (11.94461,108.43756), same point",
+   "sources": [
+    "https://wanderlog.com/place/details/1461945",
+    "https://atlasobscura.com/places/100-roofs-cafe",
+    "https://www.trvlogue.com/en/da-lat-hidden-cafes"
+   ]
+  },
+  {
+   "id": "mn-dunes",
+   "status": "ok",
+   "issue": "Jeep tours of 4 to 4.5 hours cost about 550,000-700,000 VND for a 4-seater. ATV and sand sliding cost extra. Lotus blooms on the lake from June to August.",
+   "loc_src": "pin ok: OSM way/141722609 'Bàu Trắng' (11.06790,108.41692), 60 m away",
+   "sources": [
+    "https://vinwonders.com/en/wonderpedia/news/mui-ne-sand-dunes/",
+    "https://sg.trip.com/things-to-do/detail/94394791",
+    "https://vietnamspot.ru/en/blog/mui-ne-attractions"
+   ]
+  },
+  {
+   "id": "mn-red",
+   "status": "ok",
+   "issue": "Boards rent for about 10,000-20,000 VND. Best at about 05:00 or 16:00.",
+   "loc_src": "pin ok: OSM node/12696914359 'Đồi Cát Bay' (10.94888,108.29785), same point",
+   "sources": [
+    "https://vinwonders.com/en/wonderpedia/news/mui-ne-sand-dunes/",
+    "https://sg.trip.com/things-to-do/detail/94394791"
+   ]
+  },
+  {
+   "id": "mn-fairy",
+   "status": "fix",
+   "issue": "Pin was about 5.5 km too far west, on a hotel named 'suối tiên' in Hàm Tiến (OSM node/5087674521). The stream is on Huỳnh Thúc Kháng street near the Red Sand Dunes turn. Entry is about 15,000 VND (some listings say free). Best Nov to Mar; rain makes the banks slippery.",
+   "fix": {
+    "lat": 10.95201,
+    "lon": 108.2567
+   },
+   "loc_src": "OSM node/4210802590 'Fairy Stream' (tourism=attraction), 10.95201,108.25670; the stream is OSM way/125096203 'Suối Tiên'",
+   "sources": [
+    "https://www.vietnamtourism.com/en/fairy-stream-suoi-tien-in-mui-ne-the-complete-guide",
+    "https://vinwonders.com/en/wonderpedia/news/fairy-stream-mui-ne/"
+   ]
+  },
+  {
+   "id": "mn-fish",
+   "status": "fix",
+   "issue": "Pin is right. No source mentions basket boats. Sources describe colourful boats at the village entrance and a small morning market with fresh seafood. Reworded to match.",
+   "fix": {
+    "d": "Colourful boats at the village entrance and a small morning market for fresh seafood. Go at dawn."
+   },
+   "loc_src": "pin ok: OSM node/12698776242 'Làng Chài Mũi Né' (10.94098,108.27936), same point",
+   "sources": [
+    "https://vinwonders.com/en/wonderpedia/news/mui-ne-vietnam/",
+    "https://www.vietnam.travel/things-to-do/mui-ne-foodies-fantasy"
+   ]
+  },
+  {
+   "id": "mn-kite",
+   "status": "fix",
+   "issue": "Could not confirm the Nov to Apr season from any source I could open. One source says windsurfing is best Aug to Dec. Moved from 'off' to 'check' and reworded as advice to ask the school.",
+   "fix": {
+    "d": "Wind is usually best Nov to Apr. June and July are lighter, so ask the school about wind before you book.",
+    "f": "check"
+   },
+   "loc_src": "pin unchanged (representative point on Hàm Tiến beach, where the kite schools are)",
+   "sources": [
+    "https://vinwonders.com/en/wonderpedia/news/mui-ne-vietnam/"
+   ]
+  },
+  {
+   "id": "mn-food",
+   "status": "fix",
+   "issue": "Pin was empty. OSM shows the Bờ Kè seafood strip on Nguyễn Đình Chiểu in Hàm Tiến (about 5 km west of the fishing village). Pinned at 'Một Nắng Bờ kè'. Added the local dish, sun-dried squid.",
+   "fix": {
+    "d": "Pick live seafood and they cook it. Try mực một nắng (sun-dried squid) on the Bờ Kè strip in Hàm Tiến.",
+    "lat": 10.95501,
+    "lon": 108.2255
+   },
+   "loc_src": "OSM node/5355409322 'Một Nắng Bờ kè Mũi Né' (10.95501,108.22550); OSM node/5512213573 'Trung tâm Bờ Kè - Hàm Tiến' is 10 m away",
+   "sources": [
+    "https://www.vietnam.travel/things-to-do/mui-ne-foodies-fantasy",
+    "https://wanderlog.com/list/geoCategory/75709/restaurants",
+    "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-phan-thiet/"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "place": "nhatrang",
+   "id": "nt-seafest",
+   "t": "Nha Trang Sea Festival",
+   "d": "Beach festival with a street carnival, concerts and fireworks. 2026 edition: 17-19 Jul. 2027 dates are not out yet.",
+   "g": "festival night",
+   "try": "",
+   "jj": "check",
+   "when": "2025: 7-9 Jun. 2026: 17-19 Jul, with events 10 Jul to 10 Aug. 2027: not announced. Sources differ on yearly or every two years.",
+   "lat": 12.23932,
+   "lon": 109.1971,
+   "loc_src": "OSM way/232454003 'Quảng trường 2/4' (April 2 Square, main venue), 12.23932,109.19710",
+   "sources": [
+    "https://vietnamnews.vn/life-style/1784150/khanh-hoa-to-host-sea-festival-in-july.html",
+    "https://english.vtv.vn/news/khanh-hoa-sea-festival-2026-to-open-next-month-20260625083640528.htm",
+    "https://localvietnam.com/khanh-hoa/nha-trang/nha-trang-sea-festival/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "muine",
+   "id": "mn-cau-ngu",
+   "t": "Phan Thiet Whale (Cầu Ngư) Festival",
+   "d": "Fishermen's festival with a sea boat parade, lantern release and street food. 2026 ran 1-8 Aug. 2027 dates not out.",
+   "g": "festival culture",
+   "try": "",
+   "jj": "check",
+   "when": "Early August in 2023 (6-8 Aug) and 2026 (1-8 Aug, main parade 2 Aug). 2027 dates not announced; may fall in late July or August.",
+   "lat": 10.92319,
+   "lon": 108.10005,
+   "loc_src": "OSM way/541543831 'Vạn Thủy Tú' (temple, 231 Ngư Ông) where the ritual ends, 10.92319,108.10005. About 20 km from Mui Ne.",
+   "sources": [
+    "https://daibieunhandan.vn/le-hoi-cau-ngu-phan-thiet-nam-2026-bao-ton-va-phat-huy-di-san-van-hoa-ngu-dan-mien-bien-10423393.html",
+    "https://english.vov.vn/en/your-vietnam/preserving-coastal-cultural-identity-through-phan-thiets-whale-festival-post1320632.vov",
+    "https://tuoitre.vn/dac-sac-le-hoi-cau-ngu-o-phan-thiet-20230806152539186.htm"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-flowerfest",
+   "t": "Da Lat Flower Festival",
+   "d": "Big flower show with jazz and a street carnival, held in December every two years. 11th edition planned 19-31 Dec 2026.",
+   "g": "festival nature photo",
+   "try": "",
+   "jj": "off",
+   "when": "Held Dec 2022, Dec 2024 and Dec 2026 (flower spaces 18 Dec 2026 to 3 Jan 2027). The next one is likely Dec 2028, so not on a Jun-Jul 2027 trip.",
+   "lat": 11.93884,
+   "lon": 108.44501,
+   "loc_src": "OSM node/4426128791 'Quảng trường Lâm Viên' (main stage square), 11.93884,108.44501",
+   "sources": [
+    "https://baolamdong.vn/festival-hoa-da-lat-2026-khi-cao-nguyen-goi-mua-hoa-470226.html",
+    "https://en.wikipedia.org/wiki/Dalat_Flower_Festival",
+    "https://www.sggp.org.vn/khai-mac-festival-hoa-da-lat-2024-post771628.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-ponagar-fest",
+   "t": "Po Nagar (Tháp Bà) Festival",
+   "d": "Cham and Vietnamese festival at the towers, with robe changing, lantern release and folk shows. 26-29 Apr 2027.",
+   "g": "festival culture",
+   "try": "",
+   "jj": "off",
+   "when": "20th to 23rd day of lunar month 3, usually April or May. In 2027: 26 to 29 April. Expect crowds and closed areas.",
+   "lat": 12.26528,
+   "lon": 109.19513,
+   "loc_src": "OSM way/146780347 'Tháp Po Nagar' (12.26528,109.19513)",
+   "sources": [
+    "https://www.vietnamtourism.com/en/po-nagar-cham-towers-nha-trang-history-visiting-guide",
+    "https://localvietnam.com/khanh-hoa/nha-trang/po-nagar-cham-towers/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-tuimoto",
+   "t": "Túi Mơ To cafe",
+   "d": "Hillside cafe with a white daisy garden and a valley view that is best at night. Drinks about 45,000-70,000 VND.",
+   "g": "cafe photo chill",
+   "try": "Choco dừa (coconut chocolate), latte, cà phê Việt (Vietnamese coffee)",
+   "jj": "yes",
+   "when": "07:30-21:30 daily. Sunset to night is the best time for the valley lights.",
+   "lat": 11.94146,
+   "lon": 108.48433,
+   "loc_src": "No OSM object for the cafe. Address is Hẻm 31 Sào Nam (mia.vn, Vietnam Airlines). Pinned at the centre of OSM way/542725663 'Hẻm 31 Sào Nam', an alley about 480 m long, so within about 240 m of the cafe.",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602",
+    "https://www.vietnamairlines.com/at/en/useful-information/travel-guide/cafe-da-lat",
+    "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-binhminhoi",
+   "t": "Bình Minh Ơi, sunrise cafe",
+   "d": "Opens at 04:30 for sunrise and cloud views over the valley. White daisy garden. Drinks about 70,000-80,000 VND.",
+   "g": "cafe photo",
+   "try": "Cà phê (coffee) with bánh mì xíu mại (meatball baguette) for breakfast",
+   "jj": "yes",
+   "when": "04:30-22:00 daily. Opens early enough to be there before sunrise.",
+   "lat": 11.93696,
+   "lon": 108.46331,
+   "loc_src": "No OSM object. Address 89 Hoàng Hoa Thám. Interpolated between OSM address nodes no. 35 (node/11840639926) and no. 103 (node/12586556116) on the same street; accuracy about 100 m.",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-san-may-da-lat-21061",
+    "https://www.vietnamairlines.com/at/en/useful-information/travel-guide/cafe-da-lat",
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-lungchung",
+   "t": "Lưng Chừng, hillside cafe",
+   "d": "Open wooden cafe on a steep lane, with valley and coffee-bush views. Drinks about 50,000 VND.",
+   "g": "cafe photo chill",
+   "try": "Trà sen (lotus tea), cà phê Việt (Vietnamese coffee)",
+   "jj": "yes",
+   "when": "07:00-19:00 daily (2026 listing).",
+   "lat": null,
+   "lon": null,
+   "loc_src": "No OSM match. Address is Hẻm 31/8 đường 3/4; that alley has no OSM name or house numbers, so it cannot be placed within 300 m. Left null.",
+   "sources": [
+    "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view",
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-hoanghon",
+   "t": "Hoàng Hôn Chiều, pine sunset cafe",
+   "d": "Sunset and sunrise views over a pine forest at Trại Mát, about 9 km out. Drinks about 60,000-75,000 VND.",
+   "g": "cafe photo chill",
+   "try": "Cà phê (coffee), trà sữa (milk tea), bánh flan",
+   "jj": "yes",
+   "when": "05:00-20:00 daily.",
+   "lat": null,
+   "lon": null,
+   "loc_src": "No OSM match. Address is Dốc số 9, Trại Mát (a slope with no OSM name), so it cannot be placed within 300 m. Left null.",
+   "sources": [
+    "https://www.vietnamairlines.com/at/en/useful-information/travel-guide/cafe-da-lat",
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602",
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-san-may-da-lat-21061"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-still",
+   "t": "Still Cafe, Japanese style",
+   "d": "Japanese-style cafe in the Still Dalat complex, with a Totoro photo spot and a bamboo grove. Drinks 40,000-79,000 VND.",
+   "g": "cafe photo",
+   "try": "Trà (tea), cà phê (coffee), handmade pastries",
+   "jj": "yes",
+   "when": "08:00-22:00 daily.",
+   "lat": 11.94433,
+   "lon": 108.45458,
+   "loc_src": "OSM node/6152524285 'Still Cafe', 59 Nguyễn Trãi (11.94433,108.45458)",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602",
+    "https://www.vietnamairlines.com/at/en/useful-information/travel-guide/cafe-da-lat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-melinh",
+   "t": "Mê Linh Coffee Garden",
+   "d": "Large garden with photo spots, live music and a civet coffee area. Prices are high: a coffee cost 110,000 VND in 2025.",
+   "g": "cafe photo",
+   "try": "Americano, trà atiso (artichoke tea)",
+   "jj": "yes",
+   "when": "About 06:30-17:00 (one listing, check). In Tà Nung, about 20 km from town.",
+   "lat": 11.89975,
+   "lon": 108.34784,
+   "loc_src": "OSM node/13757722501 'Me Linh Coffee Garden' (11.89975,108.34784)",
+   "sources": [
+    "https://e.vnexpress.net/news/travel/food-recipes/tourist-s-complaint-over-4-coffee-in-da-lat-sparks-online-debate-4922799.html",
+    "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-sailing",
+   "t": "Sailing Club beach bar and cafe",
+   "d": "Beachfront cafe by day and party spot at night, with live music and fire shows. Open 10:00 to 02:00.",
+   "g": "cafe night chill",
+   "try": "Cocktails and cold beer on the sand, plus seafood plates",
+   "jj": "yes",
+   "when": "10:00-02:00 daily. Address: 72-74 Trần Phú.",
+   "lat": 12.23397,
+   "lon": 109.19787,
+   "loc_src": "OSM node/1997696139 'Sailing Club Divers' at 72-74 Trần Phú (same address as the Sailing Club venue), 12.23397,109.19787",
+   "sources": [
+    "https://crystalbay.com/68-10-most-beautiful-cafes-in-nha-trang-for-your-daily-dose-of-caffein-n60871.html",
+    "https://vinwonders.com/vi/wonderpedia/news/cafe-view-bien-nha-trang/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-caudat",
+   "t": "Cầu Đất tea hill",
+   "d": "Tea hills with wind turbines, a wooden bridge and a container cafe, 23 km out. Go at dawn for clouds. Entry is free.",
+   "g": "photo nature chill",
+   "try": "",
+   "jj": "yes",
+   "when": "Hill open 07:30-17:00; cloud-hunting cafes nearby open from 04:30. Clouds are best at 05:30-06:30 but never certain. Tea tour 90,000 VND.",
+   "lat": 11.88225,
+   "lon": 108.55748,
+   "loc_src": "OSM node/11916396494 'Đồi trà cầu đất', Quốc lộ 20, Xuân Trường (11.88225,108.55748)",
+   "sources": [
+    "https://vinwonders.com/vi/wonderpedia/news/doi-che-cau-dat/",
+    "https://mia.vn/cam-nang-du-lich/top-quan-cafe-san-may-da-lat-21061",
+    "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-linhphuoc",
+   "t": "Linh Phước (Bottle) Pagoda",
+   "d": "Pagoda covered in mosaic, with a 49 m dragon made of beer bottles. Free entry. Best after 15:30 for warm light.",
+   "g": "culture photo",
+   "try": "",
+   "jj": "yes",
+   "when": "About 08:00-17:00; arrive before 16:30. Cover shoulders and knees. 120 Tự Phước, Trại Mát, 8 km from town.",
+   "lat": 11.94433,
+   "lon": 108.49945,
+   "loc_src": "OSM way/1048566814 'Chùa Linh Phước' (11.94433,108.49945)",
+   "sources": [
+    "https://www.vietnamtourism.com/en/linh-phuoc-pagoda-da-lat-s-mosaic-pagoda-history-visit",
+    "https://dalat.app/en/blog/guides/da-lat-photography-spots-instagram-worthy-locations-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-clay",
+   "t": "Clay Sculpture Tunnel",
+   "d": "Clay carvings of Da Lat's history, with a hydrangea garden. Open 07:00-17:00. Entry about 60,000 VND or more.",
+   "g": "culture photo",
+   "try": "",
+   "jj": "yes",
+   "when": "07:00-17:00. Price differs by source (60,000-120,000 VND), so check at the gate. On the road to Tuyền Lâm Lake.",
+   "lat": 11.88287,
+   "lon": 108.41122,
+   "loc_src": "OSM node/4368051989 'Đường hầm điêu khắc' (11.88287,108.41122)",
+   "sources": [
+    "https://vinwonders.com/vi/wonderpedia/news/canh-dong-hoa-cam-tu-cau-da-lat/",
+    "https://mia.vn/cam-nang-du-lich/top-vuon-hoa-da-lat-19402",
+    "https://nashaplaneta.net/vopros-otvet/7594-kakoe-vremya-raboty-i-stoimost-biletov-v-glinyanyy-tunnel-v-dalate-v-2026-godu_en"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-station",
+   "t": "Da Lat Railway Station",
+   "d": "Art Deco station from 1938 with old train cars. A 7 km tourist train runs to Trại Mát.",
+   "g": "culture photo",
+   "try": "",
+   "jj": "yes",
+   "when": "Best photo light 07:00-09:00. The exterior is free; you need a train ticket for the platform.",
+   "lat": 11.9415,
+   "lon": 108.45433,
+   "loc_src": "OSM node/5661470624 'Ga Đà Lạt' (11.94150,108.45433); Wikipedia gives 11.942,108.455",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Da_Lat_railway_station",
+    "https://dalat.app/en/blog/guides/da-lat-photography-spots-instagram-worthy-locations-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-honchong",
+   "t": "Hòn Chồng rocks",
+   "d": "Stacked granite boulders by the sea. Free and open all day. Best at sunrise or sunset, with cafes on the slope.",
+   "g": "photo nature chill",
+   "try": "Cà phê phin (phin coffee) and fresh fruit juice at Hòn Chồng Cafe",
+   "jj": "yes",
+   "when": "Open 24 hours, free. Hòn Chồng Cafe 06:30-23:00 (listings differ).",
+   "lat": 12.27267,
+   "lon": 109.20654,
+   "loc_src": "OSM way/792392852 'Hòn Chồng' (bare_rock), 12.27267,109.20654",
+   "sources": [
+    "https://www.vietnamairlines.com/in/en/useful-information/travel-guide/check-in-nha-trang",
+    "https://crystalbay.com/68-10-most-beautiful-cafes-in-nha-trang-for-your-daily-dose-of-caffein-n60871.html",
+    "https://vinwonders.com/vi/wonderpedia/news/cafe-view-bien-nha-trang/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-longson",
+   "t": "Long Sơn Pagoda white Buddha",
+   "d": "Big white Buddha on a hill, up 152 steps. Free, open 06:00 to 18:00, with views over the city.",
+   "g": "culture photo",
+   "try": "",
+   "jj": "yes",
+   "when": "06:00-18:00 daily, free. Pagoda built in 1886; the statue is up 152 stone steps.",
+   "lat": 12.25126,
+   "lon": 109.18056,
+   "loc_src": "OSM way/196896036 'Chùa Long Sơn' (12.25126,109.18056); Wikipedia gives 12.2516,109.1808",
+   "sources": [
+    "https://www.vietnamairlines.com/in/en/useful-information/travel-guide/check-in-nha-trang",
+    "https://en.wikipedia.org/wiki/Long_Son_Pagoda"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-flowerpark",
+   "t": "Da Lat Flower Park",
+   "d": "City garden by Xuân Hương Lake with giant flower arches and art displays. Roses, hydrangeas, lavender and orchids grow here.",
+   "g": "nature photo chill",
+   "try": "",
+   "jj": "yes",
+   "when": "Open daily. Mornings are quietest. June-July: hydrangea season (May-Oct) and lavender (about Jun-Aug). Roses bloom all year. Entry price differs by source.",
+   "lat": 11.95028,
+   "lon": 108.44994,
+   "loc_src": "OSM node/11916349146 'Vườn hoa thành phố Đà Lạt', 2 Trần Nhân Tông (11.95028,108.44994)",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/top-vuon-hoa-da-lat-19402",
+    "https://dalat.app/en/blog/guides/da-lat-photography-spots-instagram-worthy-locations-guide",
+    "https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/vuon-hoa-da-lat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-hydrangea",
+   "t": "Trại Mát hydrangea fields",
+   "d": "Hillside hydrangea garden with photo stairs, about 2 ha. Season is May to October, so June-July is good. Ticket about 15,000-20,000 VND.",
+   "g": "nature photo",
+   "try": "",
+   "jj": "yes",
+   "when": "Blooms May-Oct. Open 07:00-17:00. White, pink and blue-green flowers. Address 519B Tự Tạo, Trại Mát.",
+   "lat": 11.94615,
+   "lon": 108.51307,
+   "loc_src": "OSM node/5666385423 'Vườn Hoa Cẩm Tú Cầu' (viewpoint), 11.94615,108.51307, about 1.5 km east of Linh Phước pagoda in the Trại Mát area. The street address 519B Tự Tạo could not be matched to a house, so placement is about 1 km.",
+   "sources": [
+    "https://vinwonders.com/vi/wonderpedia/news/canh-dong-hoa-cam-tu-cau-da-lat/",
+    "https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/vuon-hoa-da-lat",
+    "https://mia.vn/cam-nang-du-lich/top-vuon-hoa-da-lat-19402",
+    "https://www.travelbinger.com/garden-hydrangea-da-lat"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-valley",
+   "t": "Valley of Love gardens",
+   "d": "Heart-shaped lake and flower gardens north of town. Entry about 30,000 VND. Best light at 08:00-10:00.",
+   "g": "nature photo chill",
+   "try": "",
+   "jj": "yes",
+   "when": "Best light 08:00-10:00. Entry about 30,000 VND (2026 guide). Hydrangea beds were listed in a 2024 guide.",
+   "lat": 11.97819,
+   "lon": 108.44992,
+   "loc_src": "OSM node/1160978742 'Thung Lũng Tình Yêu' (viewpoint), 11.97819,108.44992; the park polygon (way/473771564) is 800 m north",
+   "sources": [
+    "https://dalat.app/en/blog/guides/da-lat-photography-spots-instagram-worthy-locations-guide",
+    "https://vinwonders.com/en/wonderpedia/news/dalat-flower-gardens/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-banhcan",
+   "t": "Bánh căn Cây Bơ",
+   "d": "Mini rice cakes grilled over charcoal with quail egg and xíu mại sauce. A Da Lat breakfast and snack at 56 Tăng Bạt Hổ.",
+   "g": "food",
+   "try": "Bánh căn xíu mại (rice cakes with meatball sauce), quail egg (trứng cút)",
+   "jj": "yes",
+   "when": "Address: 56 Tăng Bạt Hổ. Opening hours not confirmed, so check Maps.",
+   "lat": 11.94427,
+   "lon": 108.43461,
+   "loc_src": "OSM node/7147596490 'Banh Can Cay Bo', 56 Tăng Bạt Hổ (11.94427,108.43461)",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/mon-ngon-da-lat-19623",
+    "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-nem",
+   "t": "Nem nướng Bà Hùng",
+   "d": "Grilled pork rolls you wrap in rice paper with herbs. Several branches use this name, so check Maps. About 200,000 VND for two.",
+   "g": "food",
+   "try": "Nem nướng (grilled pork rolls) with rice paper, herbs and sweet-sour dip",
+   "jj": "yes",
+   "when": "Branch addresses differ by source (254 Phan Đình Phùng, 3 Trần Hưng Đạo). Check Maps for hours.",
+   "lat": 11.93703,
+   "lon": 108.43991,
+   "loc_src": "OSM node/6296989685 'Nem Nuong Ba Hung' (11.93703,108.43991). One of several branches; sources list 254 Phan Đình Phùng and 3 Trần Hưng Đạo.",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/mon-ngon-da-lat-19623",
+    "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/",
+    "https://www.vietnamtourism.com/en/da-lat-food-scene-coffee-hot-pot-and-street-food",
+    "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-banhtrang",
+   "t": "Bánh tráng nướng, 112 Nguyễn Văn Trỗi",
+   "d": "Top-listed stall for Da Lat's grilled rice paper. Open 12:30 to 23:00. Prices 10,000-50,000 VND.",
+   "g": "food night",
+   "try": "Bánh tráng nướng with egg, scallion, sausage, dried beef and cheese",
+   "jj": "yes",
+   "when": "Daily 12:30-23:00. Many more stalls on Nguyễn Văn Trỗi (no. 61, no. 69c) and Hoàng Diệu from the afternoon.",
+   "lat": 11.94862,
+   "lon": 108.4373,
+   "loc_src": "OSM node/7147596486 'Bahn Trang Nuong 112 Da Lat', 112 Nguyễn Văn Trỗi (11.94862,108.43730)",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/bo-tui-ngay-dia-chi-10-quan-ban-banh-trang-nuong-ngon-xuat-sac-giua-long-da-lat-1283",
+    "https://mia.vn/cam-nang-du-lich/mon-ngon-da-lat-19623",
+    "https://www.vietnamtourism.com/en/da-lat-food-scene-coffee-hot-pot-and-street-food"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-lauga",
+   "t": "Lẩu gà lá é Tao Ngộ",
+   "d": "Chicken hot pot with lá é leaves, a Da Lat favourite. About 200,000 VND for two.",
+   "g": "food",
+   "try": "Lẩu gà lá é (chicken hot pot with lá é leaves)",
+   "jj": "yes",
+   "when": "Addresses differ by source (5 đường 3/4, 28B Hải Thượng), so check Maps for hours.",
+   "lat": 11.93293,
+   "lon": 108.44591,
+   "loc_src": "OSM node/6546427967 'Lẩu Gà Lá É Tao Ngộ' (11.93293,108.44591)",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/mon-ngon-da-lat-19623",
+    "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html",
+    "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-nem",
+   "t": "Nem nướng Đặng Văn Quyên",
+   "d": "Ninh Hòa-style grilled pork rolls since 1987. Wrap them in rice paper with herbs. Meals about 55,000-120,000 VND.",
+   "g": "food",
+   "try": "Nem nướng Ninh Hòa (grilled pork rolls), bún cá Ninh Hòa, nem chua to take home",
+   "jj": "yes",
+   "when": "About 07:00-21:00. Two branches: 16A Lãn Ông (the original site) and 2-4 Phan Bội Châu.",
+   "lat": 12.25379,
+   "lon": 109.19376,
+   "loc_src": "OSM node/4445786291 'Nem Ninh Hòa Đặng Văn Quyên' (12.25379,109.19376); the two branches are about 500 m apart",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/nem-nuong-dang-van-quyen-18768",
+    "https://nhatrang.intercontinental.com/travel-guide/nha-trang-street-food/",
+    "https://uk.trip.com/restaurant/vietnam/nha%20trang/detail/Nem%20Nuong%20Dang%20Van%20Quyen-17467194"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-laccanh",
+   "t": "Bò nướng Lạc Cảnh",
+   "d": "Beef marinated with honey and spices, grilled at your table over hot embers. Dishes cost 35,000-275,000 VND.",
+   "g": "food",
+   "try": "Bò nướng (grilled beef), chả tôm nướng mía (shrimp paste on sugarcane), cơm chiên muối ớt (chili-salt fried rice), lươn đùm (eel)",
+   "jj": "yes",
+   "when": "10:00-23:00 daily. Address: 44 Nguyễn Bỉnh Khiêm. Some guides give 77 Nguyễn Bỉnh Khiêm, so check Maps.",
+   "lat": 12.25697,
+   "lon": 109.19453,
+   "loc_src": "OSM node/3093670170 'Lac Canh', 44 Nguyễn Bình Khiêm (12.25697,109.19453)",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/bo-nuong-lac-canh-quan-bo-nuong-ngon-so-1-tai-nha-trang-khong-nen-bo-lo-640",
+    "https://vietnam.travel/things-to-do/must-eat-specialty-dishes-in-nha-trang",
+    "https://nhatrang.intercontinental.com/travel-guide/nha-trang-street-food/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-buncha",
+   "t": "Bún cá and bún sứa Nguyên Loan",
+   "d": "Fish cake and jellyfish noodle soup, the Nha Trang breakfast. Bowls cost about 45,000-60,000 VND.",
+   "g": "food",
+   "try": "Bún chả cá (fish cake noodles), bún sứa (jellyfish noodles)",
+   "jj": "yes",
+   "when": "Opens about 05:00; best for breakfast. 123 Ngô Gia Tự. Price and hours from a 2026 local guide.",
+   "lat": 12.2411,
+   "lon": 109.18819,
+   "loc_src": "OSM node/4316529789 'Bún Nguyên Loan', 123 Ngô Gia Tự (12.24110,109.18819)",
+   "sources": [
+    "https://nhatrang.intercontinental.com/travel-guide/nha-trang-street-food/",
+    "https://vinwonders.com/vi/wonderpedia/news/review-bun-ca-nha-trang/",
+    "https://vtcnews.vn/bo-tui-nhung-quan-bun-sua-nha-trang-an-la-ghien-ar873862.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "muine",
+   "id": "mn-goicamai",
+   "t": "Gỏi cá mai Vân Anh",
+   "d": "Raw mai fish salad wrapped in rice paper, a Phan Thiết dish. Open about 09:00 to 21:45.",
+   "g": "food",
+   "try": "Gỏi cá mai (mai fish salad), also cá trích (herring) and cá suốt",
+   "jj": "yes",
+   "when": "09:00-21:45 daily. 19 Huỳnh Thúc Kháng, next to the Fairy Stream road.",
+   "lat": 10.95267,
+   "lon": 108.25195,
+   "loc_src": "OSM node/5104363824 'vân anh quán', 19 Huỳnh Thúc Kháng (10.95267,108.25195)",
+   "sources": [
+    "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-phan-thiet/",
+    "https://www.vietnam.travel/things-to-do/mui-ne-foodies-fantasy",
+    "https://vinwonders.com/en/wonderpedia/news/restaurants-in-mui-ne/"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "new_places": []
+}

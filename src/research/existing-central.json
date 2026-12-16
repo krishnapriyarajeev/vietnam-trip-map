@@ -1,0 +1,574 @@
+{
+ "region": "Central",
+ "places": [
+  {
+   "id": "phongnha",
+   "name": "Phong Nha",
+   "vn": "Phong Nha – Kẻ Bàng",
+   "lat": 17.59,
+   "lon": 106.28,
+   "activities": [
+    {
+     "id": "pn-dark",
+     "t": "Dark Cave: zipline, kayak and mud bath",
+     "d": "Zipline over the river, swim into the cave, then bathe in mud in the dark.",
+     "g": "adventure water",
+     "spot": [
+      17.57378,
+      106.25417
+     ]
+    },
+    {
+     "id": "pn-paradise",
+     "t": "Paradise Cave",
+     "d": "31 km long. Walk a boardwalk through huge halls of stalactites.",
+     "g": "nature",
+     "spot": [
+      17.5192,
+      106.22304
+     ]
+    },
+    {
+     "id": "pn-boat",
+     "t": "Boat into Phong Nha Cave",
+     "d": "A river boat goes deep inside the mountain.",
+     "g": "nature chill",
+     "spot": [
+      17.58011,
+      106.284
+     ]
+    },
+    {
+     "id": "pn-bonglai",
+     "t": "Bong Lai valley by bicycle or scooter",
+     "d": "Farm stays, a duck farm and a pub with a swimming hole.",
+     "g": "chill adventure",
+     "spot": [
+      17.59824,
+      106.36353
+     ]
+    },
+    {
+     "id": "pn-tulan",
+     "t": "Tu Lan cave trek and swim",
+     "d": "1–2 days of jungle trekking and swimming through river caves.",
+     "g": "adventure nature water",
+     "spot": [
+      17.7645,
+      106.069
+     ]
+    },
+    {
+     "id": "pn-hangen",
+     "t": "Hang En overnight expedition",
+     "d": "Camp inside one of the largest caves in the world. Book months ahead.",
+     "g": "adventure nature",
+     "spot": [
+      17.43488,
+      106.29978
+     ]
+    },
+    {
+     "id": "pn-sondoong",
+     "t": "Son Doong, the world's largest cave",
+     "d": "4-day expedition. Few permits each year, about USD 3,000. Book a year ahead.",
+     "g": "adventure",
+     "spot": [
+      17.45694,
+      106.2875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hue",
+   "name": "Hue",
+   "vn": "Huế",
+   "lat": 16.4637,
+   "lon": 107.5909,
+   "activities": [
+    {
+     "id": "hu-citadel",
+     "t": "Imperial City",
+     "d": "The walled palace of the last royal family, 1802–1945.",
+     "g": "culture",
+     "spot": [
+      16.46897,
+      107.57813
+     ]
+    },
+    {
+     "id": "hu-tombs",
+     "t": "Royal tombs",
+     "d": "Khai Dinh, Minh Mang and Tu Duc, in gardens outside the city.",
+     "g": "culture",
+     "spot": [
+      16.39902,
+      107.59034
+     ]
+    },
+    {
+     "id": "hu-dragon",
+     "t": "Dragon boat to Thien Mu Pagoda",
+     "d": "A slow ride on the Perfume River.",
+     "g": "chill culture",
+     "spot": [
+      16.45372,
+      107.54458
+     ]
+    },
+    {
+     "id": "hu-food",
+     "t": "Hue food crawl",
+     "d": "Bún bò Huế, bánh khoái and small steamed rice cakes.",
+     "g": "food",
+     "spot": [
+      16.47245,
+      107.58865
+     ]
+    },
+    {
+     "id": "hu-lagoon",
+     "t": "Sunset at Tam Giang lagoon",
+     "d": "Fishing nets, stilt houses and seafood, 30 min from town.",
+     "g": "nature chill",
+     "spot": [
+      16.60146,
+      107.54318
+     ]
+    },
+    {
+     "id": "hu-night",
+     "t": "Walking street and riverside bars",
+     "d": "The south bank comes alive after dark.",
+     "g": "night",
+     "spot": [
+      16.4689,
+      107.58886
+     ]
+    },
+    {
+     "id": "hu-dmz",
+     "t": "DMZ day trip and Vinh Moc tunnels",
+     "d": "War history at the old border line.",
+     "g": "culture",
+     "spot": [
+      17.055,
+      107.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haivan",
+   "name": "Hai Van Pass",
+   "vn": "Đèo Hải Vân",
+   "lat": 16.19,
+   "lon": 108.13,
+   "activities": [
+    {
+     "id": "hv-ride",
+     "t": "Ride the pass by motorbike or jeep",
+     "d": "With a driver, so you only enjoy the view. Stop at the old hilltop fort.",
+     "g": "adventure nature",
+     "spot": [
+      16.16914,
+      108.12626
+     ]
+    },
+    {
+     "id": "hv-langco",
+     "t": "Swim at Lang Co lagoon and beach",
+     "d": "Calm, clear water at the foot of the pass.",
+     "g": "water chill",
+     "spot": [
+      16.26927,
+      108.06218
+     ]
+    },
+    {
+     "id": "hv-elephant",
+     "t": "Elephant Springs",
+     "d": "A jungle stream with rock pools for a swim.",
+     "g": "nature water",
+     "spot": [
+      16.27065,
+      107.98546
+     ]
+    }
+   ]
+  },
+  {
+   "id": "danang",
+   "name": "Da Nang",
+   "vn": "Đà Nẵng",
+   "lat": 16.054,
+   "lon": 108.22,
+   "activities": [
+    {
+     "id": "dn-fire",
+     "t": "International Fireworks Festival",
+     "d": "Teams from many countries compete, usually on Saturday nights. 2027 dates are not out yet.",
+     "g": "festival night",
+     "spot": [
+      16.0592,
+      108.2292
+     ]
+    },
+    {
+     "id": "dn-bana",
+     "t": "Ba Na Hills",
+     "d": "Cable car, the Golden Bridge held by giant hands, and an alpine coaster.",
+     "g": "adventure",
+     "spot": [
+      15.99509,
+      107.99641
+     ]
+    },
+    {
+     "id": "dn-sontra",
+     "t": "Son Tra peninsula",
+     "d": "See rare red-shanked douc langurs and the Lady Buddha.",
+     "g": "nature",
+     "spot": [
+      16.1003,
+      108.2776
+     ]
+    },
+    {
+     "id": "dn-para",
+     "t": "Tandem paraglide from Son Tra",
+     "d": "Fly over the beach with a pilot. A good swap for bungee.",
+     "g": "adventure",
+     "spot": [
+      16.11893,
+      108.272
+     ]
+    },
+    {
+     "id": "dn-bungee",
+     "t": "Bungee at Ba Na Hills",
+     "d": "One travel blog reports a new jump. There is no official source, so ask Sun World first.",
+     "g": "adventure",
+     "f": "check",
+     "spot": [
+      15.9978,
+      107.9888
+     ]
+    },
+    {
+     "id": "dn-marble",
+     "t": "Marble Mountains",
+     "d": "Climb into caves and pagodas inside marble hills.",
+     "g": "culture adventure",
+     "spot": [
+      16.00402,
+      108.26277
+     ]
+    },
+    {
+     "id": "dn-beach",
+     "t": "My Khe beach",
+     "d": "Swim, paddle board, or watch the sunrise.",
+     "g": "water chill",
+     "spot": [
+      16.07563,
+      108.24688
+     ]
+    },
+    {
+     "id": "dn-surf",
+     "t": "Surf lessons",
+     "d": "Waves come only from September to March.",
+     "g": "water",
+     "f": "off",
+     "spot": [
+      16.07163,
+      108.25188
+     ]
+    },
+    {
+     "id": "dn-dragon",
+     "t": "Dragon Bridge show",
+     "d": "The bridge breathes fire and water at 21:00 on Saturday and Sunday.",
+     "g": "chill night",
+     "spot": [
+      16.06117,
+      108.2279
+     ]
+    },
+    {
+     "id": "dn-bars",
+     "t": "An Thuong bars and rooftop bars",
+     "d": "The main bar area, near the beach.",
+     "g": "night",
+     "spot": [
+      16.05052,
+      108.24494
+     ]
+    },
+    {
+     "id": "dn-market",
+     "t": "Con Market and Han Market",
+     "d": "Street food and snacks, fast and cheap.",
+     "g": "food",
+     "spot": [
+      16.06835,
+      108.22428
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoian",
+   "name": "Hoi An",
+   "vn": "Hội An",
+   "lat": 15.877,
+   "lon": 108.327,
+   "activities": [
+    {
+     "id": "ha-lantern",
+     "t": "Lantern Festival (full-moon night)",
+     "d": "Lights go down, lanterns go up, and candles float on the river. 18 June and 17 July 2027.",
+     "g": "festival chill culture",
+     "spot": [
+      15.87715,
+      108.326
+     ]
+    },
+    {
+     "id": "ha-old",
+     "t": "Old town at sunrise",
+     "d": "Empty streets and yellow walls before 08:00.",
+     "g": "culture chill",
+     "spot": [
+      15.87713,
+      108.32866
+     ]
+    },
+    {
+     "id": "ha-cafes",
+     "t": "Cafe hopping",
+     "d": "Rooftop cafes, coconut coffee and quiet courtyards.",
+     "g": "chill",
+     "spot": null
+    },
+    {
+     "id": "ha-boat",
+     "t": "Candle-lit river boat",
+     "d": "Float a lantern on the Thu Bon River at dusk.",
+     "g": "chill",
+     "spot": [
+      15.8747,
+      108.32636
+     ]
+    },
+    {
+     "id": "ha-basket",
+     "t": "Basket boat in the coconut forest",
+     "d": "Round bamboo boats in Cam Thanh, with spinning boatmen.",
+     "g": "water chill",
+     "spot": [
+      15.87409,
+      108.37168
+     ]
+    },
+    {
+     "id": "ha-cycle",
+     "t": "Cycle Tra Que herb village",
+     "d": "Rice fields, buffalo and vegetable gardens.",
+     "g": "chill adventure",
+     "spot": [
+      15.90271,
+      108.33602
+     ]
+    },
+    {
+     "id": "ha-cook",
+     "t": "Cooking class with a market tour",
+     "d": "Buy the food at the market, then cook it.",
+     "g": "food",
+     "spot": [
+      15.87682,
+      108.33134
+     ]
+    },
+    {
+     "id": "ha-tailor",
+     "t": "Tailor-made clothes in 24 h",
+     "d": "Pick a cloth, get measured, collect the next day.",
+     "g": "chill",
+     "spot": null
+    },
+    {
+     "id": "ha-lanternmake",
+     "t": "Make your own lantern",
+     "d": "A 1–2 h workshop. You keep the lantern.",
+     "g": "chill culture",
+     "spot": null
+    },
+    {
+     "id": "ha-market",
+     "t": "Night market and street food",
+     "d": "Cao lầu noodles and the famous bánh mì.",
+     "g": "food",
+     "spot": [
+      15.87578,
+      108.32593
+     ]
+    },
+    {
+     "id": "ha-myson",
+     "t": "My Son temple ruins",
+     "d": "Hindu Cham temples from the 4th to 13th century, 1 h away.",
+     "g": "culture",
+     "spot": [
+      15.76552,
+      108.12345
+     ]
+    },
+    {
+     "id": "ha-anbang",
+     "t": "An Bang beach bars",
+     "d": "Sunset drinks with your feet in the sand.",
+     "g": "night chill water",
+     "spot": [
+      15.9137,
+      108.3407
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cham",
+   "name": "Cham Islands",
+   "vn": "Cù Lao Chàm",
+   "lat": 15.95,
+   "lon": 108.51,
+   "activities": [
+    {
+     "id": "ch-snorkel",
+     "t": "Snorkel on the coral reefs",
+     "d": "Reef fish, corals and clear water.",
+     "g": "water nature",
+     "spot": [
+      15.95086,
+      108.52272
+     ]
+    },
+    {
+     "id": "ch-dive",
+     "t": "Scuba: try dive or fun dives",
+     "d": "No licence needed for a try dive. The reef is good, not world class.",
+     "g": "water nature",
+     "spot": [
+      15.94686,
+      108.52772
+     ]
+    },
+    {
+     "id": "ch-stay",
+     "t": "Night on the island",
+     "d": "A quiet village homestay after the day boats leave.",
+     "g": "chill",
+     "spot": [
+      15.95887,
+      108.50569
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lyson",
+   "name": "Ly Son Island",
+   "vn": "Đảo Lý Sơn",
+   "lat": 15.38,
+   "lon": 109.12,
+   "activities": [
+    {
+     "id": "ls-crater",
+     "t": "Thoi Loi crater and To Vo rock arch",
+     "d": "Volcano views and a sunset arch.",
+     "g": "nature adventure",
+     "spot": [
+      15.38424,
+      109.12627
+     ]
+    },
+    {
+     "id": "ls-be",
+     "t": "Snorkel at Be Island",
+     "d": "Clear water and a glass-bottom boat.",
+     "g": "water",
+     "spot": [
+      15.37993,
+      109.14544
+     ]
+    },
+    {
+     "id": "ls-food",
+     "t": "Seafood and garlic salad",
+     "d": "Ly Son is famous for its garlic.",
+     "g": "food",
+     "spot": null
+    }
+   ]
+  },
+  {
+   "id": "quynhon",
+   "name": "Quy Nhon",
+   "vn": "Quy Nhơn",
+   "lat": 13.776,
+   "lon": 109.223,
+   "activities": [
+    {
+     "id": "qn-kyco",
+     "t": "Boat to Ky Co beach",
+     "d": "Turquoise water. Snorkel at Bai Dua on the same trip.",
+     "g": "water",
+     "spot": [
+      13.85012,
+      109.29233
+     ]
+    },
+    {
+     "id": "qn-eogio",
+     "t": "Eo Gio cliffs at sunset",
+     "d": "A cliff path above the sea.",
+     "g": "nature",
+     "spot": [
+      13.88486,
+      109.29199
+     ]
+    },
+    {
+     "id": "qn-ganh",
+     "t": "Ganh Da Dia basalt rocks",
+     "d": "Columns of volcanic rock, 2 h south.",
+     "g": "nature",
+     "spot": [
+      13.35419,
+      109.29382
+     ]
+    },
+    {
+     "id": "qn-food",
+     "t": "Seafood by the beach",
+     "d": "Fresh and cheap, with few tourists.",
+     "g": "food",
+     "spot": null
+    },
+    {
+     "id": "qn-cham",
+     "t": "Twin Towers",
+     "d": "Cham brick towers from the 12th century.",
+     "g": "culture",
+     "spot": [
+      13.78625,
+      109.21108
+     ]
+    }
+   ]
+  }
+ ]
+}

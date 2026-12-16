@@ -1,0 +1,543 @@
+{
+ "existing": {
+  "hg-loop": {
+   "drop": [
+    "f"
+   ]
+  },
+  "dl-jeep": {
+   "drop": [
+    "f"
+   ]
+  },
+  "hu-food": {
+   "set": {
+    "tr": "Bún bò Huế (spicy beef noodle soup), cơm hến (clam rice), bánh khoái (crispy crepe), bánh bèo (small steamed rice cakes)"
+   }
+  }
+ },
+ "tags": {
+  "h-coffee": "cafe food",
+  "h-train": "cafe photo",
+  "nb-mua": "adventure nature photo",
+  "hg-mpl": "nature photo",
+  "mcc-terraces": "nature photo",
+  "dn-bana": "adventure photo",
+  "dn-dragon": "chill night photo",
+  "ha-old": "culture chill photo",
+  "ha-cafes": "cafe chill",
+  "qn-ganh": "nature photo",
+  "dl-cafe": "cafe chill",
+  "dl-crazy": "culture photo",
+  "sg-cafe": "cafe photo",
+  "pq-sunset": "chill photo"
+ },
+ "order": {
+  "festival": 0,
+  "nature": 1,
+  "photo": 2,
+  "culture": 3,
+  "adventure": 3,
+  "water": 3,
+  "chill": 4,
+  "cafe": 5,
+  "food": 6,
+  "night": 7
+ },
+ "new": {
+  "h-lotusfest": {
+   "set": {
+    "wh": "Late June. 2026 ran 26–28 June; 2027 dates not out yet."
+   }
+  },
+  "hl-quanlan": {
+   "set": {
+    "wh": "About 13–22 July 2027, main day 21 July (lunar dates, not yet announced)."
+   }
+  },
+  "nb-goldfest": {
+   "set": {
+    "wh": "Usually late May to early June (2026: 23–31 May), so it may end before you arrive."
+   }
+  },
+  "hl-vuifest": {
+   "set": {
+    "wh": "Show at 21:00 nightly since April 2026. Check that it still runs in 2027."
+   }
+  },
+  "sp-summerfest": {
+   "set": {
+    "wh": "Late April to September in 2026. The 2027 programme is not out yet."
+   }
+  },
+  "hg-buckwheat": {
+   "set": {
+    "wh": "October to November."
+   }
+  },
+  "mcc-goldfest": {
+   "set": {
+    "wh": "Late September to October."
+   }
+  },
+  "h-lotus": {
+   "set": {
+    "wh": "Late May to September, best in June. Go before 10:00."
+   }
+  },
+  "nb-lotus": {
+   "set": {
+    "wh": "Late May to August, full bloom in June. Go at 05:00–08:00."
+   }
+  },
+  "h-cafe-note": {
+   "set": {
+    "wh": "Daily, about 07:00–23:00. 64 Lương Văn Can."
+   }
+  },
+  "h-cafe-loadingt": {
+   "set": {
+    "wh": "Daily. 8 Chân Cầm. Expect a wait at busy times."
+   }
+  },
+  "h-cafe-cong": {
+   "set": {
+    "wh": "Daily, about 07:30–23:30. Many branches; this one is by the cathedral."
+   }
+  },
+  "h-cafe-tranquil": {
+   "set": {
+    "wh": "Daily 08:00–22:00. Open mic on Tuesday evenings."
+   }
+  },
+  "h-cafe-dinh": {
+   "set": {
+    "wh": "Daily 07:00–22:00. 13 Đinh Tiên Hoàng."
+   }
+  },
+  "h-longbien": {
+   "set": {
+    "wh": "Open all day. Best at 05:30–07:00 or 16:30–18:00. Keep off the tracks."
+   }
+  },
+  "h-nightmkt": {
+   "set": {
+    "wh": "Friday to Sunday, about 18:00 to midnight."
+   }
+  },
+  "h-f-huonglien": {
+   "set": {
+    "wh": "Daily, about 08:00–20:30. Quietest at 09:00–10:30 and 14:00–17:00. Cash only."
+   }
+  },
+  "h-f-phothin": {
+   "set": {
+    "wh": "About 06:00–21:00. 13 Lò Đúc is the original shop. Cash only."
+   }
+  },
+  "h-f-chacathanglong": {
+   "set": {
+    "wh": "Daily 11:00–21:30. 6B Đường Thành."
+   }
+  },
+  "h-f-banhcuon": {
+   "set": {
+    "wh": "Daily 06:00–20:00. 66 Tô Hiến Thành."
+   }
+  },
+  "hl-f-gocbang": {
+   "set": {
+    "wh": "Alley 1, Nhà Hát Street, Hồng Gai. Opening hours not confirmed."
+   }
+  },
+  "nb-baidinh": {
+   "set": {
+    "wh": "Daily, about 06:00–18:00. Allow 2–3 hours."
+   }
+  },
+  "sp-church": {
+   "set": {
+    "wh": "Before 09:00 for fewer people, or after dark for the lights."
+   }
+  },
+  "dl-flowerfest": {
+   "set": {
+    "wh": "December, every 2 years. The next one is likely in December 2028."
+   }
+  },
+  "dl-tuimoto": {
+   "set": {
+    "wh": "Daily 07:30–21:30. Best from sunset, for the valley lights."
+   }
+  },
+  "dl-binhminhoi": {
+   "set": {
+    "wh": "Daily 04:30–22:00. Arrive before sunrise for the clouds."
+   }
+  },
+  "dl-lungchung": {
+   "skip": true
+  },
+  "dl-hoanghon": {
+   "skip": true
+  },
+  "dl-still": {
+   "set": {
+    "wh": "Daily 08:00–22:00. 59 Nguyễn Trãi."
+   }
+  },
+  "dl-melinh": {
+   "set": {
+    "wh": "About 06:30–17:00. In Tà Nung, about 20 km from town."
+   }
+  },
+  "dl-caudat": {
+   "set": {
+    "wh": "Hill open 07:30–17:00. For clouds, be there at 05:30–06:30."
+   }
+  },
+  "dl-linhphuoc": {
+   "set": {
+    "wh": "About 08:00–17:00. Cover shoulders and knees. 8 km from town."
+   }
+  },
+  "dl-clay": {
+   "set": {
+    "wh": "Daily 07:00–17:00. Entry 60,000–120,000 VND."
+   }
+  },
+  "dl-station": {
+   "set": {
+    "wh": "Best light at 07:00–09:00. You need a train ticket for the platform."
+   }
+  },
+  "dl-flowerpark": {
+   "set": {
+    "wh": "Open daily, quietest in the morning. Hydrangeas bloom May–October."
+   }
+  },
+  "dl-hydrangea": {
+   "set": {
+    "wh": "Blooms May–October. Open 07:00–17:00."
+   }
+  },
+  "dl-valley": {
+   "set": {
+    "wh": "Best light at 08:00–10:00."
+   }
+  },
+  "dl-banhcan": {
+   "set": {
+    "wh": "56 Tăng Bạt Hổ. Opening hours not confirmed."
+   }
+  },
+  "dl-nem": {
+   "set": {
+    "wh": "Several branches use this name. Check the address on Google Maps."
+   }
+  },
+  "dl-banhtrang": {
+   "set": {
+    "wh": "Daily 12:30–23:00. More stalls on the same street."
+   }
+  },
+  "dl-lauga": {
+   "set": {
+    "wh": "Two addresses are listed. Check Google Maps before you go."
+   }
+  },
+  "mn-cau-ngu": {
+   "set": {
+    "wh": "Early August in recent years (2026: 1–8 August). 2027 dates not out yet."
+   }
+  },
+  "mn-goicamai": {
+   "set": {
+    "wh": "Daily 09:00–21:45. 19 Huỳnh Thúc Kháng."
+   }
+  },
+  "nt-seafest": {
+   "set": {
+    "wh": "June or July in recent years (2026: 17–19 July). 2027 dates not out yet."
+   }
+  },
+  "nt-ponagar-fest": {
+   "set": {
+    "wh": "26–29 April 2027 (20th–23rd day of the 3rd lunar month)."
+   }
+  },
+  "nt-sailing": {
+   "set": {
+    "wh": "Daily 10:00–02:00. 72–74 Trần Phú."
+   }
+  },
+  "nt-honchong": {
+   "set": {
+    "wh": "Open all day, free. Best at sunrise or sunset."
+   }
+  },
+  "nt-longson": {
+   "set": {
+    "wh": "Daily 06:00–18:00, free."
+   }
+  },
+  "nt-nem": {
+   "set": {
+    "wh": "About 07:00–21:00. The original shop is at 16A Lãn Ông."
+   }
+  },
+  "nt-laccanh": {
+   "set": {
+    "wh": "Daily 10:00–23:00. 44 Nguyễn Bỉnh Khiêm."
+   }
+  },
+  "nt-buncha": {
+   "set": {
+    "wh": "Opens about 05:00, best for breakfast. 123 Ngô Gia Tự."
+   }
+  },
+  "dn-sunfest": {
+   "set": {
+    "wh": "All summer in 2026. 2027 dates not out yet."
+   }
+  },
+  "dn-jardin": {
+   "set": {
+    "wh": "Daily 08:00–19:00. Best at 08:00–10:00 or 15:00–17:00."
+   }
+  },
+  "dn-marina": {
+   "set": {
+    "wh": "About 07:00–21:30. Go before 08:30."
+   }
+  },
+  "dn-xliii": {
+   "set": {
+    "wh": "422 Ngô Thì Sĩ. Check opening hours before you go."
+   }
+  },
+  "dn-pinkchurch": {
+   "set": {
+    "wh": "Visits Monday–Saturday 08:00–11:30 and 13:30–16:30. Dress modestly."
+   }
+  },
+  "dn-miquang1a": {
+   "set": {
+    "wh": "1A Hải Phòng Street. Walk-ins only."
+   }
+  },
+  "dn-banhxeo": {
+   "set": {
+    "wh": "Daily, about 09:00–21:30. Go outside meal times."
+   }
+  },
+  "dn-bunchaca": {
+   "set": {
+    "wh": "Daily 06:00–22:00. 109 Nguyễn Chí Thanh. Cash only."
+   }
+  },
+  "ha-bougain": {
+   "set": {
+    "wh": "Best March–June, early in the morning."
+   }
+  },
+  "ha-faifo": {
+   "set": {
+    "wh": "From 08:00 (07:30 Friday–Sunday) to 21:30. 130 Trần Phú."
+   }
+  },
+  "ha-reaching": {
+   "set": {
+    "wh": "About 08:00–20:00. 131 Trần Phú."
+   }
+  },
+  "ha-memories": {
+   "set": {
+    "wh": "Show 20:00–21:00, closed Tuesdays. Tickets about 400,000–1,200,000 VND."
+   }
+  },
+  "ha-banhmi": {
+   "set": {
+    "wh": "Daily 06:30–21:00. 2B Phan Châu Trinh."
+   }
+  },
+  "ha-caulau": {
+   "set": {
+    "wh": "Daily, about 06:30–13:30. 26 Thái Phiên."
+   }
+  },
+  "ha-comga": {
+   "set": {
+    "wh": "About 10:30–20:00. 22 Phan Châu Trinh. Arrive around 11:00."
+   }
+  },
+  "hu-festweek": {
+   "set": {
+    "wh": "6–10 June 2027 (published). The programme is not out yet."
+   }
+  },
+  "hu-light": {
+   "set": {
+    "wh": "11–13 June 2027 (published), in the evenings."
+   }
+  },
+  "hu-lotus": {
+   "set": {
+    "wh": "Peak in June. Go just after sunrise. 2026 festival: 19–21 June."
+   }
+  },
+  "hu-wonder": {
+   "set": {
+    "wh": "28 August to 1 September 2027."
+   }
+  },
+  "hu-tan": {
+   "set": {
+    "wh": "86 Đinh Tiên Hoàng. Check opening hours before you go."
+   }
+  },
+  "hu-thanhtoan": {
+   "set": {
+    "wh": "Open all day. Morning for the market, evening for the lights."
+   }
+  },
+  "hu-thuytien": {
+   "set": {
+    "wh": "Daytime only. Paths are slippery after rain."
+   }
+  },
+  "hu-banhkhoai": {
+   "set": {
+    "wh": "Daily, about 10:00–21:30. 6 Đinh Tiên Hoàng."
+   }
+  },
+  "hu-comhen": {
+   "skip": true
+  },
+  "hu-bunbo": {
+   "set": {
+    "wh": "Daily, about 07:00–22:00. 47 Nguyễn Công Trứ."
+   }
+  },
+  "qn-summerfest": {
+   "set": {
+    "wh": "Opens in June (2026: 20 June). 2027 dates not out yet."
+   }
+  },
+  "sg-fruitfest": {
+   "set": {
+    "wh": "Early June to August (2026: 31 May–30 August). 2027 dates not out yet."
+   }
+  },
+  "sg-fete": {
+   "set": {
+    "wh": "The weekend around 21 June (2026: 20–21 June). 2027 dates not out yet."
+   }
+  },
+  "mk-bachuaxu": {
+   "set": {
+    "wh": "27 May–1 June 2027 (lunar dates), main day 30 May. It may end before you arrive."
+   }
+  },
+  "sg-nghinhong": {
+   "set": {
+    "wh": "Mid-September 2027 (lunar dates, not yet announced)."
+   }
+  },
+  "mk-okombok": {
+   "set": {
+    "wh": "About 11–13 November 2027 (full moon of the 10th lunar month)."
+   }
+  },
+  "sg-workshop": {
+   "set": {
+    "wh": "Daily, about 08:00–20:30. 2nd floor, 27 Ngô Đức Kế."
+   }
+  },
+  "sg-okkio": {
+   "set": {
+    "wh": "Daily, about 07:30–20:00. 2nd floor, 120–122 Lê Lợi."
+   }
+  },
+  "sg-vintage": {
+   "set": {
+    "wh": "Daily, about 08:00–16:00. 95B Nguyễn Văn Thủ."
+   }
+  },
+  "sg-cong": {
+   "set": {
+    "wh": "26 Lý Tự Trọng. Busy in the evening."
+   }
+  },
+  "sg-tandinh": {
+   "set": {
+    "wh": "Best light at 08:00–10:00. 289 Hai Bà Trưng."
+   }
+  },
+  "sg-skyview": {
+   "set": {
+    "wh": "Daily, about 09:00–22:00. Go from 16:00 for the sunset."
+   }
+  },
+  "sg-postoffice": {
+   "set": {
+    "wh": "Daily, about 07:00–19:00. Free."
+   }
+  },
+  "pq-grandworld": {
+   "set": {
+    "wh": "Streets open all day. The Venice show is at about 20:30."
+   }
+  },
+  "mk-lotus": {
+   "set": {
+    "wh": "June to November. Go early in the morning."
+   }
+  },
+  "mk-sadec": {
+   "set": {
+    "wh": "Best from late December to January. In June–July, mainly roses and orchids."
+   }
+  },
+  "sg-huynhhoa": {
+   "set": {
+    "wh": "Daily, about 06:00–22:00. Queues are longest at 18:00–20:30."
+   }
+  },
+  "sg-bghien": {
+   "set": {
+    "wh": "84 Đặng Văn Ngữ, Phú Nhuận. Check opening hours before you go."
+   }
+  },
+  "sg-phohoa": {
+   "set": {
+    "wh": "Daily, about 06:00–22:30. 260C Pasteur."
+   }
+  },
+  "sg-ocoanh": {
+   "set": {
+    "wh": "Evenings until late. 534 Vĩnh Khánh. Cash only."
+   }
+  },
+  "sg-banhxeo46a": {
+   "set": {
+    "wh": "46A Đinh Công Tráng. Check opening hours before you go."
+   }
+  },
+  "sg-hongphat": {
+   "set": {
+    "wh": "389–391 Võ Văn Tần. Check opening hours before you go."
+   }
+  },
+  "pq-bunquay": {
+   "set": {
+    "wh": "Daily, about 07:00–23:45. 28 Bạch Đằng, Dương Đông."
+   }
+  },
+  "sg-runbean": {
+   "set": {
+    "wh": "Daily, about 07:30–22:00. Lane at 33–39 Mạc Thị Bưởi."
+   }
+  }
+ }
+}

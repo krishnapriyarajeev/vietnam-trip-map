@@ -1,0 +1,309 @@
+{
+ "region": "South",
+ "places": [
+  {
+   "id": "hcmc",
+   "name": "Ho Chi Minh City",
+   "vn": "Sài Gòn",
+   "lat": 10.776,
+   "lon": 106.7,
+   "activities": [
+    {
+     "id": "sg-moto",
+     "t": "Night street-food tour by motorbike",
+     "d": "Ride on the back with a local guide to 4–5 food stops.",
+     "g": "food adventure",
+     "spot": null
+    },
+    {
+     "id": "sg-bui",
+     "t": "Bui Vien walking street",
+     "d": "Loud bars and music until late.",
+     "g": "night",
+     "spot": [
+      10.76683,
+      106.69267
+     ]
+    },
+    {
+     "id": "sg-roof",
+     "t": "Rooftop bars",
+     "d": "City views from bars 20+ floors up.",
+     "g": "night",
+     "spot": [
+      10.77186,
+      106.70446
+     ]
+    },
+    {
+     "id": "sg-cuchi",
+     "t": "Cu Chi tunnels",
+     "d": "Crawl through war tunnels. Half day, 70 km away.",
+     "g": "culture adventure",
+     "spot": [
+      11.06304,
+      106.52912
+     ]
+    },
+    {
+     "id": "sg-war",
+     "t": "War Remnants Museum",
+     "d": "Hard, but important history.",
+     "g": "culture",
+     "spot": [
+      10.77936,
+      106.69228
+     ]
+    },
+    {
+     "id": "sg-ben",
+     "t": "Ben Thanh market",
+     "d": "Food stalls by day, a street-food market by night.",
+     "g": "food",
+     "spot": [
+      10.77253,
+      106.69804
+     ]
+    },
+    {
+     "id": "sg-cafe",
+     "t": "Cafe apartments at 42 Nguyen Hue",
+     "d": "An old block full of small cafes and shops.",
+     "g": "chill",
+     "spot": [
+      10.77406,
+      106.70413
+     ]
+    },
+    {
+     "id": "sg-cholon",
+     "t": "Cholon (Chinatown)",
+     "d": "Temples, markets and dim sum.",
+     "g": "culture food",
+     "spot": [
+      10.7493,
+      106.65073
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mekong",
+   "name": "Mekong Delta",
+   "vn": "Cần Thơ · Bến Tre",
+   "lat": 10.045,
+   "lon": 105.747,
+   "activities": [
+    {
+     "id": "mk-float",
+     "t": "Cai Rang floating market",
+     "d": "Boats sell fruit and noodle soup at sunrise.",
+     "g": "food culture",
+     "spot": [
+      10.0024,
+      105.74439
+     ]
+    },
+    {
+     "id": "mk-canal",
+     "t": "Small boat through coconut canals",
+     "d": "Ben Tre's narrow green canals.",
+     "g": "nature chill",
+     "spot": [
+      9.87238,
+      106.48131
+     ]
+    },
+    {
+     "id": "mk-bike",
+     "t": "Cycle the orchard islands",
+     "d": "Stay in a homestay by the river.",
+     "g": "chill adventure",
+     "spot": [
+      10.08451,
+      105.74988
+     ]
+    },
+    {
+     "id": "mk-trasu",
+     "t": "Tra Su forest by boat",
+     "d": "A green flooded forest near Chau Doc. Fullest from August to November.",
+     "g": "nature",
+     "spot": [
+      10.5859,
+      105.05827
+     ]
+    },
+    {
+     "id": "mk-fruit",
+     "t": "Fruit orchard lunch",
+     "d": "Durian, rambutan and mangosteen are in season.",
+     "g": "food",
+     "spot": [
+      10.33485,
+      106.03362
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cattien",
+   "name": "Cat Tien National Park",
+   "vn": "Cát Tiên",
+   "lat": 11.42,
+   "lon": 107.43,
+   "activities": [
+    {
+     "id": "ct-gibbon",
+     "t": "Gibbon walk at dawn",
+     "d": "Hear and see wild gibbons with a ranger.",
+     "g": "nature",
+     "spot": [
+      11.428,
+      107.432
+     ]
+    },
+    {
+     "id": "ct-night",
+     "t": "Night safari",
+     "d": "Look for deer, civets and slow loris by spotlight.",
+     "g": "nature adventure",
+     "spot": null
+    },
+    {
+     "id": "ct-croc",
+     "t": "Crocodile Lake trek",
+     "d": "A long, wet jungle walk to a lake with Siamese crocodiles.",
+     "g": "adventure nature",
+     "spot": [
+      11.46292,
+      107.33646
+     ]
+    },
+    {
+     "id": "ct-bike",
+     "t": "Cycle the jungle road",
+     "d": "A flat road through the forest to a giant tree.",
+     "g": "adventure",
+     "spot": null
+    }
+   ]
+  },
+  {
+   "id": "phuquoc",
+   "name": "Phu Quoc",
+   "vn": "Phú Quốc",
+   "lat": 10.23,
+   "lon": 103.96,
+   "activities": [
+    {
+     "id": "pq-cable",
+     "t": "Hon Thom cable car",
+     "d": "7.9 km over the sea, one of the longest in the world.",
+     "g": "adventure",
+     "spot": [
+      9.99201,
+      104.01244
+     ]
+    },
+    {
+     "id": "pq-snorkel",
+     "t": "Snorkel the An Thoi islands",
+     "d": "Best November–April. Many trips stop in June–July.",
+     "g": "water",
+     "f": "off",
+     "spot": [
+      10.01919,
+      104.00914
+     ]
+    },
+    {
+     "id": "pq-sunset",
+     "t": "Sunset Town and Kiss Bridge",
+     "d": "A cute Italian-style town by the sea.",
+     "g": "chill",
+     "spot": [
+      10.02943,
+      104.00831
+     ]
+    },
+    {
+     "id": "pq-beach",
+     "t": "Sao Beach",
+     "d": "White sand on the calmer east coast.",
+     "g": "water chill",
+     "spot": [
+      10.05247,
+      104.03519
+     ]
+    },
+    {
+     "id": "pq-night",
+     "t": "Night market seafood",
+     "d": "Grilled seafood and sweet treats.",
+     "g": "food night",
+     "spot": [
+      10.217,
+      103.9585
+     ]
+    },
+    {
+     "id": "pq-safari",
+     "t": "Vinpearl Safari",
+     "d": "An open-range zoo.",
+     "g": "nature",
+     "spot": [
+      10.3394,
+      103.89501
+     ]
+    }
+   ]
+  },
+  {
+   "id": "condao",
+   "name": "Con Dao",
+   "vn": "Côn Đảo",
+   "lat": 8.68,
+   "lon": 106.61,
+   "activities": [
+    {
+     "id": "cd-turtle",
+     "t": "Watch sea turtles nest at night",
+     "d": "With rangers on Bay Canh island, May–October. Book through the national park.",
+     "g": "nature",
+     "spot": [
+      8.66911,
+      106.68793
+     ]
+    },
+    {
+     "id": "cd-dive",
+     "t": "Scuba and snorkel",
+     "d": "Quiet reefs and very clear water. Calmest from March to June.",
+     "g": "water nature",
+     "spot": [
+      8.69075,
+      106.73897
+     ]
+    },
+    {
+     "id": "cd-history",
+     "t": "Con Dao prison history",
+     "d": "A French-era prison and cemetery.",
+     "g": "culture",
+     "spot": [
+      8.68897,
+      106.61484
+     ]
+    },
+    {
+     "id": "cd-ride",
+     "t": "Scooter the coast road",
+     "d": "Empty roads, cliffs and beaches.",
+     "g": "adventure chill",
+     "spot": null
+    }
+   ]
+  }
+ ]
+}

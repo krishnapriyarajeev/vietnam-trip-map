@@ -1,0 +1,1031 @@
+{
+ "existing": [
+  {
+   "id": "pn-dark",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "osm node/5063396623 'Hang Tối' (cave entrance). Matches the pin.",
+   "sources": [
+    "https://junglebosstours.com/explorer/tourism-blog/phong-nha-cave-tours-compared",
+    "https://www.expedia.com/zh/things-to-do/phong-nha-cave-exploration-and-zipline-dark-cave-tour.a48140571.activity-details"
+   ]
+  },
+  {
+   "id": "pn-paradise",
+   "status": "ok",
+   "issue": "Cave is 31 km long but visitors only walk the boardwalk (about 1 km).",
+   "loc_src": "osm node/3499295493 'Động Thiên Đường' (cave entrance). Matches the pin.",
+   "sources": [
+    "https://junglebosstours.com/explorer/tourism-blog/phong-nha-cave-tours-compared",
+    "https://en.wikipedia.org/wiki/Phong_Nha-Kẻ_Bàng_National_Park"
+   ]
+  },
+  {
+   "id": "pn-boat",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "osm way/1416099209 'Động Phong Nha' (cave). The cave entrance node/3093700681 is about 150 m away.",
+   "sources": [
+    "https://junglebosstours.com/explorer/tourism-blog/phong-nha-cave-tours-compared",
+    "https://en.wikipedia.org/wiki/Phong_Nha-Kẻ_Bàng_National_Park"
+   ]
+  },
+  {
+   "id": "pn-bonglai",
+   "status": "ok",
+   "issue": "Pub With Cold Beer and The Duck Stop are in OSM. No dated 2025-26 article found for them, so check the pub is open before you go.",
+   "loc_src": "osm node/4279348989 'Pub With Cold Beer'. Matches the pin.",
+   "sources": [
+    "https://www.openstreetmap.org/node/4279348989",
+    "https://www.openstreetmap.org/node/6059919486"
+   ]
+  },
+  {
+   "id": "pn-tulan",
+   "status": "ok",
+   "issue": "Oxalis runs Tu Lan 2 days (about VND 6.7 million), mid-Nov to mid-Sep. Works for June-July.",
+   "loc_src": "osm node/14226656801 'Tú Làn Caves System' (cave entrance). Matches the pin.",
+   "sources": [
+    "https://junglebosstours.com/explorer/tourism-blog/phong-nha-cave-tours-compared",
+    "https://oxalisadventure.com/tour/hang-tien-tu-lan-overnight-discovery/mtpdf/"
+   ]
+  },
+  {
+   "id": "pn-hangen",
+   "status": "fix",
+   "issue": "Description can say the price and season. Oxalis runs Dec to mid-Sep, about VND 9.5 million, 2 days.",
+   "fix": {
+    "d": "Camp inside Hang En, one of the world's largest caves. 2 days, about VND 9.5 million. Book early."
+   },
+   "loc_src": "osm node/6358064546 'Hang Én' (cave entrance). Matches the pin.",
+   "sources": [
+    "https://oxalisadventure.com/tour/hang-en-cave-adventure/",
+    "https://junglebosstours.com/explorer/tourism-blog/phong-nha-cave-tours-compared"
+   ]
+  },
+  {
+   "id": "pn-sondoong",
+   "status": "fix",
+   "issue": "2027 slots are reported sold out (VietNamNews 12 Jan 2026, VOV 2026). Oxalis is releasing 2028 dates. Season is Jan to Aug. Only possible with a cancellation.",
+   "fix": {
+    "d": "4-day trek, about USD 3,000. 2027 slots are reported sold out. Watch for cancellations or book 2028.",
+    "f": "check"
+   },
+   "loc_src": "osm node/3157796075 'Hang Sơn Đoòng' (cave entrance). Matches the pin.",
+   "sources": [
+    "https://vietnamnews.vn/life-style/1763572/son-doong-cave-expedition-tour-fully-booked-until-2027.html",
+    "https://vovworld.vn/news/son-doong-cave-expedition-tours-fully-booked-for-2026-2027-2397156.vov5",
+    "https://oxalisadventure.com/tour/son-doong-cave-expedition/"
+   ]
+  },
+  {
+   "id": "hu-citadel",
+   "status": "ok",
+   "issue": "Ticket about VND 200,000, or VND 420,000 combo with two tombs.",
+   "loc_src": "osm node/5182931945 'Hoàng Thành Huế'. Matches the pin.",
+   "sources": [
+    "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+    "https://vietnamvacation.com.vn/hue-entrance-fee/"
+   ]
+  },
+  {
+   "id": "hu-tombs",
+   "status": "ok",
+   "issue": "Pin is on Khai Dinh tomb. Tu Duc and Minh Mang are several km away.",
+   "loc_src": "Khai Dinh tomb. Wikipedia 16.39893, 107.59029, within 20 m of the pin.",
+   "sources": [
+    "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+    "https://vietnamvacation.com.vn/hue-entrance-fee/"
+   ]
+  },
+  {
+   "id": "hu-dragon",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "Thiên Mụ Pagoda. Wikipedia 16.4536, 107.54481, within 30 m of the pin.",
+   "sources": [
+    "https://localvietnam.com/hue/hue-nightlife-things-to-do-at-night/",
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/hue-vietnam-nightlife"
+   ]
+  },
+  {
+   "id": "hu-food",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "Representative point at Đông Ba Market (Wikipedia 16.47262, 107.58850), within 30 m of the pin.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/hue-food-scene-bun-bo-hue-and-the-imperial-dishes-worth-seeking-out",
+    "https://www.willflyforfood.net/hue-food-guide/"
+   ]
+  },
+  {
+   "id": "hu-lagoon",
+   "status": "ok",
+   "issue": "Not re-verified with a dated source. Sunset at the lagoon is a standard half-day trip from Hue.",
+   "loc_src": "Not re-verified. Representative point on Tam Giang lagoon; no named OSM object found there.",
+   "sources": []
+  },
+  {
+   "id": "hu-night",
+   "status": "ok",
+   "issue": "Two zones: Pham Ngu Lao and Chu Van An for bars, and a quieter riverside promenade on Nguyen Dinh Chieu.",
+   "loc_src": "South end of Trường Tiền Bridge (osm node/14379527273 is 20 m away), where the riverside promenade starts. The bar streets Phạm Ngũ Lão and Chu Văn An are about 600 m further south.",
+   "sources": [
+    "https://localvietnam.com/hue/hue-nightlife-things-to-do-at-night/",
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/hue-vietnam-nightlife"
+   ]
+  },
+  {
+   "id": "hu-dmz",
+   "status": "fix",
+   "issue": "Pin was about 2.3 km from the Vinh Moc tunnels. Move it onto the tunnels. Full trip is 6-11 hours from Hue.",
+   "fix": {
+    "lat": 17.07467,
+    "lon": 107.1128
+   },
+   "loc_src": "osm node/1016630582 'Vịnh Mốc Tunnels Museum'. The old pin (17.055, 107.1) was about 2.3 km away.",
+   "sources": [
+    "https://gowithguide.com/vietnam/tour/hue-dmz-day-trip-from-hue-khe-sanh-hien-luong-bridge-vinh-moc-tunnels-26314",
+    "https://vietnamtourism.com/en/the-dmz-from-hue-vinh-moc-tunnels-khe-sanh-the-truth-about-vietnam-war-tours"
+   ]
+  },
+  {
+   "id": "hv-ride",
+   "status": "fix",
+   "issue": "Pin was on the pass road about 2 km south of the old fort (Hải Vân Quan). Moved onto the fort. The gate is free to enter.",
+   "fix": {
+    "lat": 16.18774,
+    "lon": 108.1313
+   },
+   "loc_src": "osm way/466418347 'Hải Vân Quan' (attraction), the old hilltop fort. The old pin was on the road about 2 km south.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/H%E1%BA%A3i_V%C3%A2n_Pass",
+    "https://danangfantasticity.com/en/news/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites"
+   ]
+  },
+  {
+   "id": "hv-langco",
+   "status": "ok",
+   "issue": "Not re-verified with a dated source.",
+   "loc_src": "Not matched to a named OSM object. It is inside the Lăng Cô bay beach arc (osm way/256675637 'Lăng Cô' beach is about 2 km away). Representative point.",
+   "sources": []
+  },
+  {
+   "id": "hv-elephant",
+   "status": "fix",
+   "issue": "Open, but crowded and commercial at weekends. Entry about VND 50,000 to 220,000 depending on huts and extras.",
+   "fix": {
+    "d": "A jungle stream with rock pools for a swim. Busy at weekends, so go on a weekday morning."
+   },
+   "loc_src": "osm node/2986522611 'Suối Voi'. Matches the pin.",
+   "sources": [
+    "https://goodmorning-hoian.com/en/elephant-spring-in-hue/",
+    "https://localvietnam.com/hue/elephant-springs-suoi-voi/"
+   ]
+  },
+  {
+   "id": "dn-fire",
+   "status": "fix",
+   "issue": "2026 edition ran 30 May to 11 July, all competition nights on Saturdays, tickets VND 1-4 million. 2027 dates not announced yet (2026 dates came out in March).",
+   "fix": {
+    "d": "Saturday night shows. The 2026 edition ran 30 May to 11 July. Seats VND 1 to 4 million. 2027 dates not out yet."
+   },
+   "loc_src": "Riverside at Trần Hưng Đạo (osm way/693091566), where the VTV article places the grandstands. Representative point.",
+   "sources": [
+    "https://english.vtv.vn/news/da-nang-international-fireworks-festival-to-take-place-from-may-30-to-july-11-20260312131235919.htm",
+    "https://www.timeout.com/asia/news/da-nang-fireworks-festival-when-to-go-what-to-know-and-how-to-get-tickets-040626"
+   ]
+  },
+  {
+   "id": "dn-bana",
+   "status": "ok",
+   "issue": "Ticket about VND 1,000,000 for foreigners (2026). Cable car ticket is valid for 3 days from 2026.",
+   "loc_src": "osm way/683416736 'Cầu Vàng' (Golden Bridge). Matches the pin within 20 m.",
+   "sources": [
+    "https://danangfantasticity.com/en/news/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites",
+    "https://en.wikipedia.org/wiki/Ba_Na_Hills"
+   ]
+  },
+  {
+   "id": "dn-sontra",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "osm way/486703049 'Chùa Linh Ứng' (Lady Buddha pagoda), within 60 m of the pin.",
+   "sources": [
+    "https://vinpearl.com/en/da-nang-paragliding-guide",
+    "https://www.weekendnotes.com/son-tra-peninsula-da-nang/"
+   ]
+  },
+  {
+   "id": "dn-para",
+   "status": "fix",
+   "issue": "Description said it is a swap for bungee. Bungee is removed. Prices about VND 1.2-2 million. Flights depend on wind.",
+   "fix": {
+    "d": "Fly over the beach with a pilot from the Son Tra summit. About VND 1.2 to 2 million, wind permitting."
+   },
+   "loc_src": "osm node/1538334281 'Ban Co Peak' (viewpoint), the paragliding launch area. Matches the pin.",
+   "sources": [
+    "https://vinpearl.com/en/da-nang-paragliding-guide",
+    "https://gtrip.vn/travel-blogs/paragliding-in-da-nang"
+   ]
+  },
+  {
+   "id": "dn-bungee",
+   "status": "remove",
+   "issue": "No bungee at Ba Na Hills found on the official Sun World page, Ba Na guides, or Wikipedia. Only one tour-company blog lists a Da Nang bungee, with no operator name. Remove.",
+   "sources": [
+    "https://sunworld.vn/en/banahills",
+    "https://thesmartlocal.com/vietnam/ba-na-hills-guide/",
+    "https://en.wikipedia.org/wiki/Ba_Na_Hills"
+   ]
+  },
+  {
+   "id": "dn-marble",
+   "status": "ok",
+   "issue": "Ticket VND 40,000, open 07:00 to 17:00.",
+   "loc_src": "osm node/1758586662 'Thuỷ Sơn' (attraction), within 80 m of the pin.",
+   "sources": [
+    "https://danangfantasticity.com/en/news/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites",
+    "https://en.wikipedia.org/wiki/Ng%C5%A9_H%C3%A0nh_S%C6%A1n"
+   ]
+  },
+  {
+   "id": "dn-beach",
+   "status": "ok",
+   "issue": "Public beach. Summer is the calm swimming season.",
+   "loc_src": "My Khe beach. Shower nodes on the sand (e.g. osm node/5281439726) are 100 m west of the pin.",
+   "sources": [
+    "https://danangfantasticity.com/cn/travel-information/da-nang-weather-and-seasonal-experiences",
+    "https://www.vietnamairlines.com/gr/en/plan-book/travel/travel-guide/best-time-to-visit-da-nang-vietnam"
+   ]
+  },
+  {
+   "id": "dn-surf",
+   "status": "fix",
+   "issue": "Season note is right (waves Sept to March), so it stays off for June-July. Pin was in the sea. Move it to the beach.",
+   "fix": {
+    "lat": 16.07497,
+    "lon": 108.24618
+   },
+   "loc_src": "osm node/4766029634 (water sports) on My Khe beach. The old pin was about 500 m out in the sea.",
+   "sources": [
+    "https://danangfantasticity.com/cn/travel-information/da-nang-weather-and-seasonal-experiences"
+   ]
+  },
+  {
+   "id": "dn-dragon",
+   "status": "fix",
+   "issue": "Operator told Tuoi Tre (24 Aug 2026) shows are normally Friday, Saturday and Sunday at 21:00. Another 2026 guide says Saturday and Sunday only. Extra nights on holidays.",
+   "fix": {
+    "d": "The bridge breathes fire and water at 21:00, normally Friday to Sunday. Check the night before."
+   },
+   "loc_src": "Dragon Bridge. Wikipedia 16.06111, 108.22667 is within 130 m of the pin.",
+   "sources": [
+    "https://news.tuoitre.vn/da-nangs-dragon-bridge-to-stage-six-consecutive-fire-shows-for-national-day-103260824211245513.htm",
+    "https://www.vietnamtourism.com/en/dragon-bridge-in-da-nang-fire-show-times-and-the-best-photo-spots"
+   ]
+  },
+  {
+   "id": "dn-bars",
+   "status": "ok",
+   "issue": "General activity, not re-verified with a dated source.",
+   "loc_src": "An Thượng bar streets. The pin is among osm nodes such as 'Siren Bar' (node/5408954521) and 'Tam's Pub and Surf Shop' (node/4714907590), within 150 m.",
+   "sources": []
+  },
+  {
+   "id": "dn-market",
+   "status": "ok",
+   "issue": "Two markets about 1 km apart. Pin is on Han Market. Con Market is the bigger food market.",
+   "loc_src": "osm way/204885903 'Chợ Hàn'. Matches the pin. Chợ Cồn is way/204790989, about 1 km west.",
+   "sources": [
+    "https://www.inyourpocket.com/vietnam/da-nang/articles/what-to-eat-in-da-nang",
+    "https://vietnam.travel/things-to-do/foodie-guide-da-nang"
+   ]
+  },
+  {
+   "id": "ha-lantern",
+   "status": "ok",
+   "issue": "Dates checked. Hoi An lantern night is the 14th lunar day. 18 June 2027 = 14/5 lunar, 17 July 2027 = 14/6 lunar. Evenings, about 18:00 to 22:00.",
+   "loc_src": "osm way/39268284 'Chùa Cầu' (Japanese Bridge). Matches the pin.",
+   "sources": [
+    "https://junglebosstours.com/explorer/tourism-blog/hoi-an-lantern-festival",
+    "https://www.xemlicham.com/am-lich/nam/2027/thang/6",
+    "https://www.xemlicham.com/am-lich/nam/2027/thang/7"
+   ]
+  },
+  {
+   "id": "ha-old",
+   "status": "ok",
+   "issue": "Old town ticket VND 120,000 for foreigners (5 sites).",
+   "loc_src": "Old town near Trần Phú, about 70 m from osm node/4889357333 'Faifo Coffee'. Representative point.",
+   "sources": [
+    "https://danangfantasticity.com/en/news/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites",
+    "https://junglebosstours.com/explorer/tourism-blog/hoi-an-lantern-festival"
+   ]
+  },
+  {
+   "id": "ha-cafes",
+   "status": "fix",
+   "issue": "Pin was empty. Added a point in the old town. See new cafe items for specific places.",
+   "fix": {
+    "lat": 15.8774,
+    "lon": 108.328
+   },
+   "loc_src": "Representative point on Tran Phu street, about 50 m from osm node/4889357333 'Faifo Coffee'.",
+   "sources": [
+    "https://nomadsbeyond.com/best-hoi-an-cafes/",
+    "https://vietnamspot.ru/en/blog/hoi-an-cafes"
+   ]
+  },
+  {
+   "id": "ha-boat",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "Riverside by An Hội Bridge (osm way/35952574 is about 200 m away). Representative point.",
+   "sources": [
+    "https://junglebosstours.com/explorer/tourism-blog/hoi-an-lantern-festival",
+    "https://hoianprivatecar.com/2020/10/09/hoi-an-lantern-festival"
+   ]
+  },
+  {
+   "id": "ha-basket",
+   "status": "fix",
+   "issue": "Pin moved 320 m onto a named basket boat site in the same coconut forest. Entry about VND 30,000 plus boat VND 150,000-250,000 per boat. Dan Tri (May 2026) says about 1,000 residents work in basket boat tourism.",
+   "fix": {
+    "lat": 15.87614,
+    "lon": 108.37379
+   },
+   "loc_src": "osm node/12295680120 'Coconut Basket boat tour - Rừng dừa bảy mẫu'. The old pin was about 320 m away in the same forest.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/basket-boats-in-hoi-an-a-complete-guide-to-the-cam-thanh-coconut-forest",
+    "https://dtinews.dantri.com.vn/print/20260501060603468.htm"
+   ]
+  },
+  {
+   "id": "ha-cycle",
+   "status": "ok",
+   "issue": "General activity, not re-verified with a dated source.",
+   "loc_src": "osm node/3079969135 'Trà Quế'. Matches the pin.",
+   "sources": []
+  },
+  {
+   "id": "ha-cook",
+   "status": "ok",
+   "issue": "General activity, not re-verified with a dated source.",
+   "loc_src": "osm way/35952504 'Chợ Hội An' (central market). Matches the pin within 30 m.",
+   "sources": []
+  },
+  {
+   "id": "ha-tailor",
+   "status": "fix",
+   "issue": "Pin was empty. Added a point in the old town. General activity, not re-verified with a dated source.",
+   "fix": {
+    "lat": 15.87704,
+    "lon": 108.3326
+   },
+   "loc_src": "osm way/35952591 'Chợ vải Hội An' (fabric market), a sensible point for tailors.",
+   "sources": []
+  },
+  {
+   "id": "ha-lanternmake",
+   "status": "fix",
+   "issue": "Pin was empty. Added a point in the old town. General activity, not re-verified with a dated source.",
+   "fix": {
+    "lat": 15.87723,
+    "lon": 108.32571
+   },
+   "loc_src": "Representative point on Nguyễn Thị Minh Khai street, old town (osm node/2091401458 is at no. 6).",
+   "sources": []
+  },
+  {
+   "id": "ha-market",
+   "status": "ok",
+   "issue": "Night market on An Hoi island. Not re-verified with a dated source.",
+   "loc_src": "osm node/6099308589 'Chợ Đêm' (night market). Matches the pin.",
+   "sources": []
+  },
+  {
+   "id": "ha-myson",
+   "status": "ok",
+   "issue": "Ticket VND 150,000, open 06:00 to 18:00.",
+   "loc_src": "osm way/198804483 'Thánh địa Mỹ Sơn'. The pin is about 160 m away.",
+   "sources": [
+    "https://danangfantasticity.com/en/news/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites",
+    "https://danangfantasticity.com/en/news/everything-you-need-to-know-about-visiting-hours-and-cultural-performances-at-my-son-sanctuary"
+   ]
+  },
+  {
+   "id": "ha-anbang",
+   "status": "ok",
+   "issue": "The beach faces east, so the sun sets behind the village, not over the sea. Still a good evening drink spot.",
+   "loc_src": "An Bàng beach bar strip: osm node/4308384591 'Soul Kitchen' and node/4221031594 'The H`mong Sisters' are within 100 m of the pin.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/an-bang-beach-hoi-an-2026-practical-guide-to-access-costs",
+    "https://localvietnam.com/quang-nam/hoi-an/an-bang-beach-hoi-an/"
+   ]
+  },
+  {
+   "id": "ch-snorkel",
+   "status": "ok",
+   "issue": "Cham Islands entry VND 70,000 plus VND 20,000 fee.",
+   "loc_src": "General activity. The pin is on the east side of the main island near osm node/11632218898 'Hòn Biền'. Tours snorkel in several bays.",
+   "sources": [
+    "https://danangfantasticity.com/en/news/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites",
+    "https://en.wikipedia.org/wiki/Cham_Islands"
+   ]
+  },
+  {
+   "id": "ch-dive",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "General activity. Dive sites are offshore on the east side. Representative point.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cham_Islands",
+    "https://danangfantasticity.com/en/news/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites"
+   ]
+  },
+  {
+   "id": "ch-stay",
+   "status": "ok",
+   "issue": "Overnight stays are possible but few sources describe them. Book a homestay ahead.",
+   "loc_src": "osm node/345550333 'Bãi Làng' (the village). Matches the pin.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cham_Islands",
+    "https://www.travelocity.com/things-to-do/cham-island-day-tour-with-snorkeling-and-spa-option.a50399178.activity-details"
+   ]
+  },
+  {
+   "id": "ls-crater",
+   "status": "ok",
+   "issue": "Thoi Loi is best in late afternoon. To Vo arch frames sunrise and sunset and is crowded at golden hour. Avoid the summit alone at dusk (May 2026 guide).",
+   "loc_src": "osm node/2714921060 'Núi Thới Lới' (volcano). Matches the pin.",
+   "sources": [
+    "https://localvietnam.com/quang-ngai/ly-son-island/",
+    "https://en.wikipedia.org/wiki/L%C3%BD_S%C6%A1n_District"
+   ]
+  },
+  {
+   "id": "ls-be",
+   "status": "fix",
+   "issue": "No source mentions a glass-bottom boat. Be Island has better reefs than the main island. Speedboats leave the west port about 07:00-10:00 and return after 3 hours. Best months March to September.",
+   "fix": {
+    "d": "Be Island has better reefs than the main island. Boats leave the west port 07:00 to 10:00."
+   },
+   "loc_src": "osm node/4768917338 'Đảo Bé'. Matches the pin.",
+   "sources": [
+    "https://localvietnam.com/quang-ngai/ly-son-island/",
+    "https://vietnamcoracle.com/ly-son-island-travel-guide"
+   ]
+  },
+  {
+   "id": "ls-food",
+   "status": "fix",
+   "issue": "Garlic is confirmed. The garlic salad (gỏi tỏi) is not mentioned in the sources found, so the title is softened. Pin was empty, added a point in An Vinh town.",
+   "fix": {
+    "t": "Seafood and Ly Son garlic",
+    "d": "Fresh seafood and dishes with Ly Son garlic, which is small and strong. Try garlic products as gifts.",
+    "lat": 15.38946,
+    "lon": 109.1192
+   },
+   "loc_src": "osm node/12543250796 'Đồng Hộ An Hải', in the An Hai / An Vinh town area. Representative point.",
+   "sources": [
+    "https://localvietnam.com/quang-ngai/ly-son-island/",
+    "https://en.wikipedia.org/wiki/L%C3%BD_S%C6%A1n_District"
+   ]
+  },
+  {
+   "id": "qn-kyco",
+   "status": "fix",
+   "issue": "Ky Co has little reef. The good snorkelling is at Hon Kho, not Bai Dua (Bai Dai is a wild surf beach). Boats run April to September; in winter Ky Co is reached by road.",
+   "fix": {
+    "t": "Ky Co beach and Hon Kho snorkelling",
+    "d": "Turquoise cove at Ky Co. Snorkel at Hon Kho, which has the better reef. Boats run April to September."
+   },
+   "loc_src": "osm node/3619562896 'Kỳ Co' (beach). Matches the pin.",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/quy-nhon-beaches",
+    "https://www.klook.com/activity/21168-ky-co-hon-kho-quy-nhon/?aid=132038"
+   ]
+  },
+  {
+   "id": "qn-eogio",
+   "status": "fix",
+   "issue": "Eo Gio faces the sea to the east, so sunrise is the better time. Sunset is not over the sea. No swimming (rip). Entry about VND 22,000-40,000.",
+   "fix": {
+    "t": "Eo Gio cliff walk at sunrise",
+    "d": "A cliff path above the sea. Go at sunrise, before the coaches at 07:00. No swimming. Entry VND 22,000 to 40,000."
+   },
+   "loc_src": "osm node/6339512329 'Eo Gio' (ticket office). Matches the pin.",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/quy-nhon-beaches",
+    "https://localvietnam.com/binh-dinh/eo-gio/"
+   ]
+  },
+  {
+   "id": "qn-ganh",
+   "status": "ok",
+   "issue": "Open. Entry VND 40,000. The site is now in Dak Lak province (Phu Yen merged in 2025). Check the pin.",
+   "loc_src": "osm way/1229067977 'Gành Đá Đĩa' (rock formation). Matches the pin. Wikipedia gives 13.335, 109.298, about 2 km away, but OSM maps the rocks themselves here.",
+   "sources": [
+    "https://vneconomy.vn/phu-yen-tang-gia-ve-tham-quan-ganh-da-dia-bai-mon-mui-dien.htm",
+    "https://vinpearl.com/vi/ganh-da-dia-phu-yen"
+   ]
+  },
+  {
+   "id": "qn-food",
+   "status": "fix",
+   "issue": "Pin was empty. Added a point on the beach road.",
+   "fix": {
+    "lat": 13.77168,
+    "lon": 109.24007
+   },
+   "loc_src": "osm node/5556698364 'Hai san 114', a seafood restaurant on the Xuân Diệu beach road.",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/quy-nhon-beaches",
+    "https://www.lonelyplanet.com/articles/guide-to-quy-nhon-vietnam"
+   ]
+  },
+  {
+   "id": "qn-cham",
+   "status": "ok",
+   "issue": "",
+   "loc_src": "osm node/1534828632 'Tháp Đôi'. Matches the pin.",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/quy-nhon-beaches",
+    "https://www.lonelyplanet.com/articles/guide-to-quy-nhon-vietnam"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "place": "hue",
+   "id": "hu-festweek",
+   "t": "Hue International Festival Week",
+   "d": "Street shows and parades at Hue's heritage sites. Dates are published: 6 to 10 June 2027.",
+   "g": "festival culture night",
+   "try": "",
+   "jj": "yes",
+   "when": "6-10 June 2027 (announced Nov-Dec 2026). Programme details not out yet.",
+   "lat": 16.46697,
+   "lon": 107.57978,
+   "loc_src": "osm relation/8543709 'Quảng trường Ngọ Môn' (Ngo Mon Gate Square). Events are spread over heritage sites; this is the main heritage venue.",
+   "sources": [
+    "https://vietnamnet.vn/en/hue-to-host-international-light-and-music-festivals-in-2027-2578132.html",
+    "https://en.vietnamplus.vn/hue-festival-to-reach-new-heights-as-city-seeks-to-become-asean-festival-city-post356605.vnp"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hue",
+   "id": "hu-light",
+   "t": "Hue International Light Festival",
+   "d": "Light art along the Perfume River and Truong Tien Bridge. Dates are published: 11 to 13 June 2027.",
+   "g": "festival night photo",
+   "try": "",
+   "jj": "yes",
+   "when": "11-13 June 2027 (announced Nov-Dec 2026). Evenings, along the river.",
+   "lat": 16.46889,
+   "lon": 107.58887,
+   "loc_src": "osm node/14379527273 'Cầu Trường Tiền' (Truong Tien Bridge), a named venue in VietnamPlus.",
+   "sources": [
+    "https://vietnamnet.vn/en/hue-to-host-international-light-and-music-festivals-in-2027-2578132.html",
+    "https://en.vietnamplus.vn/hue-festival-to-reach-new-heights-as-city-seeks-to-become-asean-festival-city-post356605.vnp"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hue",
+   "id": "hu-lotus",
+   "t": "Tinh Tam Lake lotus season",
+   "d": "White lotus peak in June. A 3-day lotus festival ran 19 to 21 June in 2026. 2027 dates not out yet.",
+   "g": "nature photo festival",
+   "try": "",
+   "jj": "yes",
+   "when": "Bloom April-July, peak June. Go just after sunrise. 2026 festival: 19-21 June at Bong Lai islet.",
+   "lat": 16.47756,
+   "lon": 107.57595,
+   "loc_src": "centre of osm relation/1843591 'Hồ Tịnh Tâm' (Tinh Tam lake). The 2026 festival was on Bong Lai islet in this lake.",
+   "sources": [
+    "https://english.vtv.vn/news/lotus-festival-lights-up-hues-summer-20260615102600492.htm",
+    "https://news.tuoitre.vn/in-vietnam-do-not-miss-hues-spectacular-lotus-season-in-full-bloom-103260630172604404.htm"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hue",
+   "id": "hu-wonder",
+   "t": "Hue Wonderverse Music Fest",
+   "d": "Music festival in Hue, 28 August to 1 September 2027. Falls after your trip, noted for a later visit.",
+   "g": "festival night",
+   "try": "",
+   "jj": "off",
+   "when": "28 Aug - 1 Sep 2027 (announced Nov-Dec 2026).",
+   "lat": 16.46697,
+   "lon": 107.57978,
+   "loc_src": "venue not published. Used osm relation/8543709 'Quảng trường Ngọ Môn' as a central Hue festival point.",
+   "sources": [
+    "https://vietnamnet.vn/en/hue-to-host-international-light-and-music-festivals-in-2027-2578132.html",
+    "https://en.vietnamplus.vn/hue-festival-to-reach-new-heights-as-city-seeks-to-become-asean-festival-city-post356605.vnp"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "quynhon",
+   "id": "qn-summerfest",
+   "t": "Quy Nhon summer tourism festival",
+   "d": "Opening concert, art kites and beach events in June. The 2026 festival opened on 20 June. 2027 dates not out yet.",
+   "g": "festival night chill",
+   "try": "",
+   "jj": "check",
+   "when": "Usual pattern: opens in June. 2026 opening: 20 June at Nguyen Tat Thanh Square; kite festival 19-21 June.",
+   "lat": 13.77717,
+   "lon": 109.22624,
+   "loc_src": "osm node/1532359114 'Tượng đài Quang Trung - Nguyễn Huệ', Quy Nhon centre. The 2026 opening square (Nguyen Tat Thanh Square) was not found in OSM.",
+   "sources": [
+    "https://news.tuoitre.vn/thousands-join-summer-tourism-festival-opening-in-vietnams-gia-lai-103260621153128439.htm",
+    "https://en.baogialai.com.vn/gia-lai-launches-2026-summer-tourism-festival-with-coast-to-highlands-events-to-boost-visitor-growth-post2284.amp"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "danang",
+   "id": "dn-sunfest",
+   "t": "Sun Fest at Ba Na Hills",
+   "d": "A summer-long season of shows, craft beer and flower gardens on the hill. The 2027 edition is not announced yet.",
+   "g": "festival night",
+   "try": "",
+   "jj": "check",
+   "when": "2026 edition ran through the summer (opened April). 2027 dates not out yet.",
+   "lat": 15.99496,
+   "lon": 107.99638,
+   "loc_src": "osm way/683416736 'Cầu Vàng' (Golden Bridge), used as the Ba Na Hills centre point.",
+   "sources": [
+    "https://danangfantasticity.com/en/news/sun-fest-2026-at-ba-na-hills-brings-a-grand-celebration-of-art-cuisine-and-beer",
+    "https://en.vietnamplus.vn/sun-festival-opens-multi-experience-celebration-atop-nui-chua-peak-post341511.vnp"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "danang",
+   "id": "dn-jardin",
+   "t": "Le Jardin D'Amour flower gardens",
+   "d": "Nine themed gardens with 100+ flower kinds, including summer hydrangeas. Open 08:00 to 19:00 at Ba Na Hills.",
+   "g": "nature photo",
+   "try": "",
+   "jj": "yes",
+   "when": "Best 08:00-10:00 or 15:00-17:00. Little shade. Hydrangeas shown in summer 2026 promotion.",
+   "lat": 15.99648,
+   "lon": 107.99467,
+   "loc_src": "osm way/1109970002 'Le Jardin D’Amour'.",
+   "sources": [
+    "https://sunparadiseland.com/SunParadiseLandDaNang/tin-tuc/vuon-hoa-le-jardin-damour-ba-na-hills-cam-nang-az-2025-7688",
+    "https://danangfantasticity.com/en/news/sun-fest-2026-at-ba-na-hills-brings-a-grand-celebration-of-art-cuisine-and-beer"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hoian",
+   "id": "ha-bougain",
+   "t": "Bougainvillea in the old town",
+   "d": "Pink and orange blooms spill over the yellow walls. Peak March to June, strong in May and June.",
+   "g": "photo culture",
+   "try": "",
+   "jj": "yes",
+   "when": "Best March-June. Try Tran Phu, Nguyen Thai Hoc and Bach Dang streets, early morning.",
+   "lat": 15.87712,
+   "lon": 108.32602,
+   "loc_src": "osm way/39268284 'Chùa Cầu' (Japanese Bridge), at the Tran Phu end of the old town where the sources point.",
+   "sources": [
+    "https://hoiandaytrip.com/hoi-an-bougainvillea/",
+    "https://danangfantasticity.com/discovery/traverse-danang-hoian-during-bougainvillea-blooming-season"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "danang",
+   "id": "dn-marina",
+   "t": "Son Tra Marina Cafe",
+   "d": "Santorini style cafe with white domes and blue shutters by the sea. Go before 08:30, it is busy after 09:00.",
+   "g": "cafe photo",
+   "try": "Cà phê sữa đá (iced milk coffee), cà phê muối (salt coffee), cà phê cốt dừa (coconut coffee)",
+   "jj": "yes",
+   "when": "Reported hours 07:00-21:30. Hoang Sa Street, at the entrance to Son Tra.",
+   "lat": 16.09739,
+   "lon": 108.2668,
+   "loc_src": "No OSM POI. Decoded the Plus Code 37W8+XP3 shown on the Trip.com listing (Ho Xanh, Tho Quang). The point is about 200 m from OSM lake way/140401174 (Ho Xanh). Medium confidence.",
+   "sources": [
+    "https://goodmorning-hoian.com/en/son-tra-marina-danang/",
+    "https://hoiandaytrip.com/son-tra-marina-da-nang/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "danang",
+   "id": "dn-xliii",
+   "t": "XLIII Specialty Coffee",
+   "d": "Specialty coffee with big windows and an outdoor koi pond. Popular for photos.",
+   "g": "cafe photo chill",
+   "try": "Specialty arabica coffee (cà phê specialty)",
+   "jj": "yes",
+   "when": "422 Ngo Thi Si Street. Check hours before you go.",
+   "lat": 16.04808,
+   "lon": 108.24595,
+   "loc_src": "osm way/1181332013 'XLIII Specialty Coffee', 422 Đường Ngô Thì Sĩ.",
+   "sources": [
+    "https://sunparadiseland.com/SunParadiseLandDaNang/tin-tuc/beautiful-cafes-in-da-nang-top-photo-worthy-spots-for-indian-travellers-39111",
+    "https://thesmartlocal.com/vietnam/instagram-worthy-cafes-danang/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hoian",
+   "id": "ha-faifo",
+   "t": "Faifo Coffee rooftop",
+   "d": "Rooftop over the old town's red tile roofs, at 130 Tran Phu. Busy, so go early or near sunset.",
+   "g": "cafe photo",
+   "try": "Faifo Special coffee, cà phê dừa (coconut coffee)",
+   "jj": "yes",
+   "when": "Mon-Thu 08:00-21:30, Fri-Sun from 07:30. Drinks about VND 45,000-85,000.",
+   "lat": 15.87723,
+   "lon": 108.32813,
+   "loc_src": "osm node/4889357333 'Faifo Coffee', 130 Trần Phú.",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/faifo-coffee-hoi-an-21200",
+    "https://vietnamspot.ru/en/blog/hoi-an-cafes"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hoian",
+   "id": "ha-reaching",
+   "t": "Reaching Out Teahouse",
+   "d": "Quiet tea house with antique teapots and soft light, staffed by people who are deaf or hard of hearing.",
+   "g": "cafe chill culture",
+   "try": "Trà sen (lotus tea), trà gừng (ginger tea), homemade cookies",
+   "jj": "yes",
+   "when": "Hours differ by source (08:00-20:00 or 10:00-19:30). 131 Tran Phu Street.",
+   "lat": 15.87704,
+   "lon": 108.32724,
+   "loc_src": "osm way/632030501 'Reaching out Teahouse', 131 Trần Phú.",
+   "sources": [
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/coffee-hoi-an",
+    "https://vietnamspot.ru/en/blog/hoi-an-cafes"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hue",
+   "id": "hu-tan",
+   "t": "tan. cafe on Dinh Tien Hoang",
+   "d": "Modern cafe near the citadel that young locals like. Known for corn coffee and a coconut coffee with banana chips.",
+   "g": "cafe photo chill",
+   "try": "Cà phê bắp (corn coffee), Banutfee (coconut coffee with banana chips and coconut)",
+   "jj": "yes",
+   "when": "86 Dinh Tien Hoang. There is a second branch on Pham Hong Thai. Check hours before you go.",
+   "lat": 16.47331,
+   "lon": 107.58156,
+   "loc_src": "osm node/11893036369 'tan.', 86 Đinh Tiên Hoàng.",
+   "sources": [
+    "https://www.willflyforfood.net/hue-coffee-guide",
+    "https://www.vietjetair.com/en/pages/5-must-visit-coffee-shops-in-hue-1719020453584"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hoian",
+   "id": "ha-memories",
+   "t": "Hoi An Memories show",
+   "d": "A one hour night show with about 500 performers on an island by the old town. Starts 20:00. Closed Tuesdays.",
+   "g": "night culture",
+   "try": "",
+   "jj": "yes",
+   "when": "Show 20:00-21:00, park opens 17:00, closed Tuesdays. Tickets about VND 400,000-1,200,000.",
+   "lat": 15.8751,
+   "lon": 108.34061,
+   "loc_src": "osm way/14131302 'Hoi An Memories Land' (theme_park).",
+   "sources": [
+    "https://www.vietnamtourism.com/en/hoi-an-shows-hoi-an-memories-the-teh-dar-bamboo-circus",
+    "https://hoianmemoriesland.com/vi/kham-pha-show-dien-thuc-canh-ky-uc-hoi-an-co-gi-d92?lang=en"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "danang",
+   "id": "dn-pinkchurch",
+   "t": "Da Nang Cathedral (Pink Church)",
+   "d": "Pink Gothic church with a rooster weather vane in the city centre. Free. Use the Yen Bai side gate.",
+   "g": "photo culture",
+   "try": "",
+   "jj": "yes",
+   "when": "Visits Mon-Sat 08:00-11:30 and 13:30-16:30. Dress modestly. 156 Tran Phu.",
+   "lat": 16.06671,
+   "lon": 108.22302,
+   "loc_src": "osm way/404714309 'Nhà thờ Chính tòa Đà Nẵng', 156 Trần Phú.",
+   "sources": [
+    "https://localvietnam.com/da-nang/da-nang-cathedral/",
+    "https://www.vietnamtourism.com/en/da-nang-cathedral-pink-church-hours-dress-code-mass-times"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hue",
+   "id": "hu-thanhtoan",
+   "t": "Thanh Toan tile-roofed bridge",
+   "d": "A covered bridge over 250 years old in rice fields east of Hue. Open 24 hours, entry about VND 30,000.",
+   "g": "photo culture chill",
+   "try": "",
+   "jj": "yes",
+   "when": "Open 24 h (guide updated Jan 2026). Morning for the market, evening for lights.",
+   "lat": 16.46679,
+   "lon": 107.6427,
+   "loc_src": "osm way/683524977 'Cầu ngói Thanh Toàn'. Matches the vi.wikipedia coordinates (16.46677, 107.64269).",
+   "sources": [
+    "https://hue.gov.vn/Visitor/Visitor-detail/tid/Thanh-Toan-tile-roofed-bridge-the-national-art-and-architecture-relic/newsid/66CDBF07-643C-4826-AAD2-AEE70103217F/cid/3767922B-623D-4E43-9227-AEE800E3A12F",
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/thanh-toan-bridge"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hue",
+   "id": "hu-thuytien",
+   "t": "Thuy Tien Lake abandoned water park",
+   "d": "Old dragon shaped water park on a pine hill, 10 km from Hue. Now a free community park. Skip the old slides.",
+   "g": "photo adventure",
+   "try": "",
+   "jj": "yes",
+   "when": "Daytime. Reopened as a community park in 2025. Paths are damaged and slippery after rain.",
+   "lat": 16.40959,
+   "lon": 107.57635,
+   "loc_src": "osm way/1453749845 'Ho Thuy Tien' (attraction). The dragon aquarium (way/239985079) is about 270 m away.",
+   "sources": [
+    "https://nguoiquansat.vn/viet-nam-co-mot-cong-vien-rong-50ha-tung-bi-bo-hoang-gan-2-thap-ky-duoc-bao-chi-quoc-te-nhieu-lan-nhac-ten-khung-canh-hau-tan-the-hut-du-khach-den-tham-quan-308951.html",
+    "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/thuy-tien-lake",
+    "https://en.wikipedia.org/wiki/H%E1%BB%93_Th%E1%BB%A7y_Ti%C3%AAn"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hoian",
+   "id": "ha-banhmi",
+   "t": "Bánh Mì Phượng",
+   "d": "Hoi An's most famous bánh mì stall, at 2B Phan Chu Trinh. About VND 30,000 to 45,000 each.",
+   "g": "food",
+   "try": "Bánh mì thập cẩm (mixed pork and pâté, about VND 40,000)",
+   "jj": "yes",
+   "when": "Daily 06:30-21:00. Reopened Dec 2023 after a 3 month closure for a 2023 food poisoning case.",
+   "lat": 15.87848,
+   "lon": 108.33201,
+   "loc_src": "osm node/4279536690 'Banh Mi Phuong', 2B Phan Châu Trinh.",
+   "sources": [
+    "https://hoiandaytrip.com/banh-mi-phuong-hoi-an/",
+    "https://www.vietnamairlines.com/dk/en/plan-book/travel/travel-guide/banh-mi-hoi-an"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hoian",
+   "id": "ha-caulau",
+   "t": "Cao Lầu Thanh",
+   "d": "Old family shop for cao lầu, Hoi An's own noodle dish. Thick noodles, pork, greens and crackers.",
+   "g": "food",
+   "try": "Cao lầu (Hoi An noodles with pork and crackers, about VND 40,000)",
+   "jj": "yes",
+   "when": "Daily about 06:30-13:30. 26 Thai Phien Street. Small and hot at midday.",
+   "lat": 15.88169,
+   "lon": 108.32839,
+   "loc_src": "osm node/7147171785 'Quan Cao Lau Thanh noodle shop', 26 Thái Phiên.",
+   "sources": [
+    "https://www.vietnamtourism.com/vi/cao-lau-cam-nang-toan-dien-ve-mon-an-bieu-tuong-nhat-cua-hoi",
+    "https://mia.vn/cam-nang-du-lich/top-6-quan-cao-lau-hoi-an-ngon-tru-danh-nhat-dinh-phai-thu-khi-den-pho-co-307"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hoian",
+   "id": "ha-comga",
+   "t": "Cơm gà Bà Buội",
+   "d": "Old Hoi An chicken rice shop at 22 Phan Chu Trinh. Come around 11:00 to find a seat.",
+   "g": "food",
+   "try": "Cơm gà xé (shredded chicken rice, about VND 55,000), cháo gà (chicken porridge), cao lầu",
+   "jj": "yes",
+   "when": "About 10:30-20:00. Some diners say it is not what it was, so compare with Bà Nga at no. 8.",
+   "lat": 15.87849,
+   "lon": 108.33043,
+   "loc_src": "osm node/4120953690, an address node '22 Phan Châu Trinh' (no business name in OSM).",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/quan-com-ga-ba-buoi-hoi-an-18820",
+    "https://vnexpress.net/nuc-long-com-ga-ba-buoi-o-hoi-an-3124427.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "danang",
+   "id": "dn-miquang1a",
+   "t": "Mì Quảng 1A",
+   "d": "A shop built around Da Nang's noodle dish. Michelin listed. At 1A Hai Phong Street.",
+   "g": "food",
+   "try": "Mì Quảng đặc biệt (special bowl: pork, shrimp, chicken, egg)",
+   "jj": "yes",
+   "when": "Walk-ins only. Check hours before you go.",
+   "lat": 16.07238,
+   "lon": 108.21913,
+   "loc_src": "osm node/4430077491 'Mi Quang 1A'.",
+   "sources": [
+    "https://guide.michelin.com/en/da-nang-region/da-nang_2984390/restaurant/mi-quang-1a",
+    "https://danangfantasticity.com/en/news/complete-guide-to-michelin-recognized-restaurants-in-da-nang-2026"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "danang",
+   "id": "dn-banhxeo",
+   "t": "Bánh xèo Bà Dưỡng",
+   "d": "Crispy pancakes with a rich peanut sauce, down an alley at K280/23 Hoang Dieu. Michelin listed, often full.",
+   "g": "food",
+   "try": "Bánh xèo (crispy pancake), nem lụi (grilled pork skewers)",
+   "jj": "yes",
+   "when": "Daily about 09:00-21:30. Go off-peak to avoid a wait.",
+   "lat": 16.0588,
+   "lon": 108.21603,
+   "loc_src": "osm node/4541527689 'Bà Dưỡng', 23 Kiệt 280 Hoàng Diệu.",
+   "sources": [
+    "https://guide.michelin.com/hr/en/da-nang-region/da-nang_2984390/restaurant/banh-xeo-ba-duong",
+    "https://saigoneer.com/vietnam-street-food-restaurants/25820-hẻm-gems-in-đà-nẵng,-bánh-xèo-bà-dưỡng-s-sauce-is-good-enough-to-drink"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "danang",
+   "id": "dn-bunchaca",
+   "t": "Bún chả cá 109",
+   "d": "Fish cake noodle soup with a sweet and sour pineapple and tomato broth. Michelin Bib Gourmand. Cash only.",
+   "g": "food",
+   "try": "Bún chả cá (fish cake noodle soup), with extra crab balls or tuna cake",
+   "jj": "yes",
+   "when": "Daily 06:00-22:00. 109 Nguyen Chi Thanh Street.",
+   "lat": 16.06965,
+   "lon": 108.2209,
+   "loc_src": "No POI node in OSM. Interpolated between OSM address features 106 (node/4166666089) and 110 (way/694300190) on Nguyễn Chí Thanh. Error about 50 m.",
+   "sources": [
+    "https://guide.michelin.com/en/da-nang-region/da-nang_2984390/restaurant/bun-cha-ca-109",
+    "https://danangfantasticity.com/en/news/complete-guide-to-michelin-recognized-restaurants-in-da-nang-2026"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hue",
+   "id": "hu-banhkhoai",
+   "t": "Lạc Thiện",
+   "d": "Family restaurant near the citadel for bánh khoái, Hue's crispy crepe, and grilled pork skewers.",
+   "g": "food",
+   "try": "Bánh khoái (crispy Hue crepe), nem lụi (grilled pork skewers)",
+   "jj": "yes",
+   "when": "Daily about 10:00-21:30. 6 Dinh Tien Hoang Street.",
+   "lat": 16.47207,
+   "lon": 107.58466,
+   "loc_src": "osm node/6984525345 'La Thien' (restaurant) on Đinh Tiên Hoàng. House numbers fit: no. 66 and 72 are 300 m further west.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/hue-food-scene-bun-bo-hue-and-the-imperial-dishes-worth-seeking-out",
+    "https://www.willflyforfood.net/hue-food-guide/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hue",
+   "id": "hu-comhen",
+   "t": "Cơm hến Hoa Đông",
+   "d": "Hue's clam rice in an alley on Con Hen island in Vy Da. Very cheap. Open 07:00 to 22:00.",
+   "g": "food",
+   "try": "Cơm hến (clam rice), bún hến (clam noodles), chè bắp (sweet corn dessert)",
+   "jj": "yes",
+   "when": "Daily 07:00-22:00. 64 Kiet 7 Ung Binh. Easy to confuse with Hòa Đồng nearby.",
+   "lat": null,
+   "lon": null,
+   "loc_src": "Not placed. OSM has no Ưng Bình street or Hoa Đông POI near Vỹ Dạ, and Photon was unreachable. Address: 64 Kiệt 7 Ưng Bình, Vỹ Dạ (Con Hen area), Hue.",
+   "sources": [
+    "https://www.willflyforfood.net/hue-food-guide/",
+    "https://e.vnexpress.net/photo/food-recipes/taste-hue-12-local-favorites-you-cant-miss-4905598.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hue",
+   "id": "hu-bunbo",
+   "t": "Bún bò Huế Bà Tuyết",
+   "d": "Busy bún bò shop at 47 Nguyen Cong Tru with a spicy lemongrass broth. Open about 07:00 to 22:00.",
+   "g": "food",
+   "try": "Bún bò Huế (spicy beef and pork noodle soup)",
+   "jj": "yes",
+   "when": "Daily about 07:00-22:00. From about VND 30,000.",
+   "lat": 16.47143,
+   "lon": 107.59709,
+   "loc_src": "osm node/7213953185 'Madame tuyet bun bo', 47 Nguyễn Công Trứ.",
+   "sources": [
+    "https://vinwonders.com/vi/wonderpedia/news/dia-chi-bun-bo-hue-o-hue/",
+    "https://mia.vn/cam-nang-du-lich/kham-pha-quan-bun-bo-hue-ba-tuyet-moi-ngay-ban-5-noi-2268"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "new_places": []
+}

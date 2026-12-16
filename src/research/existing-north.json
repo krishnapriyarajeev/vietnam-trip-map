@@ -1,0 +1,452 @@
+{
+ "region": "North",
+ "places": [
+  {
+   "id": "hanoi",
+   "name": "Hanoi",
+   "vn": "Hà Nội",
+   "lat": 21.028,
+   "lon": 105.852,
+   "activities": [
+    {
+     "id": "h-food",
+     "t": "Old Quarter street-food walk",
+     "d": "Bún chả, phở, bánh mì and egg coffee. Go at night with a local guide or on your own.",
+     "g": "food",
+     "spot": [
+      21.03555,
+      105.85374
+     ]
+    },
+    {
+     "id": "h-beer",
+     "t": "Bia hơi on Ta Hien beer street",
+     "d": "Cheap fresh beer on tiny plastic stools. Busy every night.",
+     "g": "night",
+     "spot": [
+      21.03419,
+      105.85208
+     ]
+    },
+    {
+     "id": "h-walk",
+     "t": "Hoan Kiem Lake walking street",
+     "d": "No cars from Friday to Sunday evening. Street games, music and families.",
+     "g": "chill",
+     "spot": [
+      21.02883,
+      105.85254
+     ]
+    },
+    {
+     "id": "h-coffee",
+     "t": "Coffee crawl: egg, salt and coconut coffee",
+     "d": "Hanoi is the home of egg coffee.",
+     "g": "chill food",
+     "spot": [
+      21.03361,
+      105.85462
+     ]
+    },
+    {
+     "id": "h-train",
+     "t": "Train Street cafes",
+     "d": "Cafes beside a live railway line. The police close it at times.",
+     "g": "chill",
+     "spot": [
+      21.02958,
+      105.84332
+     ]
+    },
+    {
+     "id": "h-puppet",
+     "t": "Water puppet show",
+     "d": "A 50-minute traditional show beside Hoan Kiem Lake.",
+     "g": "culture",
+     "spot": [
+      21.03535,
+      105.84081
+     ]
+    },
+    {
+     "id": "h-temple",
+     "t": "Temple of Literature",
+     "d": "A temple from 1070 that became Vietnam's first university.",
+     "g": "culture",
+     "spot": [
+      21.02879,
+      105.83595
+     ]
+    },
+    {
+     "id": "h-roof",
+     "t": "Rooftop and jazz bars",
+     "d": "West Lake sunsets, and live jazz in the Old Quarter.",
+     "g": "night",
+     "spot": [
+      21.05804,
+      105.81397
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ninhbinh",
+   "name": "Ninh Binh",
+   "vn": "Ninh Bình",
+   "lat": 20.25,
+   "lon": 105.93,
+   "activities": [
+    {
+     "id": "nb-boat",
+     "t": "Boat ride at Trang An or Tam Coc",
+     "d": "2–3 hours in a rowing boat, through caves under the limestone peaks.",
+     "g": "nature chill",
+     "spot": [
+      20.25943,
+      105.91316
+     ]
+    },
+    {
+     "id": "nb-mua",
+     "t": "Mua Cave viewpoint",
+     "d": "About 500 steps to a dragon statue and the best view of Tam Coc. Go at sunrise or sunset.",
+     "g": "adventure nature",
+     "spot": [
+      20.22867,
+      105.93516
+     ]
+    },
+    {
+     "id": "nb-bike",
+     "t": "Cycle the rice-field lanes",
+     "d": "Flat, quiet lanes between the peaks.",
+     "g": "adventure chill",
+     "spot": [
+      20.21601,
+      105.93262
+     ]
+    },
+    {
+     "id": "nb-hoalu",
+     "t": "Hoa Lu, the old capital",
+     "d": "Temples of Vietnam's 10th-century capital.",
+     "g": "culture",
+     "spot": [
+      20.28348,
+      105.8996
+     ]
+    },
+    {
+     "id": "nb-food",
+     "t": "Goat meat and crispy burnt rice",
+     "d": "Ninh Binh's two famous dishes.",
+     "g": "food",
+     "spot": null
+    }
+   ]
+  },
+  {
+   "id": "halong",
+   "name": "Ha Long & Lan Ha Bay",
+   "vn": "Vịnh Hạ Long",
+   "lat": 20.86,
+   "lon": 107.1,
+   "activities": [
+    {
+     "id": "hl-cruise",
+     "t": "Overnight cruise in Lan Ha Bay",
+     "d": "Quieter than Ha Long Bay, with more swim and kayak stops.",
+     "g": "water nature chill",
+     "spot": [
+      20.75157,
+      107.10428
+     ]
+    },
+    {
+     "id": "hl-kayak",
+     "t": "Kayak into lagoons and caves",
+     "d": "Paddle under rock arches into hidden lagoons.",
+     "g": "adventure water",
+     "spot": [
+      20.74757,
+      107.10928
+     ]
+    },
+    {
+     "id": "hl-climb",
+     "t": "Rock climbing on sea cliffs",
+     "d": "Guided climbs on Lan Ha's limestone, for beginners too.",
+     "g": "adventure",
+     "spot": [
+      20.79517,
+      107.00493
+     ]
+    },
+    {
+     "id": "hl-catba",
+     "t": "Cat Ba National Park hike",
+     "d": "Jungle trail up to a lookout tower over the island.",
+     "g": "adventure nature",
+     "spot": [
+      20.80633,
+      107.03834
+     ]
+    },
+    {
+     "id": "hl-cave",
+     "t": "Sung Sot (Surprise) Cave",
+     "d": "One of the biggest caves in the bay.",
+     "g": "nature",
+     "spot": [
+      20.84361,
+      107.09129
+     ]
+    },
+    {
+     "id": "hl-bars",
+     "t": "Cat Ba town bars",
+     "d": "A small, lively bar street by the harbour.",
+     "g": "night",
+     "spot": [
+      20.72457,
+      107.05229
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sapa",
+   "name": "Sapa",
+   "vn": "Sa Pa",
+   "lat": 22.336,
+   "lon": 103.844,
+   "activities": [
+    {
+     "id": "sp-trek",
+     "t": "Trek the Muong Hoa valley",
+     "d": "1–2 days through rice terraces and villages, with a Hmong guide.",
+     "g": "adventure nature",
+     "spot": [
+      22.2942,
+      103.92271
+     ]
+    },
+    {
+     "id": "sp-home",
+     "t": "Homestay with a Hmong or Red Dao family",
+     "d": "Home-cooked dinner and rice wine in a village.",
+     "g": "culture chill",
+     "spot": [
+      22.30266,
+      103.88858
+     ]
+    },
+    {
+     "id": "sp-fan",
+     "t": "Fansipan cable car",
+     "d": "Up to 3,143 m, the highest point in Indochina.",
+     "g": "nature adventure",
+     "spot": [
+      22.30308,
+      103.77544
+     ]
+    },
+    {
+     "id": "sp-pass",
+     "t": "O Quy Ho Pass and Love Waterfall",
+     "d": "One of the four great mountain passes of the north.",
+     "g": "nature adventure",
+     "spot": [
+      22.354,
+      103.775
+     ]
+    },
+    {
+     "id": "sp-market",
+     "t": "Bac Ha Sunday market",
+     "d": "Colourful hill-tribe market, about 2.5 h from Sapa. Sundays only.",
+     "g": "food culture",
+     "spot": [
+      22.53558,
+      104.2932
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hagiang",
+   "name": "Ha Giang Loop",
+   "vn": "Hà Giang",
+   "lat": 23.2,
+   "lon": 105.35,
+   "activities": [
+    {
+     "id": "hg-loop",
+     "t": "3–4 day motorbike loop with an easy rider",
+     "d": "A local driver rides and you sit behind. The top adventure in the north.",
+     "g": "adventure nature",
+     "spot": [
+      22.8168,
+      104.95045
+     ]
+    },
+    {
+     "id": "hg-mpl",
+     "t": "Ma Pi Leng Pass",
+     "d": "A cliff road high above a deep green canyon.",
+     "g": "nature",
+     "spot": [
+      23.24196,
+      105.39792
+     ]
+    },
+    {
+     "id": "hg-boat",
+     "t": "Boat on the Nho Que River",
+     "d": "Through Tu San, one of the deepest canyons in Southeast Asia.",
+     "g": "nature water",
+     "spot": [
+      23.228,
+      105.41
+     ]
+    },
+    {
+     "id": "hg-party",
+     "t": "Homestay nights with the group",
+     "d": "Dinner, karaoke and corn wine with riders from other groups.",
+     "g": "night culture",
+     "spot": [
+      22.93117,
+      105.22291
+     ]
+    },
+    {
+     "id": "hg-dongvan",
+     "t": "Dong Van old quarter and market",
+     "d": "Old stone houses and a Sunday market for the hill tribes.",
+     "g": "culture food",
+     "spot": [
+      23.27967,
+      105.36078
+     ]
+    },
+    {
+     "id": "hg-lungcu",
+     "t": "Lung Cu flag tower",
+     "d": "Near the northern tip of Vietnam.",
+     "g": "culture",
+     "spot": [
+      23.36346,
+      105.31633
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mucangchai",
+   "name": "Mu Cang Chai",
+   "vn": "Mù Cang Chải",
+   "lat": 21.85,
+   "lon": 104.09,
+   "activities": [
+    {
+     "id": "mcc-terraces",
+     "t": "Walk the La Pan Tan terraces",
+     "d": "Mirror-like water terraces in June.",
+     "g": "nature",
+     "spot": [
+      21.812,
+      104.112
+     ]
+    },
+    {
+     "id": "mcc-para",
+     "t": "Paraglide at Khau Pha Pass",
+     "d": "The main season is September–October. Ask the operators about June.",
+     "g": "adventure",
+     "f": "check",
+     "spot": [
+      21.75094,
+      104.23901
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puluong",
+   "name": "Pu Luong",
+   "vn": "Pù Luông",
+   "lat": 20.47,
+   "lon": 105.17,
+   "activities": [
+    {
+     "id": "pl-trek",
+     "t": "Trek between Thai villages",
+     "d": "Easy trails past terraces and water wheels.",
+     "g": "adventure nature",
+     "spot": [
+      20.42065,
+      105.17138
+     ]
+    },
+    {
+     "id": "pl-stay",
+     "t": "Bamboo eco-lodge with a pool",
+     "d": "Slow days with a view over the valley.",
+     "g": "chill",
+     "spot": [
+      20.44509,
+      105.15246
+     ]
+    },
+    {
+     "id": "pl-ride",
+     "t": "Scooter the valley road",
+     "d": "A quiet road with very little traffic.",
+     "g": "adventure chill",
+     "spot": null
+    }
+   ]
+  },
+  {
+   "id": "bangioc",
+   "name": "Ban Gioc Waterfall",
+   "vn": "Thác Bản Giốc",
+   "lat": 22.855,
+   "lon": 106.723,
+   "activities": [
+    {
+     "id": "bg-raft",
+     "t": "Bamboo raft to the foot of the falls",
+     "d": "Feel the spray from the biggest waterfall in Vietnam.",
+     "g": "nature water",
+     "spot": [
+      22.85427,
+      106.72331
+     ]
+    },
+    {
+     "id": "bg-cave",
+     "t": "Nguom Ngao Cave",
+     "d": "A large cave a short drive from the falls.",
+     "g": "nature",
+     "spot": [
+      22.84636,
+      106.70605
+     ]
+    },
+    {
+     "id": "bg-loop",
+     "t": "Cao Bang loop by motorbike or car",
+     "d": "2–3 days of mountain roads and quiet valleys.",
+     "g": "adventure",
+     "spot": [
+      22.63963,
+      106.28121
+     ]
+    }
+   ]
+  }
+ ]
+}

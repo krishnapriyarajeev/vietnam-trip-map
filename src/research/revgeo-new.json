@@ -1,0 +1,764 @@
+{
+ "dl-flowerfest": {
+  "t": "Da Lat Flower Festival",
+  "name": "Nhà Sách Fahasa",
+  "type": "stationery",
+  "addr": "Nhà Sách Fahasa, Hồ Tùng Mậu, Ấp Xuân An, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 02633, Vietnam"
+ },
+ "dl-flowerpark": {
+  "t": "Da Lat Flower Park",
+  "name": "",
+  "type": "fountain",
+  "addr": "Trần Quốc Toản, Lâm Viên, Phường Lâm Viên - Đà Lạt, Lâm Đồng Province, 66100, Vietnam"
+ },
+ "dl-hydrangea": {
+  "t": "Trại Mát hydrangea fields",
+  "name": "Vườn Hoa Cẩm Tú Cầu",
+  "type": "viewpoint",
+  "addr": "Vườn Hoa Cẩm Tú Cầu, Tự Phước, Lộc Quý, Phường Xuân Trường - Đà Lạt, Lâm Đồng Province, Vietnam"
+ },
+ "dl-valley": {
+  "t": "Valley of Love gardens",
+  "name": "Valley of Love",
+  "type": "viewpoint",
+  "addr": "Valley of Love, Mai Anh Đào, Phường Lâm Viên - Đà Lạt, Lâm Đồng Province, 66100, Vietnam"
+ },
+ "dl-caudat": {
+  "t": "Cầu Đất tea hill",
+  "name": "",
+  "type": "unclassified",
+  "addr": "Trường Thọ, Phường Xuân Trường - Đà Lạt, Lâm Đồng Province, Vietnam"
+ },
+ "dl-linhphuoc": {
+  "t": "Linh Phước (Bottle) Pagoda",
+  "name": "",
+  "type": "artwork",
+  "addr": "Lương Định Của, Xuân Thành, Phường Xuân Trường - Đà Lạt, Lâm Đồng Province, 66117, Vietnam"
+ },
+ "dl-clay": {
+  "t": "Clay Sculpture Tunnel",
+  "name": "Clay Tunnels - Dalat Star",
+  "type": "attraction",
+  "addr": "Clay Tunnels - Dalat Star, Hoa Hồng, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66115, Vietnam"
+ },
+ "dl-station": {
+  "t": "Da Lat Railway Station",
+  "name": "Old Train & Carriages",
+  "type": "attraction",
+  "addr": "Old Train & Carriages, Quang Trung, Ấp Cô Giang, Phường Xuân Hương - Đà Lạt, Phường Lâm Viên - Đà Lạt, Lâm Đồng Province, 66117, Vietnam"
+ },
+ "dl-tuimoto": {
+  "t": "Túi Mơ To cafe",
+  "name": "Hẻm 31 Sào Nam",
+  "type": "unclassified",
+  "addr": "Hẻm 31 Sào Nam, Ấp Sào Nam, Phường Xuân Trường - Đà Lạt, Lâm Đồng Province, 66117, Vietnam"
+ },
+ "dl-binhminhoi": {
+  "t": "Bình Minh Ơi, sunrise cafe",
+  "name": "",
+  "type": "residential",
+  "addr": "Ấp Đa Lợi (Trại Hầm), Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66117, Vietnam"
+ },
+ "dl-still": {
+  "t": "Still Cafe, Japanese style",
+  "name": "Still Cafe",
+  "type": "cafe",
+  "addr": "Still Cafe, 59, Nguyễn Trãi, Lâm Viên, Phường Lâm Viên - Đà Lạt, Lâm Đồng Province, 66117, Vietnam"
+ },
+ "dl-melinh": {
+  "t": "Mê Linh Coffee Garden",
+  "name": "Me Linh Coffee Garden",
+  "type": "gift",
+  "addr": "Me Linh Coffee Garden, Đường tỉnh 725, Phường Cam Ly - Đà Lạt, Thôn 4, Lâm Đồng Province, Vietnam"
+ },
+ "dl-banhcan": {
+  "t": "Bánh căn Cây Bơ",
+  "name": "Banh Can Cay Bo",
+  "type": "restaurant",
+  "addr": "Banh Can Cay Bo, 56, Tăng Bạt Hổ, Ấp An Hòa, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66113, Vietnam"
+ },
+ "dl-nem": {
+  "t": "Nem nướng Bà Hùng",
+  "name": "Nem Nuong Ba Hung",
+  "type": "restaurant",
+  "addr": "Nem Nuong Ba Hung, Trần Phú, Ấp Xuân An, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 02633, Vietnam"
+ },
+ "dl-banhtrang": {
+  "t": "Bánh tráng nướng, 112 Nguyễn Văn Trỗi",
+  "name": "Bahn Trang Nuong 112 Da Lat",
+  "type": "restaurant",
+  "addr": "Bahn Trang Nuong 112 Da Lat, 112, Nguyễn Văn Trỗi, Ấp Võ Tánh, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66100, Vietnam"
+ },
+ "dl-lauga": {
+  "t": "Lẩu gà lá é Tao Ngộ",
+  "name": "Lẩu Gà Lá É Tao Ngộ",
+  "type": "restaurant",
+  "addr": "Lẩu Gà Lá É Tao Ngộ, Đường Ba Tháng Tư, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66116, Vietnam"
+ },
+ "dn-sunfest": {
+  "t": "Sun Fest at Ba Na Hills",
+  "name": "Golden Bridge",
+  "type": "path",
+  "addr": "Golden Bridge, Bà Nà Commune, Đà Nẵng, Vietnam"
+ },
+ "dn-jardin": {
+  "t": "Le Jardin D'Amour flower gardens",
+  "name": "",
+  "type": "pitch",
+  "addr": "Wine Cellar, Bà Nà Commune, Đà Nẵng, Vietnam"
+ },
+ "dn-pinkchurch": {
+  "t": "Da Nang Cathedral (Pink Church)",
+  "name": "Da Nang Cathedral",
+  "type": "place_of_worship",
+  "addr": "Da Nang Cathedral, 156, Tran Phu Street, Tổ dân phố 32 Hải Châu, Hải Châu Ward, Đà Nẵng, 50206, Vietnam"
+ },
+ "dn-marina": {
+  "t": "Son Tra Marina Cafe",
+  "name": "",
+  "type": "pier",
+  "addr": "Đường Hoàng Sa, Sơn Trà, Sơn Trà Ward, Đà Nẵng, 50408, Vietnam"
+ },
+ "dn-xliii": {
+  "t": "XLIII Specialty Coffee",
+  "name": "XLIII Specialty Coffee",
+  "type": "cafe",
+  "addr": "XLIII Specialty Coffee, 422, Đường Ngô Thì Sĩ, Ngũ Hành Sơn Ward, Đà Nẵng, 50510, Vietnam"
+ },
+ "dn-miquang1a": {
+  "t": "Mì Quảng 1A",
+  "name": "Mi Quang 1A",
+  "type": "restaurant",
+  "addr": "Mi Quang 1A, Hai Phong, Tổ dân phố 28 Hải Châu, Hải Châu Ward, Đà Nẵng, 50206, Vietnam"
+ },
+ "dn-banhxeo": {
+  "t": "Bánh xèo Bà Dưỡng",
+  "name": "Ba Duong",
+  "type": "restaurant",
+  "addr": "Ba Duong, 23, Kiệt 280 Hoàng Diệu, Tổ dân phố 49 Bình Hiên, Hải Châu Ward, Đà Nẵng, 50206, Vietnam"
+ },
+ "dn-bunchaca": {
+  "t": "Bún chả cá 109",
+  "name": "",
+  "type": "residential",
+  "addr": "110, Đường Nguyễn Chí Thanh, Tổ dân phố 29 Hải Châu, Hải Châu Ward, Đà Nẵng, 50207, Vietnam"
+ },
+ "hg-buckwheat": {
+  "t": "Buckwheat Flower Festival, Dong Van",
+  "name": "",
+  "type": "pitch",
+  "addr": "Pho Co Street, Quyết Tiến, Đồng Tâm, Đồng Văn Commune, Tuyên Quang Province, Vietnam"
+ },
+ "hl-quanlan": {
+  "t": "Quan Lan Festival, boat races",
+  "name": "",
+  "type": "living_street",
+  "addr": "Vân Đồn Special Administrative Region, Quang Ninh City, Vietnam"
+ },
+ "hl-vuifest": {
+  "t": "VUI-Fest Ha Long night show",
+  "name": "Hải đăng Hạ Long",
+  "type": "lighthouse",
+  "addr": "Hải đăng Hạ Long, Đường Võ Nguyên Giáp, Bai Chay Ward, Quang Ninh City, 01000, Vietnam"
+ },
+ "hl-f-gocbang": {
+  "t": "Gốc Bàng bánh cuốn chả mực",
+  "name": "Phố Nhà Hát",
+  "type": "residential",
+  "addr": "Phố Nhà Hát, Trần Hưng Đạo, Hong Gai Ward, Quang Ninh City, 01000, Vietnam"
+ },
+ "h-lotusfest": {
+  "t": "Hanoi Lotus Festival at West Lake",
+  "name": "Quang An Street",
+  "type": "tertiary",
+  "addr": "Quang An Street, Tay Ho, Tay Ho Ward, Hà Nội, 11214, Vietnam"
+ },
+ "h-lotus": {
+  "t": "West Lake lotus ponds",
+  "name": "",
+  "type": "house",
+  "addr": "86C, Quang An Street, Tay Ho, Tay Ho Ward, Hà Nội, 11214, Vietnam"
+ },
+ "h-longbien": {
+  "t": "Long Biên Bridge at sunset",
+  "name": "",
+  "type": "viewpoint",
+  "addr": "Long Bien Bridge, An Xá, Tổ dân phố Đồng Xuân 2, Hong Ha Ward, Hà Nội, 11025, Vietnam"
+ },
+ "h-cafe-note": {
+  "t": "The Note Coffee, wall of Post-its",
+  "name": "The Note Coffee",
+  "type": "cafe",
+  "addr": "The Note Coffee, 64, Luong Van Can Street, Tổ dân phố Hàng Trống 1, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-cafe-loadingt": {
+  "t": "Loading T Cafe, French villa",
+  "name": "Loading T Cafe",
+  "type": "cafe",
+  "addr": "Loading T Cafe, 8, Chan Cam Street, Tổ dân phố Hàng Trống 2, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-cafe-cong": {
+  "t": "Cộng Cà Phê, coconut coffee",
+  "name": "Cong Cafe",
+  "type": "cafe",
+  "addr": "Cong Cafe, Nha Tho Street, Tổ dân phố Hàng Trống 2, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-cafe-tranquil": {
+  "t": "Tranquil Books & Coffee",
+  "name": "",
+  "type": "yes",
+  "addr": "135, Phung Hung Street, Tổ dân phố Cửa Đông 1, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-cafe-dinh": {
+  "t": "Café Đinh, egg coffee near the lake",
+  "name": "Cà Phê Dinh 13",
+  "type": "cafe",
+  "addr": "Cà Phê Dinh 13, 13, Dinh Tien Hoang Street, Tổ dân phố Hàng Bạc 1, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-f-huonglien": {
+  "t": "Bún chả Hương Liên (Obama's lunch)",
+  "name": "Cửa Hàng Bún Chả Hương Liên",
+  "type": "restaurant",
+  "addr": "Cửa Hàng Bún Chả Hương Liên, 24, Le Van Huu Street, Tổ dân phố Hàm Long, Cua Nam Ward, Hà Nội, 11018, Vietnam"
+ },
+ "h-f-phothin": {
+  "t": "Phở Thìn Lò Đúc",
+  "name": "Quán Phở Thìn",
+  "type": "restaurant",
+  "addr": "Quán Phở Thìn, 13, Lo Duc Street, Tổ dân phố Phạm Đình Hổ 3, Hai Ba Trung Ward, Hà Nội, 11626, Vietnam"
+ },
+ "h-f-chacathanglong": {
+  "t": "Chả Cá Thăng Long",
+  "name": "Cha Ca Thang Long",
+  "type": "restaurant",
+  "addr": "Cha Ca Thang Long, 6B, Duong Thanh Street, Tổ dân phố Cửa Đông 1, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-f-banhcuon": {
+  "t": "Bánh cuốn Bà Hoành",
+  "name": "Bánh Cuốn Bà Hoanh",
+  "type": "fast_food",
+  "addr": "Bánh Cuốn Bà Hoanh, 66, To Hien Thanh Street, Tổ dân phố Nguyễn Du 4, Hai Ba Trung Ward, Hà Nội, 11626, Vietnam"
+ },
+ "h-nightmkt": {
+  "t": "Old Quarter weekend night market",
+  "name": "Hanoi Weekend Night Market",
+  "type": "marketplace",
+  "addr": "Hanoi Weekend Night Market, Hang Dao Street, Tổ dân phố Hàng Đào, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "sg-fruitfest": {
+  "t": "Southern Fruit Festival at Suoi Tien",
+  "name": "Suoi Tien Theme Park",
+  "type": "theme_park",
+  "addr": "Suoi Tien Theme Park, 120, Xa lộ Hà Nội, Khu phố 5, Phường Tăng Nhơn Phú, Ho Chi Minh City, 71320, Vietnam"
+ },
+ "sg-fete": {
+  "t": "Fête de la Musique in Saigon",
+  "name": "IDECAF",
+  "type": "library",
+  "addr": "IDECAF, 31, Thai Van Lung Street, Khu phố 2, Saigon, Ho Chi Minh City, 71016, Vietnam"
+ },
+ "sg-nghinhong": {
+  "t": "Nghinh Ong whale festival, Can Gio",
+  "name": "Lăng Ông Thủy Tướng",
+  "type": "place_of_worship",
+  "addr": "Lăng Ông Thủy Tướng, Duyên Hải, Ấp Hưng Thạnh, Xã Cần Giờ, Ho Chi Minh City, 72018, Vietnam"
+ },
+ "sg-tandinh": {
+  "t": "Tan Dinh Church, the pink church",
+  "name": "Nhà thờ Tân Định",
+  "type": "bus_stop",
+  "addr": "Nhà thờ Tân Định, Hai Ba Trung Street, Khu phố 9, Phường Xuân Hòa, Ho Chi Minh City, 72421, Vietnam"
+ },
+ "sg-skyview": {
+  "t": "Landmark 81 SkyView",
+  "name": "Vinhomes Central Park - Tòa nhà Landmark 81",
+  "type": "bus_stop",
+  "addr": "Vinhomes Central Park - Tòa nhà Landmark 81, Trần Trọng Kim, Khu phố 28, Phường Thạnh Mỹ Tây, Ho Chi Minh City, 72331, Vietnam"
+ },
+ "sg-postoffice": {
+  "t": "Saigon Central Post Office",
+  "name": "Saigon Central Post Office",
+  "type": "post_office",
+  "addr": "Saigon Central Post Office, 2, Paris Commune Square, Khu phố 3, Saigon, Ho Chi Minh City, 71016, Vietnam"
+ },
+ "sg-workshop": {
+  "t": "The Workshop Coffee",
+  "name": "The Workshop Coffee",
+  "type": "cafe",
+  "addr": "The Workshop Coffee, 27, Ngo Duc Ke Street, Khu phố 9, Saigon, Ho Chi Minh City, 71016, Vietnam"
+ },
+ "sg-okkio": {
+  "t": "OKKIO Cafe above Ben Thanh market",
+  "name": "OKKIO Cafe",
+  "type": "cafe",
+  "addr": "OKKIO Cafe, 120-122, Le Loi Boulevard, Khu phố 1, Ben Thanh, Ho Chi Minh City, 71009, Vietnam"
+ },
+ "sg-vintage": {
+  "t": "The Vintage Emporium, Tan Dinh",
+  "name": "The Vintage Emporium",
+  "type": "cafe",
+  "addr": "The Vintage Emporium, 95B, Nguyen Van Thu Street, Khu phố 14, Phường Tân Định, Ho Chi Minh City, 71008, Vietnam"
+ },
+ "sg-cong": {
+  "t": "Cộng Cà Phê, Ly Tu Trong",
+  "name": "Cong cafe",
+  "type": "cafe",
+  "addr": "Cong cafe, 26, Ly Tu Trong Street, Khu phố 3, Saigon, Ho Chi Minh City, 71016, Vietnam"
+ },
+ "sg-runbean": {
+  "t": "The Running Bean, Mac Thi Buoi",
+  "name": "The Running Bean - Mạc Thị Bưởi",
+  "type": "restaurant",
+  "addr": "The Running Bean - Mạc Thị Bưởi, Hẻm 39 Mạc Thị Bưởi, Khu phố 9, Saigon, Ho Chi Minh City, 71016, Vietnam"
+ },
+ "sg-huynhhoa": {
+  "t": "Bánh mì Huỳnh Hoa",
+  "name": "Banh Mi Huynh Hoa",
+  "type": "bakery",
+  "addr": "Banh Mi Huynh Hoa, 26, Le Thi Rieng Street, Khu phố 4, Ben Thanh, Ho Chi Minh City, 71009, Vietnam"
+ },
+ "sg-bghien": {
+  "t": "Cơm tấm Ba Ghiền",
+  "name": "Trường Trung học cơ sở - Trung học phổ thông Đăng Khoa",
+  "type": "school",
+  "addr": "Trường Trung học cơ sở - Trung học phổ thông Đăng Khoa, 72, Dang Van Ngu, Khu phố 6, Phường Phú Nhuận, Ho Chi Minh City, 72221, Vietnam"
+ },
+ "sg-phohoa": {
+  "t": "Phở Hòa Pasteur",
+  "name": "Phở Hòa Pasteur",
+  "type": "restaurant",
+  "addr": "Phở Hòa Pasteur, 260C, Pasteur Street, Khu phố 8, Phường Xuân Hòa, Ho Chi Minh City, 72421, Vietnam"
+ },
+ "sg-ocoanh": {
+  "t": "Ốc Oanh, Vinh Khanh street",
+  "name": "Ốc Oanh 1",
+  "type": "food_court",
+  "addr": "Ốc Oanh 1, 534, Hẻm 237/42 Hoàng Diệu, Khu phố 5, Phường Khánh Hội, Ho Chi Minh City, 72822, Vietnam"
+ },
+ "sg-banhxeo46a": {
+  "t": "Bánh xèo 46A",
+  "name": "Bánh Xèo 46A",
+  "type": "restaurant",
+  "addr": "Bánh Xèo 46A, 46A, Dinh Cong Trang Street, Khu phố 10, Phường Tân Định, Ho Chi Minh City, 71008, Vietnam"
+ },
+ "sg-hongphat": {
+  "t": "Hủ tiếu Nam Vang Hồng Phát",
+  "name": "Hủ Tiếu Hồng Phát",
+  "type": "restaurant",
+  "addr": "Hủ Tiếu Hồng Phát, Vo Van Tan Street, Khu phố 9, Phường Bàn Cờ, Ho Chi Minh City, 72420, Vietnam"
+ },
+ "ha-bougain": {
+  "t": "Bougainvillea in the old town",
+  "name": "Japanese Bridge",
+  "type": "footway",
+  "addr": "Japanese Bridge, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-faifo": {
+  "t": "Faifo Coffee rooftop",
+  "name": "Faifo Coffee",
+  "type": "cafe",
+  "addr": "Faifo Coffee, 130, Tran Phu Street, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-reaching": {
+  "t": "Reaching Out Teahouse",
+  "name": "Reaching out Teahouse",
+  "type": "cafe",
+  "addr": "Reaching out Teahouse, 131, Tran Phu Street, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-banhmi": {
+  "t": "Bánh Mì Phượng",
+  "name": "Banh Mi Phuong",
+  "type": "restaurant",
+  "addr": "Banh Mi Phuong, 2B, Phan Chau Trinh Street, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-caulau": {
+  "t": "Cao Lầu Thanh",
+  "name": "Quan Cao Lau Thanh noodle shop",
+  "type": "restaurant",
+  "addr": "Quan Cao Lau Thanh noodle shop, 26, Thái Phiên, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam"
+ },
+ "ha-comga": {
+  "t": "Cơm gà Bà Buội",
+  "name": "",
+  "type": "house",
+  "addr": "22, Phan Chau Trinh Street, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-memories": {
+  "t": "Hoi An Memories show",
+  "name": "",
+  "type": "theatre",
+  "addr": "Moonlight Bridge, Hội An Ward, Hoi An, Đà Nẵng, 64000, Vietnam"
+ },
+ "hu-festweek": {
+  "t": "Hue International Festival Week",
+  "name": "Ngo Mon Gate Square",
+  "type": "footway",
+  "addr": "Ngo Mon Gate Square, Đông Ba, Tổ dân phố Thành Nội, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-light": {
+  "t": "Hue International Light Festival",
+  "name": "Cầu Trường Tiền",
+  "type": "attraction",
+  "addr": "Cầu Trường Tiền, Truong Tien Bridge, Tổ dân phố 3, Thuận Hóa Ward, Tổ dân phố Đông Ba, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-wonder": {
+  "t": "Hue Wonderverse Music Fest",
+  "name": "Ngo Mon Gate Square",
+  "type": "footway",
+  "addr": "Ngo Mon Gate Square, Đông Ba, Tổ dân phố Thành Nội, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-lotus": {
+  "t": "Tinh Tam Lake lotus season",
+  "name": "Hue Citadel",
+  "type": "castle",
+  "addr": "Hue Citadel, Phạm Thị Liên, Tổ dân phố Vạn Xuân, Kim Long Ward, Huế, 54000, Vietnam"
+ },
+ "hu-thanhtoan": {
+  "t": "Thanh Toan tile-roofed bridge",
+  "name": "Thanh Toan Bridge",
+  "type": "footway",
+  "addr": "Thanh Toan Bridge, Tổ dân phố Thanh Toàn, Thanh Thủy Ward, Huong Thuy, Huế, 49118, Vietnam"
+ },
+ "hu-thuytien": {
+  "t": "Thuy Tien Lake abandoned water park",
+  "name": "Ho Thuy Tien Abandoned Waterpark",
+  "type": "attraction",
+  "addr": "Ho Thuy Tien Abandoned Waterpark, Quốc lộ 49, Tổ dân phố 4, Thủy Xuân Ward, Huế, Vietnam"
+ },
+ "hu-tan": {
+  "t": "tan. cafe on Dinh Tien Hoang",
+  "name": "tan.",
+  "type": "cafe",
+  "addr": "tan., 86, Dinh Tien Hoang Street, Tổ dân phố Thái Trạch, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-banhkhoai": {
+  "t": "Lạc Thiện",
+  "name": "Lac Thien",
+  "type": "restaurant",
+  "addr": "Lac Thien, Lê Thánh Tôn Street, Tổ dân phố Trung Tích, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-bunbo": {
+  "t": "Bún bò Huế Bà Tuyết",
+  "name": "Madame tuyet bun bo",
+  "type": "restaurant",
+  "addr": "Madame tuyet bun bo, 47, Nguyễn Công Trứ, Tổ dân phố 1, Thuận Hóa Ward, Huế, 47000, Vietnam"
+ },
+ "mk-bachuaxu": {
+  "t": "Ba Chua Xu festival, Chau Doc",
+  "name": "Miếu Bà Chúa Xứ",
+  "type": "place_of_worship",
+  "addr": "Miếu Bà Chúa Xứ, Phạm Văn Bạch, Phường Vĩnh Tế, Châu Đốc, An Giang Province, 90509, Vietnam"
+ },
+ "mk-okombok": {
+  "t": "Ok Om Bok and Ngo boat races, Soc Trang",
+  "name": "Coluso",
+  "type": "tertiary",
+  "addr": "Coluso, Khu vực 11, Phường Sóc Trăng, Cần Thơ, 96113, Vietnam"
+ },
+ "mk-lotus": {
+  "t": "Dong Thap Muoi lotus fields",
+  "name": "Hai Lua Homestay",
+  "type": "attraction",
+  "addr": "Hai Lua Homestay, Đường tỉnh 857, Xã Tháp Mười, Đồng Tháp Province, Vietnam"
+ },
+ "mk-sadec": {
+  "t": "Sa Dec flower village",
+  "name": "Đường Hoa Sa Đéc",
+  "type": "tertiary",
+  "addr": "Đường Hoa Sa Đéc, Sa Đéc, Phường Sa Đéc, Đồng Tháp Province, 81800, Vietnam"
+ },
+ "mcc-goldfest": {
+  "t": "Mu Cang Chai Golden Season Festival",
+  "name": "Đèo Khau Phạ",
+  "type": "trunk",
+  "addr": "Đèo Khau Phạ, Tú Lệ Commune, Lào Cai Province, Vietnam"
+ },
+ "mn-cau-ngu": {
+  "t": "Phan Thiet Whale (Cầu Ngư) Festival",
+  "name": "Thuy Tu Temple",
+  "type": "place_of_worship",
+  "addr": "Thuy Tu Temple, 231, Ngư Ông, Phan Thiet, Phan Thiết, Lâm Đồng Province, 77120, Vietnam"
+ },
+ "mn-goicamai": {
+  "t": "Gỏi cá mai Vân Anh",
+  "name": "vân anh quán",
+  "type": "restaurant",
+  "addr": "vân anh quán, 19, Huỳnh Thúc Kháng, Phường Mũi Né, Lâm Đồng Province, Vietnam"
+ },
+ "nt-seafest": {
+  "t": "Nha Trang Sea Festival",
+  "name": "2/4 Square",
+  "type": "square",
+  "addr": "2/4 Square, Phuoc Hoa, Nha Trang, Khánh Hòa Province, 57106, Vietnam"
+ },
+ "nt-ponagar-fest": {
+  "t": "Po Nagar (Tháp Bà) Festival",
+  "name": "4k",
+  "type": "parking",
+  "addr": "4k, 2 Tháng 4, North Nha Trang, Nha Trang, Khánh Hòa Province, 57100, Vietnam"
+ },
+ "nt-honchong": {
+  "t": "Hòn Chồng rocks",
+  "name": "",
+  "type": "toilets",
+  "addr": "Nguyễn Đình Chiểu, North Nha Trang, Nha Trang, Khánh Hòa Province, 57106, Vietnam"
+ },
+ "nt-longson": {
+  "t": "Long Sơn Pagoda white Buddha",
+  "name": "Long Sơn Temple",
+  "type": "place_of_worship",
+  "addr": "Long Sơn Temple, Thai Nguyen, Nha Trang, Khánh Hòa Province, 57100, Vietnam"
+ },
+ "nt-sailing": {
+  "t": "Sailing Club beach bar and cafe",
+  "name": "Sailing Club Divers",
+  "type": "restaurant",
+  "addr": "Sailing Club Divers, 72-74, Tran Phu, Phuoc Hoa, Nha Trang, Khánh Hòa Province, 48058, Vietnam"
+ },
+ "nt-nem": {
+  "t": "Nem nướng Đặng Văn Quyên",
+  "name": "Nem Ninh Hòa - Restaurant",
+  "type": "restaurant",
+  "addr": "Nem Ninh Hòa - Restaurant, Hoàng Văn Thụ, Phuoc Hoa, Nha Trang, Khánh Hòa Province, 57100, Vietnam"
+ },
+ "nt-laccanh": {
+  "t": "Bò nướng Lạc Cảnh",
+  "name": "Lac Canh",
+  "type": "restaurant",
+  "addr": "Lac Canh, 44, Nguyễn Bình Khiêm, Nha Trang, Khánh Hòa Province, 57100, Vietnam"
+ },
+ "nt-buncha": {
+  "t": "Bún cá and bún sứa Nguyên Loan",
+  "name": "Bún Nguyên Loan",
+  "type": "restaurant",
+  "addr": "Bún Nguyên Loan, 123, Ngô Gia Tự, Phuoc Hoa, Nha Trang, Khánh Hòa Province, 57100, Vietnam"
+ },
+ "nb-goldfest": {
+  "t": "Tam Coc Golden Season Festival",
+  "name": "Tam Coc Boat Ride",
+  "type": "attraction",
+  "addr": "Tam Coc Boat Ride, Đường tỉnh 478B, Văn Lâm, Nam Hoa Lư Ward, Ninh Hải, Ninh Bình Province, 43000, Vietnam"
+ },
+ "nb-lotus": {
+  "t": "Hang Mua lotus pond",
+  "name": "Lotus Lake Board Walk",
+  "type": "attraction",
+  "addr": "Lotus Lake Board Walk, Lotus lake boardwalk, Hoa Lư Ward, Ninh Bình Province, 08213, Vietnam"
+ },
+ "nb-baidinh": {
+  "t": "Bái Đính Pagoda",
+  "name": "14",
+  "type": "board",
+  "addr": "14, Way down, Tây Hoa Lư Ward, Ninh Bình Province, 08251, Vietnam"
+ },
+ "pq-grandworld": {
+  "t": "Grand World, the Venice of Phu Quoc",
+  "name": "Bêp nhà",
+  "type": "restaurant",
+  "addr": "Bêp nhà, Night Market Street, Grand World Phú Quốc, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "pq-bunquay": {
+  "t": "Bún quậy Kiến Xây, Phu Quoc",
+  "name": "Kiên Xây",
+  "type": "restaurant",
+  "addr": "Kiên Xây, Bạch Đằng, 4 Dương Đông, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "qn-summerfest": {
+  "t": "Quy Nhon summer tourism festival",
+  "name": "Vòng xoay Quang Trung",
+  "type": "secondary",
+  "addr": "Vòng xoay Quang Trung, Tổ dân phố 12, Phường Quy Nhơn, Quy Nhon, Gia Lai Province, 55127, Vietnam"
+ },
+ "sp-summerfest": {
+  "t": "Sa Pa Summer Festival",
+  "name": "Town Square",
+  "type": "pedestrian",
+  "addr": "Town Square, Sapa, Sa Pa Ward, Lào Cai Province, 31706, Vietnam"
+ },
+ "sp-church": {
+  "t": "Sa Pa Stone Church and square",
+  "name": "Our Lady of Rosary Church - Sapa Catholic Parish",
+  "type": "place_of_worship",
+  "addr": "Our Lady of Rosary Church - Sapa Catholic Parish, Phố Hàm Rồng, Sapa, Sa Pa Ward, Lào Cai Province, 33300, Vietnam"
+ },
+ "hu-dmz": {
+  "t": "(moved pin)",
+  "name": "Vịnh Mốc Tunnels Museum",
+  "type": "museum",
+  "addr": "Vịnh Mốc Tunnels Museum, 573, Vịnh Mốc, Cửa Tùng Commune, Quảng Trị Province, Vietnam"
+ },
+ "hv-ride": {
+  "t": "(moved pin)",
+  "name": "Hai Van Gate",
+  "type": "attraction",
+  "addr": "Hai Van Gate, Hai Van Pass, Chân Mây - Lăng Cô Commune, Huế, Vietnam"
+ },
+ "dn-surf": {
+  "t": "(moved pin)",
+  "name": "Danang Surf School",
+  "type": "water_sports",
+  "addr": "Danang Surf School, Đường Võ Nguyên Giáp, Tổ dân phố Mỹ Thạnh, An Hải Ward, Đà Nẵng, 50413, Vietnam"
+ },
+ "ha-cafes": {
+  "t": "(moved pin)",
+  "name": "Nhà Hàng",
+  "type": "restaurant",
+  "addr": "Nhà Hàng, Kazik Park, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-basket": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "house",
+  "addr": "Tổ 4, Đường Rừng Dừa Bảy Mẫu, Hội An Đông Ward, Hoi An, Đà Nẵng, 51313, Vietnam"
+ },
+ "ha-tailor": {
+  "t": "(moved pin)",
+  "name": "Quỳnh Như Shoes Shop",
+  "type": "shoemaker",
+  "addr": "Quỳnh Như Shoes Shop, Hoàng Diệu, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-lanternmake": {
+  "t": "(moved pin)",
+  "name": "Nha Sach Phuong Nam",
+  "type": "books",
+  "addr": "Nha Sach Phuong Nam, 06, Nguyen Thi Minh Khai Street, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ls-food": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "unclassified",
+  "addr": "Đồng Hộ An Hải, Lý Sơn Special Administrative Region, Quảng Ngãi Province, 54400, Vietnam"
+ },
+ "qn-food": {
+  "t": "(moved pin)",
+  "name": "Hai san 114",
+  "type": "restaurant",
+  "addr": "Hai san 114, 114, Xuân Diệu, Tổ dân phố 2, Phường Quy Nhơn, Quy Nhon, Gia Lai Province, 55114, Vietnam"
+ },
+ "nt-mud": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "ticket",
+  "addr": "Ngô Đến, West Nha Trang, Nha Trang, Khánh Hòa Province, 57124, Vietnam"
+ },
+ "nt-night": {
+  "t": "(moved pin)",
+  "name": "Ку Ам Тук",
+  "type": "cafe",
+  "addr": "Ку Ам Тук, Nguyễn Thi, Phuoc Hoa, Nha Trang, Khánh Hòa Province, 57106, Vietnam"
+ },
+ "dl-coaster": {
+  "t": "(moved pin)",
+  "name": "Alpine Coaster 1",
+  "type": "ticket",
+  "addr": "Alpine Coaster 1, Đèo Prenn, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66116, Vietnam"
+ },
+ "dl-farms": {
+  "t": "(moved pin)",
+  "name": "Vạn Thành",
+  "type": "primary",
+  "addr": "Vạn Thành, Phường Cam Ly - Đà Lạt, Da Lat, Lâm Đồng Province, 66113, Vietnam"
+ },
+ "mn-fairy": {
+  "t": "(moved pin)",
+  "name": "Fairy Stream",
+  "type": "attraction",
+  "addr": "Fairy Stream, Huỳnh Thúc Kháng, Phường Mũi Né, Lâm Đồng Province, Vietnam"
+ },
+ "mn-food": {
+  "t": "(moved pin)",
+  "name": "Mot Nang seaside restaurant bar",
+  "type": "restaurant",
+  "addr": "Mot Nang seaside restaurant bar, 122 (199), Nguyễn Đình Chiểu, Phường Mũi Né, Phan Thiết, Lâm Đồng Province, 80000, Vietnam"
+ },
+ "h-puppet": {
+  "t": "(moved pin)",
+  "name": "Cà Phê Helio",
+  "type": "cafe",
+  "addr": "Cà Phê Helio, 57B, Dinh Tien Hoang Street, Tổ dân phố Hàng Bạc 1, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "nb-boat": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "toilets",
+  "addr": "Tràng An, Hoa Lư Ward, Ninh Bình Province, 43000, Vietnam"
+ },
+ "nb-food": {
+  "t": "(moved pin)",
+  "name": "Goat meat restaurant",
+  "type": "restaurant",
+  "addr": "Goat meat restaurant, 491B, Hoa Lư Ward, Ninh Bình Province, 08212, Vietnam"
+ },
+ "hl-climb": {
+  "t": "(moved pin)",
+  "name": "Butterfly Valley",
+  "type": "sport_crag",
+  "addr": "Butterfly Valley, Hung Son Road, Cát Hải Special Administration Region, Hải Phòng, 05418, Vietnam"
+ },
+ "hl-catba": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "tower",
+  "addr": "Go up, Cát Hải Special Administration Region, Hải Phòng, Vietnam"
+ },
+ "sp-fan": {
+  "t": "(moved pin)",
+  "name": "Fansipan Legend",
+  "type": "station",
+  "addr": "Fansipan Legend, Đường Lý Thị Dủ, Sa Pa Ward, Xã Tả Van, Lào Cai Province, 31786, Vietnam"
+ },
+ "sp-pass": {
+  "t": "(moved pin)",
+  "name": "Tram Ton Trail",
+  "type": "path",
+  "addr": "Tram Ton Trail, Xã Bình Lư, Lai Châu Province, Vietnam"
+ },
+ "hg-loop": {
+  "t": "(moved pin)",
+  "name": "Km 0 Obelisk",
+  "type": "attraction",
+  "addr": "Km 0 Obelisk, Nguyen Trai Street, Ha Giang 1 Ward, Hà Giang, Hà Giang 1 Ward, Tuyên Quang Province, 20152, Vietnam"
+ },
+ "hg-boat": {
+  "t": "(moved pin)",
+  "name": "Travel boat tour boat stop",
+  "type": "boat_rental",
+  "addr": "Travel boat tour boat stop, National Route 4C, Mèo Vạc Commune, Tuyên Quang Province, Vietnam"
+ },
+ "mcc-terraces": {
+  "t": "(moved pin)",
+  "name": "Mam xoi",
+  "type": "viewpoint",
+  "addr": "Mam xoi, Quốc lộ 32, Dế Xu Phình, Púng Luông Commune, Lào Cai Province, Vietnam"
+ },
+ "pl-ride": {
+  "t": "(moved pin)",
+  "name": "Provincial Road 521C",
+  "type": "tertiary",
+  "addr": "Provincial Road 521C, Bac Ha, Pho Doan, Pù Luông Commune, Thanh Hóa Province, Vietnam"
+ },
+ "bg-loop": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "artwork",
+  "addr": "Đường Hoàng Đình Giong, Thuc Phan Ward, Cao Bằng, Cao Bằng Province, 27000, Vietnam"
+ },
+ "mk-canal": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "residential",
+  "addr": "Tân Thạch, Xã Phú Túc, Vĩnh Long Province, 02753, Vietnam"
+ },
+ "pq-cable": {
+  "t": "(moved pin)",
+  "name": "",
+  "type": "station",
+  "addr": "Trần Hưng Đạo, Sun Premier Village Primavera, 5 An Thới, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "pq-sunset": {
+  "t": "(moved pin)",
+  "name": "Kiss Bridge",
+  "type": "bridge",
+  "addr": "Kiss Bridge, 2 An Thới, Phú Quốc, An Giang Province, 92516, Vietnam"
+ }
+}

@@ -1,0 +1,1414 @@
+{
+ "fix": {
+  "pn-hangen": {
+   "d": "Camp inside Hang En, one of the world's largest caves. 2 days, about 9.5 million VND. Book early."
+  },
+  "pn-sondoong": {
+   "d": "4-day trek, about USD 3,000. 2027 slots are reported sold out. Watch for cancellations or book 2028.",
+   "f": "check"
+  },
+  "hu-food": {
+   "tr": "Bún bò Huế (spicy beef noodle soup), cơm hến (clam rice), bánh khoái (crispy crepe), bánh bèo (small steamed rice cakes)"
+  },
+  "hv-elephant": {
+   "d": "A jungle stream with rock pools for a swim. Busy at weekends, so go on a weekday morning."
+  },
+  "dn-fire": {
+   "d": "Saturday night shows. The 2026 edition ran 30 May to 11 July. Seats 1 to 4 million VND. 2027 dates not out yet."
+  },
+  "dn-para": {
+   "d": "Fly over the beach with a pilot from the Son Tra summit. About 1.2 to 2 million VND, wind permitting."
+  },
+  "dn-dragon": {
+   "d": "The bridge breathes fire and water at 21:00, normally Friday to Sunday. Check the night before.",
+   "g": "chill night photo"
+  },
+  "ls-be": {
+   "d": "Be Island has better reefs than the main island. Boats leave the west port 07:00 to 10:00."
+  },
+  "ls-food": {
+   "t": "Seafood and Ly Son garlic",
+   "d": "Fresh seafood and dishes with Ly Son garlic, which is small and strong. Try garlic products as gifts."
+  },
+  "qn-kyco": {
+   "t": "Ky Co beach and Hon Kho snorkelling",
+   "d": "Turquoise cove at Ky Co. Snorkel at Hon Kho, which has the better reef. Boats run April to September."
+  },
+  "qn-eogio": {
+   "t": "Eo Gio cliff walk at sunrise",
+   "d": "A cliff path above the sea. Go at sunrise, before the coaches at 07:00. No swimming. Entry 22,000 to 40,000. VND"
+  },
+  "nt-dive": {
+   "t": "Scuba and PADI courses, Nha Trang Bay",
+   "d": "Diving at Hon Mun is limited since 2022. Ask the school which sites are open. PADI courses take 3 to 4 days.",
+   "f": "check"
+  },
+  "dl-cafe": {
+   "d": "Hillside and pine-forest cafes with valley views. Drinks cost about 40,000-80,000 VND.",
+   "g": "cafe chill"
+  },
+  "dl-jeep": {
+   "t": "Jeep and hike up Langbiang mountain",
+   "d": "Jeeps stop at Radar Hill viewpoint, about 15 min up. The summit is a 2.5 km walk beyond. Jeep about 120,000 VND each."
+  },
+  "dl-farms": {
+   "d": "Vạn Thành is the main flower-growing area, with greenhouses and roses. Strawberry and coffee farms are nearby."
+  },
+  "dl-bars": {
+   "t": "100 Roofs maze bar",
+   "d": "A maze of tunnels and stairs with a rooftop garden. Open until midnight. You must order a drink to go in."
+  },
+  "mn-fish": {
+   "d": "Colourful boats at the village entrance and a small morning market for fresh seafood. Go at dawn."
+  },
+  "mn-kite": {
+   "d": "Wind is usually best Nov to Apr. June and July are lighter, so ask the school about wind before you book.",
+   "f": "check"
+  },
+  "mn-food": {
+   "d": "Pick live seafood and they cook it. Try mực một nắng (sun-dried squid) on the Bờ Kè strip in Hàm Tiến."
+  },
+  "h-walk": {
+   "d": "Car-free from 7 pm Friday to midnight Sunday. Street games, music and families. Hours can change on holidays."
+  },
+  "h-coffee": {
+   "d": "Egg coffee began at Café Giảng in 1946. Try salt coffee and coconut coffee too. Cups cost about 25,000 to 65,000 VND.",
+   "g": "cafe food"
+  },
+  "h-train": {
+   "d": "Cafes beside a live railway line. Trackside trade is not licensed, so access can change. Stay clear of the rails.",
+   "f": "check",
+   "g": "cafe photo"
+  },
+  "h-puppet": {
+   "d": "A 50-minute traditional show at 57B Đinh Tiên Hoàng, by Hoan Kiem Lake. Tickets come in three seat tiers."
+  },
+  "nb-boat": {
+   "d": "Tràng An takes 2.5 to 3.5 hours, about 250,000 to 300,000 VND. Tam Cốc takes 1.5 to 2 hours. Boats stop around 4 pm."
+  },
+  "nb-food": {
+   "d": "Thịt dê (goat meat) and cơm cháy (crispy burnt rice) are Ninh Binh's two famous dishes."
+  },
+  "hl-cruise": {
+   "d": "Quieter than Ha Long Bay, with more swim and kayak stops. Sailings stop in storm warnings, so book a flexible fare."
+  },
+  "hl-kayak": {
+   "d": "Paddle under rock arches into hidden lagoons. Trips stop in storm warnings, and June to August is storm season."
+  },
+  "hl-climb": {
+   "f": "check"
+  },
+  "hl-catba": {
+   "d": "A 2.5 km jungle trail to the Ngự Lâm peak lookout, 45 to 60 minutes up. Entry about 80,000 VND. June has leeches and rain."
+  },
+  "sp-fan": {
+   "d": "Cable car to near the top of Fansipan, 3,143 m, the highest peak in Indochina. Adult round trip is about 850,000 VND."
+  },
+  "sp-market": {
+   "d": "Colourful hill-tribe market on Sunday mornings. It is 100 km and about 3 hours from Sapa, so stay in Bac Ha on Saturday night."
+  },
+  "hg-loop": {
+   "d": "A local driver rides, you sit behind. Foreigners may need a border permit (about 250,000 VND). June to August is wet and slippery."
+  },
+  "hg-boat": {
+   "d": "About 250,000 VND for a boat through Tu San, one of the deepest canyons in Southeast Asia. Go when it is not crowded."
+  },
+  "mcc-terraces": {
+   "d": "Flooded mirror terraces from late May to mid June, then deep green in July. La Pán Tẩn and Mam Xoi are the main viewpoints.",
+   "g": "nature photo"
+  },
+  "pl-trek": {
+   "d": "Easy village trails past terraces and water wheels. July is wet and slippery, so June is the safer month."
+  },
+  "sg-moto": {
+   "d": "Ride pillion with a local guide to street-food spots. Tours last 3 to 4.5 hours and cost about US$58 to 82."
+  },
+  "sg-bui": {
+   "d": "Loud bars and music until late. Closed to traffic on weekend nights, about 19:00 to 02:00."
+  },
+  "sg-cuchi": {
+   "d": "Crawl through war tunnels at Ben Dinh, about 55 km out. Allow a half day. Entry is about 110,000 to 135,000 VND."
+  },
+  "mk-float": {
+   "d": "Boats sell fruit and noodle soup. Busiest about 5:30 to 7:30, so go at sunrise. It is smaller than in older photos."
+  },
+  "mk-trasu": {
+   "d": "A flooded cajuput forest near Chau Doc, seen by boat. Greenest when the water is high, from September to November.",
+   "f": "check"
+  },
+  "ct-gibbon": {
+   "d": "Dawn trek with a ranger to a listening post. You hear the gibbons before you see them. About 650,000 VND."
+  },
+  "ct-night": {
+   "d": "A 2-hour spotlight drive from about 18:30. Often deer, civets, porcupines and wild boar. About 180,000 VND."
+  },
+  "ct-croc": {
+   "d": "9 km by bike or jeep, then 5 km on foot to Bau Sau. Muddy with leeches in the wet season. Permit 60,000 VND.",
+   "f": "check"
+  },
+  "ct-bike": {
+   "d": "Rent a bike for about 80,000 VND a day and ride the forest road. Walk the last stretch to the giant Tung tree."
+  },
+  "pq-cable": {
+   "d": "7.9 km over the sea, the longest non-stop three-rope cable car. Ticket with park entry is about 850,000 VND."
+  },
+  "pq-sunset": {
+   "d": "An Italian-style town by the sea. The Kiss of the Sea show is about 21:00. Check if your ticket includes Kiss Bridge.",
+   "g": "chill photo"
+  },
+  "pq-beach": {
+   "d": "White sand on the sheltered south-east coast. It is calmer than the west, but waves and rain are likely in June to July.",
+   "f": "check"
+  },
+  "pq-night": {
+   "d": "The Bach Dang riverside market was cleared in 2026. A short stretch near 54 Nguyen Trai may remain. Check before you go.",
+   "f": "check"
+  },
+  "cd-turtle": {
+   "d": "Overnight with rangers on Bay Canh island, May to October. Few beds, so book early through the national park."
+  },
+  "cd-dive": {
+   "d": "Quiet reefs and clear water. Seas are calm from March to September. Rain mostly falls in the afternoon."
+  },
+  "cd-history": {
+   "d": "A French-era prison and Hang Duong cemetery. Prison open about 7:30 to 11:30 and 13:30 to 17:00."
+  },
+  "nb-mua": {
+   "g": "adventure nature photo"
+  },
+  "hg-mpl": {
+   "g": "nature photo"
+  },
+  "dn-bana": {
+   "g": "adventure photo"
+  },
+  "ha-old": {
+   "g": "culture chill photo"
+  },
+  "ha-cafes": {
+   "g": "cafe chill"
+  },
+  "qn-ganh": {
+   "g": "nature photo"
+  },
+  "dl-crazy": {
+   "g": "culture photo"
+  },
+  "sg-cafe": {
+   "g": "cafe photo"
+  }
+ },
+ "spot": {
+  "hu-dmz": [
+   17.07467,
+   107.1128
+  ],
+  "hv-ride": [
+   16.18774,
+   108.1313
+  ],
+  "dn-surf": [
+   16.07497,
+   108.24618
+  ],
+  "ha-cafes": [
+   15.8774,
+   108.328
+  ],
+  "ha-basket": [
+   15.87614,
+   108.37379
+  ],
+  "ha-tailor": [
+   15.87704,
+   108.3326
+  ],
+  "ha-lanternmake": [
+   15.87723,
+   108.32571
+  ],
+  "ls-food": [
+   15.38946,
+   109.1192
+  ],
+  "qn-food": [
+   13.77168,
+   109.24007
+  ],
+  "nt-mud": [
+   12.27044,
+   109.17704
+  ],
+  "nt-night": [
+   12.23965,
+   109.19579
+  ],
+  "dl-coaster": [
+   11.90294,
+   108.44997
+  ],
+  "dl-farms": [
+   11.9493,
+   108.40552
+  ],
+  "mn-fairy": [
+   10.95201,
+   108.2567
+  ],
+  "mn-food": [
+   10.95501,
+   108.2255
+  ],
+  "h-puppet": [
+   21.03171,
+   105.85345
+  ],
+  "nb-boat": [
+   20.25273,
+   105.91808
+  ],
+  "nb-food": [
+   20.24748,
+   105.93421
+  ],
+  "hl-climb": [
+   20.77114,
+   106.99491
+  ],
+  "hl-catba": [
+   20.79437,
+   106.99931
+  ],
+  "sp-fan": [
+   22.33708,
+   103.82432
+  ],
+  "sp-pass": [
+   22.34734,
+   103.77243
+  ],
+  "hg-loop": [
+   22.82733,
+   104.98417
+  ],
+  "hg-boat": [
+   23.23107,
+   105.42668
+  ],
+  "mcc-terraces": [
+   21.79408,
+   104.15191
+  ],
+  "pl-ride": [
+   20.42759,
+   105.1693
+  ],
+  "bg-loop": [
+   22.66578,
+   106.25878
+  ],
+  "mk-canal": [
+   10.33363,
+   106.35728
+  ],
+  "pq-cable": [
+   10.02704,
+   104.00724
+  ],
+  "pq-sunset": [
+   10.02833,
+   104.00416
+  ]
+ },
+ "remove": [
+  "dn-bungee",
+  "nt-bungee"
+ ],
+ "add": [
+  {
+   "place": "dalat",
+   "id": "dl-flowerfest",
+   "t": "Da Lat Flower Festival",
+   "d": "Big flower show with jazz and a street carnival, held in December every two years. 11th edition planned 19-31 Dec 2026.",
+   "g": "festival nature photo",
+   "tr": "",
+   "wh": "December, every 2 years. The next one is likely in December 2028.",
+   "lat": 11.93884,
+   "lon": 108.44501,
+   "f": "off"
+  },
+  {
+   "place": "dalat",
+   "id": "dl-flowerpark",
+   "t": "Da Lat Flower Park",
+   "d": "City garden by Xuân Hương Lake with giant flower arches and art displays. Roses, hydrangeas, lavender and orchids grow here.",
+   "g": "nature photo chill",
+   "tr": "",
+   "wh": "Open daily, quietest in the morning. Hydrangeas bloom May–October.",
+   "lat": 11.95028,
+   "lon": 108.44994
+  },
+  {
+   "place": "dalat",
+   "id": "dl-hydrangea",
+   "t": "Trại Mát hydrangea fields",
+   "d": "Hillside hydrangea garden with photo stairs, about 2 ha. Season is May to October, so June-July is good. Ticket about 15,000-20,000 VND.",
+   "g": "nature photo",
+   "tr": "",
+   "wh": "Blooms May–October. Open 07:00–17:00.",
+   "lat": 11.94615,
+   "lon": 108.51307
+  },
+  {
+   "place": "dalat",
+   "id": "dl-valley",
+   "t": "Valley of Love gardens",
+   "d": "Heart-shaped lake and flower gardens north of town. Entry about 30,000 VND. Best light at 08:00-10:00.",
+   "g": "nature photo chill",
+   "tr": "",
+   "wh": "Best light at 08:00–10:00.",
+   "lat": 11.97819,
+   "lon": 108.44992
+  },
+  {
+   "place": "dalat",
+   "id": "dl-caudat",
+   "t": "Cầu Đất tea hill",
+   "d": "Tea hills with wind turbines, a wooden bridge and a container cafe, 23 km out. Go at dawn for clouds. Entry is free.",
+   "g": "photo nature chill",
+   "tr": "",
+   "wh": "Hill open 07:30–17:00. For clouds, be there at 05:30–06:30.",
+   "lat": 11.88225,
+   "lon": 108.55748
+  },
+  {
+   "place": "dalat",
+   "id": "dl-linhphuoc",
+   "t": "Linh Phước (Bottle) Pagoda",
+   "d": "Pagoda covered in mosaic, with a 49 m dragon made of beer bottles. Free entry. Best after 15:30 for warm light.",
+   "g": "culture photo",
+   "tr": "",
+   "wh": "About 08:00–17:00. Cover shoulders and knees. 8 km from town.",
+   "lat": 11.94433,
+   "lon": 108.49945
+  },
+  {
+   "place": "dalat",
+   "id": "dl-clay",
+   "t": "Clay Sculpture Tunnel",
+   "d": "Clay carvings of Da Lat's history, with a hydrangea garden. Open 07:00-17:00. Entry about 60,000 VND or more.",
+   "g": "culture photo",
+   "tr": "",
+   "wh": "Daily 07:00–17:00. Entry 60,000–120,000 VND.",
+   "lat": 11.88287,
+   "lon": 108.41122
+  },
+  {
+   "place": "dalat",
+   "id": "dl-station",
+   "t": "Da Lat Railway Station",
+   "d": "Art Deco station from 1938 with old train cars. A 7 km tourist train runs to Trại Mát.",
+   "g": "culture photo",
+   "tr": "",
+   "wh": "Best light at 07:00–09:00. You need a train ticket for the platform.",
+   "lat": 11.9415,
+   "lon": 108.45433
+  },
+  {
+   "place": "dalat",
+   "id": "dl-tuimoto",
+   "t": "Túi Mơ To cafe",
+   "d": "Hillside cafe with a white daisy garden and a valley view that is best at night. Drinks about 45,000-70,000 VND.",
+   "g": "cafe photo chill",
+   "tr": "Choco dừa (coconut chocolate), latte, cà phê Việt (Vietnamese coffee)",
+   "wh": "Daily 07:30–21:30. Best from sunset, for the valley lights.",
+   "lat": 11.94146,
+   "lon": 108.48433
+  },
+  {
+   "place": "dalat",
+   "id": "dl-binhminhoi",
+   "t": "Bình Minh Ơi, sunrise cafe",
+   "d": "Opens at 04:30 for sunrise and cloud views over the valley. White daisy garden. Drinks about 70,000-80,000 VND.",
+   "g": "cafe photo",
+   "tr": "Cà phê (coffee) with bánh mì xíu mại (meatball baguette) for breakfast",
+   "wh": "Daily 04:30–22:00. Arrive before sunrise for the clouds.",
+   "lat": 11.93696,
+   "lon": 108.46331
+  },
+  {
+   "place": "dalat",
+   "id": "dl-still",
+   "t": "Still Cafe, Japanese style",
+   "d": "Japanese-style cafe in the Still Dalat complex, with a Totoro photo spot and a bamboo grove. Drinks 40,000-79,000 VND.",
+   "g": "cafe photo",
+   "tr": "Trà (tea), cà phê (coffee), handmade pastries",
+   "wh": "Daily 08:00–22:00. 59 Nguyễn Trãi.",
+   "lat": 11.94433,
+   "lon": 108.45458
+  },
+  {
+   "place": "dalat",
+   "id": "dl-melinh",
+   "t": "Mê Linh Coffee Garden",
+   "d": "Large garden with photo spots, live music and a civet coffee area. Prices are high: a coffee cost 110,000 VND in 2025.",
+   "g": "cafe photo",
+   "tr": "Americano, trà atiso (artichoke tea)",
+   "wh": "About 06:30–17:00. In Tà Nung, about 20 km from town.",
+   "lat": 11.89975,
+   "lon": 108.34784
+  },
+  {
+   "place": "dalat",
+   "id": "dl-banhcan",
+   "t": "Bánh căn Cây Bơ",
+   "d": "Mini rice cakes grilled over charcoal with quail egg and xíu mại sauce. A Da Lat breakfast and snack at 56 Tăng Bạt Hổ.",
+   "g": "food",
+   "tr": "Bánh căn xíu mại (rice cakes with meatball sauce), quail egg (trứng cút)",
+   "wh": "56 Tăng Bạt Hổ. Opening hours not confirmed.",
+   "lat": 11.94427,
+   "lon": 108.43461
+  },
+  {
+   "place": "dalat",
+   "id": "dl-nem",
+   "t": "Nem nướng Bà Hùng",
+   "d": "Grilled pork rolls you wrap in rice paper with herbs. Several branches use this name, so check Maps. About 200,000 VND for two.",
+   "g": "food",
+   "tr": "Nem nướng (grilled pork rolls) with rice paper, herbs and sweet-sour dip",
+   "wh": "Several branches use this name. Check the address on Google Maps.",
+   "lat": 11.93703,
+   "lon": 108.43991
+  },
+  {
+   "place": "dalat",
+   "id": "dl-banhtrang",
+   "t": "Bánh tráng nướng, 112 Nguyễn Văn Trỗi",
+   "d": "Top-listed stall for Da Lat's grilled rice paper. Open 12:30 to 23:00. Prices 10,000-50,000 VND.",
+   "g": "food night",
+   "tr": "Bánh tráng nướng with egg, scallion, sausage, dried beef and cheese",
+   "wh": "Daily 12:30–23:00. More stalls on the same street.",
+   "lat": 11.94862,
+   "lon": 108.4373
+  },
+  {
+   "place": "dalat",
+   "id": "dl-lauga",
+   "t": "Lẩu gà lá é Tao Ngộ",
+   "d": "Chicken hot pot with lá é leaves, a Da Lat favourite. About 200,000 VND for two.",
+   "g": "food",
+   "tr": "Lẩu gà lá é (chicken hot pot with lá é leaves)",
+   "wh": "Two addresses are listed. Check Google Maps before you go.",
+   "lat": 11.93293,
+   "lon": 108.44591
+  },
+  {
+   "place": "danang",
+   "id": "dn-sunfest",
+   "t": "Sun Fest at Ba Na Hills",
+   "d": "A summer-long season of shows, craft beer and flower gardens on the hill. The 2027 edition is not announced yet.",
+   "g": "festival night",
+   "tr": "",
+   "wh": "All summer in 2026. 2027 dates not out yet.",
+   "lat": 15.99496,
+   "lon": 107.99638,
+   "f": "check"
+  },
+  {
+   "place": "danang",
+   "id": "dn-jardin",
+   "t": "Le Jardin D'Amour flower gardens",
+   "d": "Nine themed gardens with 100+ flower kinds, including summer hydrangeas. Open 08:00 to 19:00 at Ba Na Hills.",
+   "g": "nature photo",
+   "tr": "",
+   "wh": "Daily 08:00–19:00. Best at 08:00–10:00 or 15:00–17:00.",
+   "lat": 15.99648,
+   "lon": 107.99467
+  },
+  {
+   "place": "danang",
+   "id": "dn-pinkchurch",
+   "t": "Da Nang Cathedral (Pink Church)",
+   "d": "Pink Gothic church with a rooster weather vane in the city centre. Free. Use the Yen Bai side gate.",
+   "g": "photo culture",
+   "tr": "",
+   "wh": "Visits Monday–Saturday 08:00–11:30 and 13:30–16:30. Dress modestly.",
+   "lat": 16.06671,
+   "lon": 108.22302
+  },
+  {
+   "place": "danang",
+   "id": "dn-marina",
+   "t": "Son Tra Marina Cafe",
+   "d": "Santorini style cafe with white domes and blue shutters by the sea. Go before 08:30, it is busy after 09:00.",
+   "g": "cafe photo",
+   "tr": "Cà phê sữa đá (iced milk coffee), cà phê muối (salt coffee), cà phê cốt dừa (coconut coffee)",
+   "wh": "About 07:00–21:30. Go before 08:30.",
+   "lat": 16.09739,
+   "lon": 108.2668
+  },
+  {
+   "place": "danang",
+   "id": "dn-xliii",
+   "t": "XLIII Specialty Coffee",
+   "d": "Specialty coffee with big windows and an outdoor koi pond. Popular for photos.",
+   "g": "cafe photo chill",
+   "tr": "Specialty arabica coffee (cà phê specialty)",
+   "wh": "422 Ngô Thì Sĩ. Check opening hours before you go.",
+   "lat": 16.04808,
+   "lon": 108.24595
+  },
+  {
+   "place": "danang",
+   "id": "dn-miquang1a",
+   "t": "Mì Quảng 1A",
+   "d": "A shop built around Da Nang's noodle dish. Michelin listed. At 1A Hai Phong Street.",
+   "g": "food",
+   "tr": "Mì Quảng đặc biệt (special bowl: pork, shrimp, chicken, egg)",
+   "wh": "1A Hải Phòng Street. Walk-ins only.",
+   "lat": 16.07238,
+   "lon": 108.21913
+  },
+  {
+   "place": "danang",
+   "id": "dn-banhxeo",
+   "t": "Bánh xèo Bà Dưỡng",
+   "d": "Crispy pancakes with a rich peanut sauce, down an alley at K280/23 Hoang Dieu. Michelin listed, often full.",
+   "g": "food",
+   "tr": "Bánh xèo (crispy pancake), nem lụi (grilled pork skewers)",
+   "wh": "Daily, about 09:00–21:30. Go outside meal times.",
+   "lat": 16.0588,
+   "lon": 108.21603
+  },
+  {
+   "place": "danang",
+   "id": "dn-bunchaca",
+   "t": "Bún chả cá 109",
+   "d": "Fish cake noodle soup with a sweet and sour pineapple and tomato broth. Michelin Bib Gourmand. Cash only.",
+   "g": "food",
+   "tr": "Bún chả cá (fish cake noodle soup), with extra crab balls or tuna cake",
+   "wh": "Daily 06:00–22:00. 109 Nguyễn Chí Thanh. Cash only.",
+   "lat": 16.06965,
+   "lon": 108.2209
+  },
+  {
+   "place": "hagiang",
+   "id": "hg-buckwheat",
+   "t": "Buckwheat Flower Festival, Dong Van",
+   "d": "Pink buckwheat fields across the stone plateau, with a festival in Dong Van. It is held in late October and November.",
+   "g": "festival nature photo",
+   "tr": "",
+   "wh": "October to November.",
+   "lat": 23.2783,
+   "lon": 105.36152,
+   "f": "off"
+  },
+  {
+   "place": "halong",
+   "id": "hl-quanlan",
+   "t": "Quan Lan Festival, boat races",
+   "d": "Two village teams stage a mock battle and a rowing race on Quan Lạn island. The main day is the 18th of the 6th lunar month.",
+   "g": "festival culture",
+   "tr": "",
+   "wh": "About 13–22 July 2027, main day 21 July (lunar dates, not yet announced).",
+   "lat": 20.87635,
+   "lon": 107.49394
+  },
+  {
+   "place": "halong",
+   "id": "hl-vuifest",
+   "t": "VUI-Fest Ha Long night show",
+   "d": "Bai Chay night festival with food stalls, DJs and a 9 pm light and fireworks show. The show ticket is 50,000 VND.",
+   "g": "festival night food",
+   "tr": "",
+   "wh": "Show at 21:00 nightly since April 2026. Check that it still runs in 2027.",
+   "lat": 20.94727,
+   "lon": 107.05539,
+   "f": "check"
+  },
+  {
+   "place": "halong",
+   "id": "hl-f-gocbang",
+   "t": "Gốc Bàng bánh cuốn chả mực",
+   "d": "A street stall in Hồng Gai for steamed rice rolls with squid cake, Ha Long's signature dish. About 40,000 to 50,000 VND.",
+   "g": "food",
+   "tr": "Bánh cuốn chả mực (steamed rice rolls with hand-pounded squid cake); buy chả mực to take home",
+   "wh": "Alley 1, Nhà Hát Street, Hồng Gai. Opening hours not confirmed.",
+   "lat": 20.9509,
+   "lon": 107.07929
+  },
+  {
+   "place": "hanoi",
+   "id": "h-lotusfest",
+   "t": "Hanoi Lotus Festival at West Lake",
+   "d": "Three days of lotus shows, lotus tea, crafts and an ao dai parade in Tay Ho. The 2026 edition ran 26 to 28 June.",
+   "g": "festival culture photo",
+   "tr": "",
+   "wh": "Late June. 2026 ran 26–28 June; 2027 dates not out yet.",
+   "lat": 21.0605,
+   "lon": 105.82778,
+   "f": "check"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-lotus",
+   "t": "West Lake lotus ponds",
+   "d": "Lotus ponds around West Lake bloom from late May to September, with a peak in June. Go early, before the petals close.",
+   "g": "nature photo",
+   "tr": "",
+   "wh": "Late May to September, best in June. Go before 10:00.",
+   "lat": 21.05985,
+   "lon": 105.8262
+  },
+  {
+   "place": "hanoi",
+   "id": "h-longbien",
+   "t": "Long Biên Bridge at sunset",
+   "d": "A 1903 iron bridge with a rail line down the middle. Photographers come at sunrise and late afternoon. Free, open all day.",
+   "g": "photo culture",
+   "tr": "",
+   "wh": "Open all day. Best at 05:30–07:00 or 16:30–18:00. Keep off the tracks.",
+   "lat": 21.04316,
+   "lon": 105.8582
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-note",
+   "t": "The Note Coffee, wall of Post-its",
+   "d": "Walls, ceiling and tables are covered in notes left by guests. Write one and stick it up. The top floor looks over the lake.",
+   "g": "cafe photo chill",
+   "tr": "Cà phê trứng (egg coffee); coconut latte",
+   "wh": "Daily, about 07:00–23:00. 64 Lương Văn Can.",
+   "lat": 21.03162,
+   "lon": 105.85084
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-loadingt",
+   "t": "Loading T Cafe, French villa",
+   "d": "A second-floor cafe in a French colonial villa in the Old Quarter. It is popular with visitors, so a wait is possible.",
+   "g": "cafe photo chill",
+   "tr": "Cà phê trứng (egg coffee); cà phê sữa chua (yogurt coffee); black coffee roasted with cinnamon",
+   "wh": "Daily. 8 Chân Cầm. Expect a wait at busy times.",
+   "lat": 21.03052,
+   "lon": 105.84859
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-cong",
+   "t": "Cộng Cà Phê, coconut coffee",
+   "d": "Retro 1980s decor with green walls and low stools. The Nhà Thờ branch is by St Joseph's Cathedral. Try the coconut coffee.",
+   "g": "cafe photo chill",
+   "tr": "Cà phê cốt dừa (coconut coffee slush); drinks cost about 29,000 to 65,000 VND",
+   "wh": "Daily, about 07:30–23:30. Many branches; this one is by the cathedral.",
+   "lat": 21.02881,
+   "lon": 105.84965
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-tranquil",
+   "t": "Tranquil Books & Coffee",
+   "d": "A quiet vintage book cafe with floor-to-ceiling shelves. People post the hot coconut coffee in a pink mug.",
+   "g": "cafe photo chill",
+   "tr": "Hot coconut coffee (cà phê cốt dừa nóng); cold brew with sấu (Vietnamese plum)",
+   "wh": "Daily 08:00–22:00. Open mic on Tuesday evenings.",
+   "lat": 21.0325,
+   "lon": 105.8455
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-dinh",
+   "t": "Café Đinh, egg coffee near the lake",
+   "d": "A modest local cafe at 13 Đinh Tiên Hoàng, linked to the family behind egg coffee. Cups cost about 25,000 to 35,000 VND.",
+   "g": "cafe chill",
+   "tr": "Cà phê trứng (egg coffee)",
+   "wh": "Daily 07:00–22:00. 13 Đinh Tiên Hoàng.",
+   "lat": 21.032,
+   "lon": 105.85239
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-huonglien",
+   "t": "Bún chả Hương Liên (Obama's lunch)",
+   "d": "The bún chả shop where Obama and Bourdain ate in 2016. The Obama combo costs about 100,000 to 130,000 VND.",
+   "g": "food",
+   "tr": "Bún chả with nem hải sản (seafood spring roll) and a cold bia Hà Nội (Hanoi beer), as in the Obama combo",
+   "wh": "Daily, about 08:00–20:30. Quietest at 09:00–10:30 and 14:00–17:00. Cash only.",
+   "lat": 21.01805,
+   "lon": 105.85388
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-phothin",
+   "t": "Phở Thìn Lò Đúc",
+   "d": "The original 1979 shop for phở tái lăn, with beef stir-fried in garlic first. A bowl was listed at 100,000 to 120,000 VND in 2026.",
+   "g": "food",
+   "tr": "Phở bò tái lăn (pho with garlic stir-fried beef)",
+   "wh": "About 06:00–21:00. 13 Lò Đúc is the original shop. Cash only.",
+   "lat": 21.01818,
+   "lon": 105.8553
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-chacathanglong",
+   "t": "Chả Cá Thăng Long",
+   "d": "Turmeric catfish cooked at your table with dill and spring onion. One 140,000 VND set feeds two.",
+   "g": "food",
+   "tr": "Chả cá (turmeric catfish fried at the table) with bún (rice noodles), peanuts and herbs; ask for mắm tôm (shrimp paste); a cold Saigon beer",
+   "wh": "Daily 11:00–21:30. 6B Đường Thành.",
+   "lat": 21.03297,
+   "lon": 105.84612
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-banhcuon",
+   "t": "Bánh cuốn Bà Hoành",
+   "d": "A family shop for Thanh Trì style steamed rice rolls at 66 Tô Hiến Thành. A portion is about 60,000 VND.",
+   "g": "food",
+   "tr": "Bánh cuốn (steamed rice rolls) with chả (pork roll) or thịt nướng (grilled pork belly); cà cuống (giant water bug) sauce if you ask",
+   "wh": "Daily 06:00–20:00. 66 Tô Hiến Thành.",
+   "lat": 21.01354,
+   "lon": 105.84956
+  },
+  {
+   "place": "hanoi",
+   "id": "h-nightmkt",
+   "t": "Old Quarter weekend night market",
+   "d": "A 1 km car-free market from Hàng Đào to Đồng Xuân on Friday to Sunday evenings. Cheap snacks, souvenirs and bia hơi.",
+   "g": "night food",
+   "tr": "",
+   "wh": "Friday to Sunday, about 18:00 to midnight.",
+   "lat": 21.03351,
+   "lon": 105.85096
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-fruitfest",
+   "t": "Southern Fruit Festival at Suoi Tien",
+   "d": "Fruit market, parades and night shows at Suoi Tien park. In 2026 it ran 31 May to 30 Aug. Durian and rambutan are in season.",
+   "g": "festival food",
+   "tr": "",
+   "wh": "Early June to August (2026: 31 May–30 August). 2027 dates not out yet.",
+   "lat": 10.86191,
+   "lon": 106.80379
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-fete",
+   "t": "Fête de la Musique in Saigon",
+   "d": "Free live music at about 15 bars, cafes and halls, run by the French Institute. In 2026 it was 20 to 21 June.",
+   "g": "festival night",
+   "tr": "",
+   "wh": "The weekend around 21 June (2026: 20–21 June). 2027 dates not out yet.",
+   "lat": 10.78011,
+   "lon": 106.70325
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-nghinhong",
+   "t": "Nghinh Ong whale festival, Can Gio",
+   "d": "Sea procession, boat parade and fireworks at Can Gio. In 2025 it ran 5 to 7 Oct. It is a long ride from the city.",
+   "g": "festival culture",
+   "tr": "",
+   "wh": "Mid-September 2027 (lunar dates, not yet announced).",
+   "lat": 10.41729,
+   "lon": 106.97136,
+   "f": "off"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-tandinh",
+   "t": "Tan Dinh Church, the pink church",
+   "d": "A pink church at 289 Hai Ba Trung that is a top photo stop for visitors. Morning light, about 8 to 10, gives the best colour.",
+   "g": "photo culture",
+   "tr": "",
+   "wh": "Best light at 08:00–10:00. 289 Hai Bà Trưng.",
+   "lat": 10.78922,
+   "lon": 106.69033
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-skyview",
+   "t": "Landmark 81 SkyView",
+   "d": "Vietnam's highest viewing deck, floors 79 to 81. Go from about 16:00 for sunset and city lights. Combo tickets are 220,000 to 500,000 VND.",
+   "g": "photo night",
+   "tr": "",
+   "wh": "Daily, about 09:00–22:00. Go from 16:00 for the sunset.",
+   "lat": 10.79583,
+   "lon": 106.72259
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-postoffice",
+   "t": "Saigon Central Post Office",
+   "d": "French colonial hall with an arched steel and glass roof and two big old maps. Free to enter, open about 7:00 to 19:00.",
+   "g": "photo culture",
+   "tr": "",
+   "wh": "Daily, about 07:00–19:00. Free.",
+   "lat": 10.77998,
+   "lon": 106.70002
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-workshop",
+   "t": "The Workshop Coffee",
+   "d": "Loft cafe up a stair on Ngo Duc Ke, with high ceilings, big windows and a long bar. Known for pour-over and clarified espresso.",
+   "g": "cafe chill",
+   "tr": "Pour-over (V60) and clarified espresso (cà phê espresso lọc)",
+   "wh": "Daily, about 08:00–20:30. 2nd floor, 27 Ngô Đức Kế.",
+   "lat": 10.77341,
+   "lon": 106.70554
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-okkio",
+   "t": "OKKIO Cafe above Ben Thanh market",
+   "d": "Vintage upstairs cafe with a red spiral staircase and windows over Ben Thanh market. A popular photo corner near the market.",
+   "g": "cafe photo",
+   "tr": "Egg coffee (cà phê trứng), Citrus Garden cold brew, Topaz Date coffee",
+   "wh": "Daily, about 07:30–20:00. 2nd floor, 120–122 Lê Lợi.",
+   "lat": 10.77252,
+   "lon": 106.69895
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-vintage",
+   "t": "The Vintage Emporium, Tan Dinh",
+   "d": "Brunch cafe on a quiet street, with antique decor, soft jazz and a pink latte. Open only until mid-afternoon.",
+   "g": "cafe photo",
+   "tr": "Pink latte (no caffeine), avocado toast, fresh juice",
+   "wh": "Daily, about 08:00–16:00. 95B Nguyễn Văn Thủ.",
+   "lat": 10.7902,
+   "lon": 106.6993
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-cong",
+   "t": "Cộng Cà Phê, Ly Tu Trong",
+   "d": "Retro cafe with army-green walls and a wartime theme. Best known for its frozen coconut coffee. Busy in the evening.",
+   "g": "cafe photo",
+   "tr": "Cà phê cốt dừa (coconut coffee)",
+   "wh": "26 Lý Tự Trọng. Busy in the evening.",
+   "lat": 10.77817,
+   "lon": 106.70103
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-runbean",
+   "t": "The Running Bean, Mac Thi Buoi",
+   "d": "A four-level cafe in a lane near Nguyen Hue, with indoor and outdoor seating. Quieter upstairs. Known for coconut drinks.",
+   "g": "cafe chill",
+   "tr": "Coconut matcha, toasted coconut latte, kombucha",
+   "wh": "Daily, about 07:30–22:00. Lane at 33–39 Mạc Thị Bưởi.",
+   "lat": 10.77526,
+   "lon": 106.70487
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-huynhhoa",
+   "t": "Bánh mì Huỳnh Hoa",
+   "d": "The famous loaded baguette with pate, butter and cold cuts. Long queues, mostly 18:00 to 20:30. Rolls are about 40,000 to 80,000 VND.",
+   "g": "food",
+   "tr": "Bánh mì thập cẩm (the classic loaded roll with pâté, chả lụa, giò thủ, ham and butter)",
+   "wh": "Daily, about 06:00–22:00. Queues are longest at 18:00–20:30.",
+   "lat": 10.77139,
+   "lon": 106.69272
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-bghien",
+   "t": "Cơm tấm Ba Ghiền",
+   "d": "Broken rice with a very large grilled pork rib. A Michelin Bib Gourmand pick in Phu Nhuan, a short taxi ride from the centre.",
+   "g": "food",
+   "tr": "Cơm tấm sườn (grilled pork chop), cơm thập cẩm (the full plate), extra mỡ hành (spring onion oil), rau má (pennywort juice)",
+   "wh": "84 Đặng Văn Ngữ, Phú Nhuận. Check opening hours before you go.",
+   "lat": 10.79444,
+   "lon": 106.66936
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-phohoa",
+   "t": "Phở Hòa Pasteur",
+   "d": "One of the best known phở shops in the city, with a Michelin Bib Gourmand. It opens early and stays open to the evening.",
+   "g": "food",
+   "tr": "Phở tái nạm (rare beef and flank), phở gân (tendon), with quẩy (fried dough sticks)",
+   "wh": "Daily, about 06:00–22:30. 260C Pasteur.",
+   "lat": 10.7868,
+   "lon": 106.68905
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-ocoanh",
+   "t": "Ốc Oanh, Vinh Khanh street",
+   "d": "A busy snail and seafood grill on Saigon's famous shellfish street. Michelin Plate. Open late, cash only.",
+   "g": "food night",
+   "tr": "Ốc (snails), càng ghẹ rang muối ớt (salt-chilli crab claws), bạch tuộc nướng (grilled octopus), chân gà nướng",
+   "wh": "Evenings until late. 534 Vĩnh Khánh. Cash only.",
+   "lat": 10.76142,
+   "lon": 106.70283
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-banhxeo46a",
+   "t": "Bánh xèo 46A",
+   "d": "Big crispy rice pancakes with shrimp, pork and sprouts, wrapped in herbs. Michelin Bib Gourmand. About 110,000 to 180,000 VND (2024).",
+   "g": "food",
+   "tr": "Bánh xèo đặc biệt (special, with shrimp and egg), gỏi cuốn (fresh rolls)",
+   "wh": "46A Đinh Công Tráng. Check opening hours before you go.",
+   "lat": 10.7896,
+   "lon": 106.6913
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-hongphat",
+   "t": "Hủ tiếu Nam Vang Hồng Phát",
+   "d": "Phnom Penh style noodle soup, run by the same family since 1975. A Michelin Bib Gourmand pick in District 3.",
+   "g": "food",
+   "tr": "Hủ tiếu Nam Vang (pork, liver and prawn noodle soup), chả giò tôm cua (crab and prawn rolls), sủi cảo chiên (fried dumplings)",
+   "wh": "389–391 Võ Văn Tần. Check opening hours before you go.",
+   "lat": 10.77051,
+   "lon": 106.68484
+  },
+  {
+   "place": "hoian",
+   "id": "ha-bougain",
+   "t": "Bougainvillea in the old town",
+   "d": "Pink and orange blooms spill over the yellow walls. Peak March to June, strong in May and June.",
+   "g": "photo culture",
+   "tr": "",
+   "wh": "Best March–June, early in the morning.",
+   "lat": 15.87712,
+   "lon": 108.32602
+  },
+  {
+   "place": "hoian",
+   "id": "ha-faifo",
+   "t": "Faifo Coffee rooftop",
+   "d": "Rooftop over the old town's red tile roofs, at 130 Tran Phu. Busy, so go early or near sunset.",
+   "g": "cafe photo",
+   "tr": "Faifo Special coffee, cà phê dừa (coconut coffee)",
+   "wh": "From 08:00 (07:30 Friday–Sunday) to 21:30. 130 Trần Phú.",
+   "lat": 15.87723,
+   "lon": 108.32813
+  },
+  {
+   "place": "hoian",
+   "id": "ha-reaching",
+   "t": "Reaching Out Teahouse",
+   "d": "Quiet tea house with antique teapots and soft light, staffed by people who are deaf or hard of hearing.",
+   "g": "cafe chill culture",
+   "tr": "Trà sen (lotus tea), trà gừng (ginger tea), homemade cookies",
+   "wh": "About 08:00–20:00. 131 Trần Phú.",
+   "lat": 15.87704,
+   "lon": 108.32724
+  },
+  {
+   "place": "hoian",
+   "id": "ha-banhmi",
+   "t": "Bánh Mì Phượng",
+   "d": "Hoi An's most famous bánh mì stall, at 2B Phan Chu Trinh. About 30,000 to 45,000 VND each.",
+   "g": "food",
+   "tr": "Bánh mì thập cẩm (mixed pork and pâté, about 40,000 VND)",
+   "wh": "Daily 06:30–21:00. 2B Phan Châu Trinh.",
+   "lat": 15.87848,
+   "lon": 108.33201
+  },
+  {
+   "place": "hoian",
+   "id": "ha-caulau",
+   "t": "Cao Lầu Thanh",
+   "d": "Old family shop for cao lầu, Hoi An's own noodle dish. Thick noodles, pork, greens and crackers.",
+   "g": "food",
+   "tr": "Cao lầu (Hoi An noodles with pork and crackers, about 40,000 VND)",
+   "wh": "Daily, about 06:30–13:30. 26 Thái Phiên.",
+   "lat": 15.88169,
+   "lon": 108.32839
+  },
+  {
+   "place": "hoian",
+   "id": "ha-comga",
+   "t": "Cơm gà Bà Buội",
+   "d": "Old Hoi An chicken rice shop at 22 Phan Chu Trinh. Come around 11:00 to find a seat.",
+   "g": "food",
+   "tr": "Cơm gà xé (shredded chicken rice, about 55,000 VND), cháo gà (chicken porridge), cao lầu",
+   "wh": "About 10:30–20:00. 22 Phan Châu Trinh. Arrive around 11:00.",
+   "lat": 15.87849,
+   "lon": 108.33043
+  },
+  {
+   "place": "hoian",
+   "id": "ha-memories",
+   "t": "Hoi An Memories show",
+   "d": "A one hour night show with about 500 performers on an island by the old town. Starts 20:00. Closed Tuesdays.",
+   "g": "night culture",
+   "tr": "",
+   "wh": "Show 20:00–21:00, closed Tuesdays. Tickets about 400,000–1,200,000 VND.",
+   "lat": 15.8751,
+   "lon": 108.34061
+  },
+  {
+   "place": "hue",
+   "id": "hu-festweek",
+   "t": "Hue International Festival Week",
+   "d": "Street shows and parades at Hue's heritage sites. Dates are published: 6 to 10 June 2027.",
+   "g": "festival culture night",
+   "tr": "",
+   "wh": "6–10 June 2027 (published). The programme is not out yet.",
+   "lat": 16.46697,
+   "lon": 107.57978
+  },
+  {
+   "place": "hue",
+   "id": "hu-light",
+   "t": "Hue International Light Festival",
+   "d": "Light art along the Perfume River and Truong Tien Bridge. Dates are published: 11 to 13 June 2027.",
+   "g": "festival night photo",
+   "tr": "",
+   "wh": "11–13 June 2027 (published), in the evenings.",
+   "lat": 16.46889,
+   "lon": 107.58887
+  },
+  {
+   "place": "hue",
+   "id": "hu-wonder",
+   "t": "Hue Wonderverse Music Fest",
+   "d": "Music festival in Hue, 28 August to 1 September 2027. Falls after your trip, noted for a later visit.",
+   "g": "festival night",
+   "tr": "",
+   "wh": "28 August to 1 September 2027.",
+   "lat": 16.46697,
+   "lon": 107.57978,
+   "f": "off"
+  },
+  {
+   "place": "hue",
+   "id": "hu-lotus",
+   "t": "Tinh Tam Lake lotus season",
+   "d": "White lotus peak in June. A 3-day lotus festival ran 19 to 21 June in 2026. 2027 dates not out yet.",
+   "g": "nature photo festival",
+   "tr": "",
+   "wh": "Peak in June. Go just after sunrise. 2026 festival: 19–21 June.",
+   "lat": 16.47756,
+   "lon": 107.57595
+  },
+  {
+   "place": "hue",
+   "id": "hu-thanhtoan",
+   "t": "Thanh Toan tile-roofed bridge",
+   "d": "A covered bridge over 250 years old in rice fields east of Hue. Open 24 hours, entry about 30,000. VND",
+   "g": "photo culture chill",
+   "tr": "",
+   "wh": "Open all day. Morning for the market, evening for the lights.",
+   "lat": 16.46679,
+   "lon": 107.6427
+  },
+  {
+   "place": "hue",
+   "id": "hu-thuytien",
+   "t": "Thuy Tien Lake abandoned water park",
+   "d": "Old dragon shaped water park on a pine hill, 10 km from Hue. Now a free community park. Skip the old slides.",
+   "g": "photo adventure",
+   "tr": "",
+   "wh": "Daytime only. Paths are slippery after rain.",
+   "lat": 16.40959,
+   "lon": 107.57635
+  },
+  {
+   "place": "hue",
+   "id": "hu-tan",
+   "t": "tan. cafe on Dinh Tien Hoang",
+   "d": "Modern cafe near the citadel that young locals like. Known for corn coffee and a coconut coffee with banana chips.",
+   "g": "cafe photo chill",
+   "tr": "Cà phê bắp (corn coffee), Banutfee (coconut coffee with banana chips and coconut)",
+   "wh": "86 Đinh Tiên Hoàng. Check opening hours before you go.",
+   "lat": 16.47331,
+   "lon": 107.58156
+  },
+  {
+   "place": "hue",
+   "id": "hu-banhkhoai",
+   "t": "Lạc Thiện",
+   "d": "Family restaurant near the citadel for bánh khoái, Hue's crispy crepe, and grilled pork skewers.",
+   "g": "food",
+   "tr": "Bánh khoái (crispy Hue crepe), nem lụi (grilled pork skewers)",
+   "wh": "Daily, about 10:00–21:30. 6 Đinh Tiên Hoàng.",
+   "lat": 16.47207,
+   "lon": 107.58466
+  },
+  {
+   "place": "hue",
+   "id": "hu-bunbo",
+   "t": "Bún bò Huế Bà Tuyết",
+   "d": "Busy bún bò shop at 47 Nguyen Cong Tru with a spicy lemongrass broth. Open about 07:00 to 22:00.",
+   "g": "food",
+   "tr": "Bún bò Huế (spicy beef and pork noodle soup)",
+   "wh": "Daily, about 07:00–22:00. 47 Nguyễn Công Trứ.",
+   "lat": 16.47143,
+   "lon": 107.59709
+  },
+  {
+   "place": "mekong",
+   "id": "mk-bachuaxu",
+   "t": "Ba Chua Xu festival, Chau Doc",
+   "d": "UNESCO-listed festival at Sam Mountain with a bathing ceremony and a statue procession. Huge crowds. Ends on 1 June in 2027.",
+   "g": "festival culture",
+   "tr": "",
+   "wh": "27 May–1 June 2027 (lunar dates), main day 30 May. It may end before you arrive.",
+   "lat": 10.68223,
+   "lon": 105.08003,
+   "f": "check"
+  },
+  {
+   "place": "mekong",
+   "id": "mk-okombok",
+   "t": "Ok Om Bok and Ngo boat races, Soc Trang",
+   "d": "Khmer moon festival with rowing races on the Maspero canal. Lanterns on the water at night. Held around November each year.",
+   "g": "festival culture",
+   "tr": "",
+   "wh": "About 11–13 November 2027 (full moon of the 10th lunar month).",
+   "lat": 9.60808,
+   "lon": 105.98949,
+   "f": "off"
+  },
+  {
+   "place": "mekong",
+   "id": "mk-lotus",
+   "t": "Dong Thap Muoi lotus fields",
+   "d": "Pink lotus fields with boat rides and wooden bridges. Lotus bloom from June to November. About 150 km from Ho Chi Minh City.",
+   "g": "nature photo",
+   "tr": "",
+   "wh": "June to November. Go early in the morning.",
+   "lat": 10.60442,
+   "lon": 105.82107
+  },
+  {
+   "place": "mekong",
+   "id": "mk-sadec",
+   "t": "Sa Dec flower village",
+   "d": "The flower capital of the Mekong. Peak is December to January. In June to July expect only roses, orchids and bonsai.",
+   "g": "nature photo",
+   "tr": "",
+   "wh": "Best from late December to January. In June–July, mainly roses and orchids.",
+   "lat": 10.3154,
+   "lon": 105.74972,
+   "f": "check"
+  },
+  {
+   "place": "mucangchai",
+   "id": "mcc-goldfest",
+   "t": "Mu Cang Chai Golden Season Festival",
+   "d": "Late September rice harvest, with a paragliding festival over the golden terraces. Not possible in June or July.",
+   "g": "festival adventure photo",
+   "tr": "",
+   "wh": "Late September to October.",
+   "lat": 21.75094,
+   "lon": 104.23901,
+   "f": "off"
+  },
+  {
+   "place": "muine",
+   "id": "mn-cau-ngu",
+   "t": "Phan Thiet Whale (Cầu Ngư) Festival",
+   "d": "Fishermen's festival with a sea boat parade, lantern release and street food. 2026 ran 1-8 Aug. 2027 dates not out.",
+   "g": "festival culture",
+   "tr": "",
+   "wh": "Early August in recent years (2026: 1–8 August). 2027 dates not out yet.",
+   "lat": 10.92319,
+   "lon": 108.10005,
+   "f": "check"
+  },
+  {
+   "place": "muine",
+   "id": "mn-goicamai",
+   "t": "Gỏi cá mai Vân Anh",
+   "d": "Raw mai fish salad wrapped in rice paper, a Phan Thiết dish. Open about 09:00 to 21:45.",
+   "g": "food",
+   "tr": "Gỏi cá mai (mai fish salad), also cá trích (herring) and cá suốt",
+   "wh": "Daily 09:00–21:45. 19 Huỳnh Thúc Kháng.",
+   "lat": 10.95267,
+   "lon": 108.25195
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-seafest",
+   "t": "Nha Trang Sea Festival",
+   "d": "Beach festival with a street carnival, concerts and fireworks. 2026 edition: 17-19 Jul. 2027 dates are not out yet.",
+   "g": "festival night",
+   "tr": "",
+   "wh": "June or July in recent years (2026: 17–19 July). 2027 dates not out yet.",
+   "lat": 12.23932,
+   "lon": 109.1971,
+   "f": "check"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-ponagar-fest",
+   "t": "Po Nagar (Tháp Bà) Festival",
+   "d": "Cham and Vietnamese festival at the towers, with robe changing, lantern release and folk shows. 26-29 Apr 2027.",
+   "g": "festival culture",
+   "tr": "",
+   "wh": "26–29 April 2027 (20th–23rd day of the 3rd lunar month).",
+   "lat": 12.26528,
+   "lon": 109.19513,
+   "f": "off"
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-honchong",
+   "t": "Hòn Chồng rocks",
+   "d": "Stacked granite boulders by the sea. Free and open all day. Best at sunrise or sunset, with cafes on the slope.",
+   "g": "photo nature chill",
+   "tr": "Cà phê phin (phin coffee) and fresh fruit juice at Hòn Chồng Cafe",
+   "wh": "Open all day, free. Best at sunrise or sunset.",
+   "lat": 12.27267,
+   "lon": 109.20654
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-longson",
+   "t": "Long Sơn Pagoda white Buddha",
+   "d": "Big white Buddha on a hill, up 152 steps. Free, open 06:00 to 18:00, with views over the city.",
+   "g": "culture photo",
+   "tr": "",
+   "wh": "Daily 06:00–18:00, free.",
+   "lat": 12.25126,
+   "lon": 109.18056
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-sailing",
+   "t": "Sailing Club beach bar and cafe",
+   "d": "Beachfront cafe by day and party spot at night, with live music and fire shows. Open 10:00 to 02:00.",
+   "g": "cafe night chill",
+   "tr": "Cocktails and cold beer on the sand, plus seafood plates",
+   "wh": "Daily 10:00–02:00. 72–74 Trần Phú.",
+   "lat": 12.23397,
+   "lon": 109.19787
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-nem",
+   "t": "Nem nướng Đặng Văn Quyên",
+   "d": "Ninh Hòa-style grilled pork rolls since 1987. Wrap them in rice paper with herbs. Meals about 55,000-120,000 VND.",
+   "g": "food",
+   "tr": "Nem nướng Ninh Hòa (grilled pork rolls), bún cá Ninh Hòa, nem chua to take home",
+   "wh": "About 07:00–21:00. The original shop is at 16A Lãn Ông.",
+   "lat": 12.25379,
+   "lon": 109.19376
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-laccanh",
+   "t": "Bò nướng Lạc Cảnh",
+   "d": "Beef marinated with honey and spices, grilled at your table over hot embers. Dishes cost 35,000-275,000 VND.",
+   "g": "food",
+   "tr": "Bò nướng (grilled beef), chả tôm nướng mía (shrimp paste on sugarcane), cơm chiên muối ớt (chili-salt fried rice), lươn đùm (eel)",
+   "wh": "Daily 10:00–23:00. 44 Nguyễn Bỉnh Khiêm.",
+   "lat": 12.25697,
+   "lon": 109.19453
+  },
+  {
+   "place": "nhatrang",
+   "id": "nt-buncha",
+   "t": "Bún cá and bún sứa Nguyên Loan",
+   "d": "Fish cake and jellyfish noodle soup, the Nha Trang breakfast. Bowls cost about 45,000-60,000 VND.",
+   "g": "food",
+   "tr": "Bún chả cá (fish cake noodles), bún sứa (jellyfish noodles)",
+   "wh": "Opens about 05:00, best for breakfast. 123 Ngô Gia Tự.",
+   "lat": 12.2411,
+   "lon": 109.18819
+  },
+  {
+   "place": "ninhbinh",
+   "id": "nb-goldfest",
+   "t": "Tam Coc Golden Season Festival",
+   "d": "Held when the Tam Cốc rice turns gold. Product parades, folk songs and farm-life shows beside the Ngô Đồng River.",
+   "g": "festival nature photo",
+   "tr": "",
+   "wh": "Usually late May to early June (2026: 23–31 May), so it may end before you arrive.",
+   "lat": 20.21634,
+   "lon": 105.93746,
+   "f": "check"
+  },
+  {
+   "place": "ninhbinh",
+   "id": "nb-lotus",
+   "t": "Hang Mua lotus pond",
+   "d": "A lotus pond below Mua Cave, in bloom from late May to August and full in June. Go at 5 to 8 am. Entry was 100,000 VND in 2025.",
+   "g": "nature photo",
+   "tr": "",
+   "wh": "Late May to August, full bloom in June. Go at 05:00–08:00.",
+   "lat": 20.23159,
+   "lon": 105.9359
+  },
+  {
+   "place": "ninhbinh",
+   "id": "nb-baidinh",
+   "t": "Bái Đính Pagoda",
+   "d": "The largest Buddhist temple complex in Vietnam, with a 10 m bronze Buddha. Entry is free. An electric cart is 30,000 VND each way.",
+   "g": "culture photo",
+   "tr": "",
+   "wh": "Daily, about 06:00–18:00. Allow 2–3 hours.",
+   "lat": 20.27366,
+   "lon": 105.86439
+  },
+  {
+   "place": "phuquoc",
+   "id": "pq-grandworld",
+   "t": "Grand World, the Venice of Phu Quoc",
+   "d": "A canal with gondolas, an Italian-style street, a night market and shows. Free to walk, open 24 hours. Dry season is best.",
+   "g": "photo night",
+   "tr": "",
+   "wh": "Streets open all day. The Venice show is at about 20:30.",
+   "lat": 10.32543,
+   "lon": 103.85872,
+   "f": "check"
+  },
+  {
+   "place": "phuquoc",
+   "id": "pq-bunquay",
+   "t": "Bún quậy Kiến Xây, Phu Quoc",
+   "d": "The best known bún quậy shop on the island. You mix your own dipping sauce at the table. Order at the counter.",
+   "g": "food",
+   "tr": "Bún quậy (rice noodles with seafood and pork, mix your own sauce)",
+   "wh": "Daily, about 07:00–23:45. 28 Bạch Đằng, Dương Đông.",
+   "lat": 10.2188,
+   "lon": 103.9585
+  },
+  {
+   "place": "quynhon",
+   "id": "qn-summerfest",
+   "t": "Quy Nhon summer tourism festival",
+   "d": "Opening concert, art kites and beach events in June. The 2026 festival opened on 20 June. 2027 dates not out yet.",
+   "g": "festival night chill",
+   "tr": "",
+   "wh": "Opens in June (2026: 20 June). 2027 dates not out yet.",
+   "lat": 13.77717,
+   "lon": 109.22624,
+   "f": "check"
+  },
+  {
+   "place": "sapa",
+   "id": "sp-summerfest",
+   "t": "Sa Pa Summer Festival",
+   "d": "Folk shows, khèn dances and culture days at the town square from late April to September. The 2026 edition opened 29 April.",
+   "g": "festival culture",
+   "tr": "",
+   "wh": "Late April to September in 2026. The 2027 programme is not out yet.",
+   "lat": 22.33521,
+   "lon": 103.84147,
+   "f": "check"
+  },
+  {
+   "place": "sapa",
+   "id": "sp-church",
+   "t": "Sa Pa Stone Church and square",
+   "d": "A stone Gothic church on the town square, lit up at night. Free to see. Evening food stalls and shows on weekends.",
+   "g": "photo culture",
+   "tr": "",
+   "wh": "Before 09:00 for fewer people, or after dark for the lights.",
+   "lat": 22.3351,
+   "lon": 103.84232
+  }
+ ]
+}

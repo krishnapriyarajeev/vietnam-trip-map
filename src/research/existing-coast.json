@@ -1,0 +1,235 @@
+{
+ "region": "Coast & Highlands",
+ "places": [
+  {
+   "id": "nhatrang",
+   "name": "Nha Trang",
+   "vn": "Nha Trang",
+   "lat": 12.238,
+   "lon": 109.196,
+   "activities": [
+    {
+     "id": "nt-dive",
+     "t": "Scuba in Hon Mun marine park",
+     "d": "Try dives, fun dives and PADI Open Water courses (3–4 days).",
+     "g": "water nature",
+     "spot": [
+      12.16669,
+      109.30494
+     ]
+    },
+    {
+     "id": "nt-snorkel",
+     "t": "Island-hopping snorkel trip",
+     "d": "Coral, fish and a beach lunch.",
+     "g": "water",
+     "spot": [
+      12.17472,
+      109.24474
+     ]
+    },
+    {
+     "id": "nt-vin",
+     "t": "VinWonders island",
+     "d": "Cable car over the sea to a theme park and water park.",
+     "g": "adventure",
+     "spot": [
+      12.2174,
+      109.24122
+     ]
+    },
+    {
+     "id": "nt-bungee",
+     "t": "Bungee at VinWonders",
+     "d": "Some travel guides list it. Check that it runs before you plan on it.",
+     "g": "adventure",
+     "f": "check",
+     "spot": [
+      12.2134,
+      109.24622
+     ]
+    },
+    {
+     "id": "nt-mud",
+     "t": "Hot mineral mud bath",
+     "d": "Mud and hot-spring pools.",
+     "g": "chill",
+     "spot": [
+      12.27175,
+      109.17479
+     ]
+    },
+    {
+     "id": "nt-ponagar",
+     "t": "Po Nagar towers",
+     "d": "Cham temples still in use today.",
+     "g": "culture",
+     "spot": [
+      12.2654,
+      109.19519
+     ]
+    },
+    {
+     "id": "nt-night",
+     "t": "Beach bars and night market",
+     "d": "The busiest night scene on the coast.",
+     "g": "night food",
+     "spot": null
+    }
+   ]
+  },
+  {
+   "id": "dalat",
+   "name": "Da Lat",
+   "vn": "Đà Lạt",
+   "lat": 11.94,
+   "lon": 108.458,
+   "activities": [
+    {
+     "id": "dl-canyon",
+     "t": "Canyoning",
+     "d": "Abseil down waterfalls and jump into pools. Da Lat's top adventure.",
+     "g": "adventure water",
+     "spot": [
+      11.90118,
+      108.44884
+     ]
+    },
+    {
+     "id": "dl-coaster",
+     "t": "Datanla Falls alpine coaster",
+     "d": "A rail ride down through the pine forest.",
+     "g": "adventure",
+     "spot": [
+      11.89718,
+      108.45384
+     ]
+    },
+    {
+     "id": "dl-cafe",
+     "t": "Cafe hopping in the pines",
+     "d": "The best cafe scene in Vietnam, in cool air.",
+     "g": "chill",
+     "spot": null
+    },
+    {
+     "id": "dl-market",
+     "t": "Night market food",
+     "d": "Grilled rice paper (bánh tráng nướng) and hot soy milk.",
+     "g": "food",
+     "spot": [
+      11.94344,
+      108.43718
+     ]
+    },
+    {
+     "id": "dl-jeep",
+     "t": "Jeep up Langbiang mountain",
+     "d": "A ride to the top for a view over the hills.",
+     "g": "adventure nature",
+     "spot": [
+      12.04726,
+      108.44058
+     ]
+    },
+    {
+     "id": "dl-crazy",
+     "t": "Crazy House",
+     "d": "A fairy-tale house you can walk through.",
+     "g": "culture chill",
+     "spot": [
+      11.93471,
+      108.4309
+     ]
+    },
+    {
+     "id": "dl-farms",
+     "t": "Flower and strawberry farms",
+     "d": "Greenhouses, gardens and coffee farms.",
+     "g": "chill nature",
+     "spot": [
+      11.95028,
+      108.44994
+     ]
+    },
+    {
+     "id": "dl-bars",
+     "t": "100 Roofs Cafe and live-music bars",
+     "d": "A maze-like bar of tunnels and stairs.",
+     "g": "night",
+     "spot": [
+      11.94461,
+      108.43756
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muine",
+   "name": "Mui Ne",
+   "vn": "Mũi Né",
+   "lat": 10.933,
+   "lon": 108.287,
+   "activities": [
+    {
+     "id": "mn-dunes",
+     "t": "Sunrise jeep or ATV on the White Dunes",
+     "d": "Big dunes and a lake. Leave at 04:30 for sunrise.",
+     "g": "adventure",
+     "spot": [
+      11.06793,
+      108.41636
+     ]
+    },
+    {
+     "id": "mn-red",
+     "t": "Sandboarding on the Red Dunes",
+     "d": "Best at sunset.",
+     "g": "adventure",
+     "spot": [
+      10.94888,
+      108.29785
+     ]
+    },
+    {
+     "id": "mn-fairy",
+     "t": "Fairy Stream walk",
+     "d": "Walk barefoot up a shallow stream past red rock.",
+     "g": "nature chill",
+     "spot": [
+      10.94941,
+      108.20624
+     ]
+    },
+    {
+     "id": "mn-fish",
+     "t": "Fishing village at dawn",
+     "d": "Basket boats bring in the night's catch.",
+     "g": "culture",
+     "spot": [
+      10.94098,
+      108.27936
+     ]
+    },
+    {
+     "id": "mn-kite",
+     "t": "Kitesurf lessons",
+     "d": "Best November–April. Fewer windy days in June–July.",
+     "g": "water",
+     "f": "off",
+     "spot": [
+      10.951,
+      108.225
+     ]
+    },
+    {
+     "id": "mn-food",
+     "t": "Seafood on Bo Ke street",
+     "d": "Pick your seafood and they cook it.",
+     "g": "food",
+     "spot": null
+    }
+   ]
+  }
+ ]
+}

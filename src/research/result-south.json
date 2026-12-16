@@ -1,0 +1,773 @@
+{
+ "existing": [
+  {
+   "id": "sg-moto",
+   "status": "fix",
+   "issue": "Real and running (XO Tours, Vespa Adventures). The '4-5 food stops' claim is not confirmed; operators sell by hours and price. Added hours and price. No pin needed for a general tour.",
+   "sources": [
+    "https://xotours.vn/",
+    "https://www.vespaadventures.com/"
+   ],
+   "fix": {
+    "d": "Ride pillion with a local guide to street-food spots. Tours last 3 to 4.5 hours and cost about US$58 to 82."
+   }
+  },
+  {
+   "id": "sg-bui",
+   "status": "fix",
+   "issue": "Real. It is a walking street on weekend nights only (Sat and Sun, 19:00 to 02:00), not every night. Pin matches OSM way 459271667 (Bùi Viện street); Wikipedia centre is 150 m away.",
+   "sources": [
+    "https://www.vietnamairlines.com/be/vi/plan-book/travel/travel-guide/pho-di-bo-bui-vien",
+    "https://www.greensm.com/vn-vi/news/pho-di-bo-bui-vien",
+    "https://en.wikipedia.org/wiki/B%C3%B9i_Vi%E1%BB%87n_Street"
+   ],
+   "fix": {
+    "d": "Loud bars and music until late. Closed to traffic on weekend nights, about 19:00 to 02:00."
+   },
+   "loc_src": "osm way/459271667 'Bùi Viện' (pin matches to 5 decimals)"
+  },
+  {
+   "id": "sg-roof",
+   "status": "ok",
+   "issue": "Pin is on Bitexco tower, a sensible representative point for the city's tall rooftop bars. Pin matches OSM way 804073951 (Bitexco Financial Tower). Several high bars exist, for example Blank Lounge on floors 75-76 of Landmark 81.",
+   "sources": [
+    "https://blog.laka.ai/en/2025/04/17/top-most-instagrammable-coffee-shops-in-ho-chi-minh/",
+    "https://en.wikipedia.org/wiki/Landmark_81"
+   ],
+   "loc_src": "osm way/804073951 'Bitexco Financial Tower' (pin matches to 5 decimals)"
+  },
+  {
+   "id": "sg-cuchi",
+   "status": "fix",
+   "issue": "Pin is at Ben Dinh (correct for the main tunnel site) but the text says 70 km. Ben Dinh is about 50-55 km from the centre; Ben Duoc is about 70 km. Entry is about 110,000 VND and up (sources range 110,000 to 135,000).",
+   "sources": [
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/cu-chi-tunnels",
+    "https://vietnamdiscovery.com/ho-chi-minh-city/attractions/ben-dinh/?p=2763",
+    "https://vietnamdiscovery.com/ho-chi-minh-city/attractions/cu-chi-tunnels/"
+   ],
+   "fix": {
+    "d": "Crawl through war tunnels at Ben Dinh, about 55 km out. Allow a half day. Entry is about 110,000 to 135,000 VND."
+   },
+   "loc_src": "osm node/1388480068 'Địa Đạo Bến Đình Củ Chi' (pin matches to 5 decimals); Wikipedia 'Củ Chi tunnels' is 250 m away"
+  },
+  {
+   "id": "sg-war",
+   "status": "ok",
+   "issue": "Open and well known. Pin is exactly on OSM way 186249226 (Bảo tàng Chứng tích Chiến tranh, 28 Võ Văn Tần).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/War_Remnants_Museum"
+   ],
+   "loc_src": "osm way/186249226 'Bảo tàng Chứng tích Chiến tranh' (pin matches)"
+  },
+  {
+   "id": "sg-ben",
+   "status": "ok",
+   "issue": "Market is open. Night food stalls set up on Phan Chu Trinh and Phan Boi Chau from about 18:00. Pin matches OSM way 39514795 (Chợ Bến Thành). Note: authorities stepped up checks of fake goods at Ben Thanh in 2026, so bargain with care.",
+   "sources": [
+    "https://www.vietnamtourism.com/vi/cho-ben-thanh-cam-nang-ay-u-ve-ngoi-cho-bieu-tuong-cua-sai-g",
+    "https://mia.vn/cam-nang-du-lich/ben-thanh-street-food-market-19650"
+   ],
+   "loc_src": "osm way/39514795 'Chợ Bến Thành' (pin matches)"
+  },
+  {
+   "id": "sg-cafe",
+   "status": "ok",
+   "issue": "Building still hosts many cafes and shops (Nov 2026 check), but some cafes listed in older guides have closed (for example Boo Coffee at 42 Nguyen Hue). Pin matches OSM way 187895174 within 10 m.",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/ho-chi-minh-cafes",
+    "https://junglebosstours.com/explorer/tourism-blog/cafe-apartment-ho-chi-minh-city",
+    "https://www.vietnamairlines.com/cn/en/plan-book/travel/travel-guide/the-cafe-apartment"
+   ],
+   "loc_src": "osm way/187895174 'chung cư 42 Nguyễn Huệ' (pin is 10 m away)"
+  },
+  {
+   "id": "sg-cholon",
+   "status": "ok",
+   "issue": "Chinatown is real. Pin is exactly on OSM relation 2552505 (Chợ Bình Tây), a good centre point. In 2026 a Cho Lon night food street also started in Binh Tay ward, but a report says it is still quiet.",
+   "sources": [
+    "https://tuoitre.vn/tp-hcm-ra-mat-pho-dem-cho-lon-hoat-dong-tu-18g-den-0g-20260424212133604.htm",
+    "https://znews.vn/pho-dem-cho-lon-diu-hiu-post1623804.html"
+   ],
+   "loc_src": "osm relation/2552505 'Chợ Bình Tây' (pin matches to 5 decimals)"
+  },
+  {
+   "id": "mk-float",
+   "status": "fix",
+   "issue": "Still running in 2026 but smaller and more touristy than old photos. Busiest about 5:30 to 7:30. Pin matches OSM way 1455066447 (Chợ nổi Cái Răng) exactly.",
+   "sources": [
+    "https://mekongsmile.com/?p=64688",
+    "https://vietnamtourism.com/en/can-tho-floating-market-complete-2026-guide-for-visiting-cai-rang-and-phong-dien"
+   ],
+   "fix": {
+    "d": "Boats sell fruit and noodle soup. Busiest about 5:30 to 7:30, so go at sunrise. It is smaller than in older photos."
+   },
+   "loc_src": "osm way/1455066447 'Chợ nổi Cái Răng' (pin matches to 5 decimals)"
+  },
+  {
+   "id": "mk-canal",
+   "status": "fix",
+   "issue": "PIN WRONG. The old pin (9.87238, 106.48131) is OSM way 26776395, an island also called 'Cồn Phụng' but in rural Long Hoa, about 45 km south of Ben Tre city. The tourist Cồn Phụng (Coconut Monk island, canal boat trips) is at Tan Thach, near Ben Tre. Moved the pin there. The activity itself is real.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/B%E1%BA%BFn_Tre_(city)",
+    "https://en.wikipedia.org/wiki/Ph%C3%BA_T%C3%BAc,_V%C4%A9nh_Long"
+   ],
+   "fix": {
+    "lat": 10.33363,
+    "lon": 106.35728
+   },
+   "loc_src": "osm way/26787704 'Cồn Phụng', place=island, Tân Thạch, Phú Túc (Photon)"
+  },
+  {
+   "id": "mk-bike",
+   "status": "ok",
+   "issue": "Cycling and homestays on river islands near Can Tho are real. Pin matches OSM way 26753093 (Cồn Sơn island, Bình Thủy) exactly.",
+   "sources": [
+    "https://vietnamtourism.com/en/can-tho-floating-market-complete-2026-guide-for-visiting-cai-rang-and-phong-dien"
+   ],
+   "loc_src": "osm way/26753093 'Cồn Sơn', place=island (pin matches to 5 decimals)"
+  },
+  {
+   "id": "mk-trasu",
+   "status": "fix",
+   "issue": "Pin is on Tra Su forest (Wikipedia coordinates, 53 m away). Sources put the best flooded, green period at September to November; August is the start. Not at its best in June to July.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tr%C3%A0_S%C6%B0_Cajuput_Forest",
+    "https://vietnamnet.vn/en/now-is-best-time-to-visit-tra-su-cajuput-forest-E192195.html",
+    "https://localvietnam.com/mekong-delta/an-giang/tra-su/"
+   ],
+   "fix": {
+    "d": "A flooded cajuput forest near Chau Doc, seen by boat. Greenest when the water is high, from September to November.",
+    "f": "check"
+   },
+   "loc_src": "osm way/170193928 'Rừng tràm Trà Sư' wetland (pin matches to 5 decimals). Ticket office is 1.8 km south-west (osm node/9992439396)."
+  },
+  {
+   "id": "mk-fruit",
+   "status": "ok",
+   "issue": "Durian, rambutan and mangosteen are in season in June to July (Southern Fruit Festival prices on 31 May 2026 list Ri6 durian and rambutan). Pin matches OSM node 12945891058 (Cái Bè town), a sensible spot for orchard lunches.",
+   "sources": [
+    "https://voh.com.vn/van-hoa/le-hoi-trai-cay-nam-bo-2026-khoi-dong-mua-du-lich-he-o-phuong-nam-656047.html",
+    "https://en.wikipedia.org/wiki/C%C3%A1i_B%C3%A8"
+   ],
+   "loc_src": "osm node/12945891058 'Cái Bè', place=town (pin matches to 5 decimals)"
+  },
+  {
+   "id": "ct-gibbon",
+   "status": "fix",
+   "issue": "Real. Gibbons are usually heard more than seen. Park price about 650,000 VND booked at the visitor centre. A Dong Nai River bridge due in 2026 may replace the ferry crossing. Pin is a rounded point in Nam Cát Tiên gateway village, near the ferry (OSM: Green Hope Lodge 190 m away). The trek itself is inside the park, so this is a representative point only.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/cat-tien-national-park-gibbons-night-safaris-and-how-to-visit",
+    "https://en.wikivoyage.org/wiki/Cat_Tien_National_Park"
+   ],
+   "fix": {
+    "d": "Dawn trek with a ranger to a listening post. You hear the gibbons before you see them. About 650,000 VND."
+   },
+   "loc_src": "Photon reverse of pin: Nam Cát Tiên village, osm node/13683968533 'Green Hope Lodge' 190 m away. Approximate by design."
+  },
+  {
+   "id": "ct-night",
+   "status": "fix",
+   "issue": "Real, about 2 hours and 180,000 VND. Sources list sambar deer, muntjac, civets, porcupines and wild boar. Slow loris is not mentioned. No pin needed.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/cat-tien-national-park-gibbons-night-safaris-and-how-to-visit"
+   ],
+   "fix": {
+    "d": "A 2-hour spotlight drive from about 18:30. Often deer, civets, porcupines and wild boar. About 180,000 VND."
+   }
+  },
+  {
+   "id": "ct-croc",
+   "status": "fix",
+   "issue": "Route is about 9 km by bike or jeep plus 5 km on foot, permit 60,000 VND. The wet season (May to November) means leeches and mud, and no source confirms trail conditions in June to July, so mark check.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/cat-tien-national-park-gibbons-night-safaris-and-how-to-visit"
+   ],
+   "fix": {
+    "d": "9 km by bike or jeep, then 5 km on foot to Bau Sau. Muddy with leeches in the wet season. Permit 60,000 VND.",
+    "f": "check"
+   },
+   "loc_src": "osm way/141722682 'Bàu Sấu' lake (pin matches to 5 decimals). The trek's end point is osm node/5043949621 about 1 km east."
+  },
+  {
+   "id": "ct-bike",
+   "status": "fix",
+   "issue": "Real. Bike rental is about 80,000 VND a day. The giant tree is the Tung tree, reached on foot from the road. Added the rental price. No pin needed for a road ride.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/cat-tien-national-park-gibbons-night-safaris-and-how-to-visit"
+   ],
+   "fix": {
+    "d": "Rent a bike for about 80,000 VND a day and ride the forest road. Walk the last stretch to the giant Tung tree."
+   }
+  },
+  {
+   "id": "pq-cable",
+   "status": "fix",
+   "issue": "Real and open. Guinness record is for the longest non-stop three-rope cable car. Ticket includes Sun World Hon Thom park entry (about 850,000 VND in 2026 per one guide). OLD PIN WAS IN THE SEA: it is the midpoint of OSM way 547376982 (the 7.9 km line). Moved to the An Thoi station where visitors board.",
+   "sources": [
+    "https://www.tisland.travel/en/blog/sun-world-hon-thom-fukuok-gayd-2026",
+    "https://www.vietjetair.com/en/pages/hon-thom-phu-quoc-cable-car-review-the-worlds-longest-sea-crossing-cable-car-1768878737803",
+    "https://phuquoc.newworldhotels.com/en/destination/hon-thom-cable-car/"
+   ],
+   "fix": {
+    "d": "7.9 km over the sea, the longest non-stop three-rope cable car. Ticket with park entry is about 850,000 VND.",
+    "lat": 10.02704,
+    "lon": 104.00724
+   },
+   "loc_src": "osm way/1185867234 'Nhà ga An Thới' aerialway station (Photon). The other end is osm way/1185867233 'Nhà ga Hòn Thơm' at 9.95671, 104.01762."
+  },
+  {
+   "id": "pq-snorkel",
+   "status": "ok",
+   "issue": "Correctly marked off. June and July are the southwest monsoon, with rough seas and poor visibility. Many boat operators cancel trips, so this is a day-to-day gamble. Pin is on an An Thoi speedboat tour office (OSM way 1280453655, 'Dịch vụ cano tham quan 5 đảo'), a sensible departure point.",
+   "sources": [
+    "https://localvietnam.com/phu-quoc/phu-quoc-july-weather/",
+    "https://localvietnam.com/phu-quoc/phu-quoc-june-weather/",
+    "https://news.tuoitre.vn/tourism-services-suspended-due-to-bad-weather-in-phu-quoc-10368064.htm"
+   ],
+   "loc_src": "osm way/1280453655 'DỊCH VỤ CANO THAM QUAN 5 ĐẢO', Hồ Thị Nghiêm, An Thới (pin matches to 5 decimals)"
+  },
+  {
+   "id": "pq-sunset",
+   "status": "fix",
+   "issue": "Real. Sunset Town is at the south tip near An Thoi and the Hon Thom cable car station. The Kiss of the Sea show is about 21:00 and is cancelled in bad weather. A standard ticket may not include Kiss Bridge. Old pin was the centre of the Sun Premier Village Primavera area, 460 m from the bridge. Moved to Kiss Bridge.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/kiss-of-the-sea-show-in-phu-quoc-showtime-tickets",
+    "https://visitphuquoc.com.vn/en/latest-2026-show-schedule-for-kiss-of-the-sea-phu-quoc-9030"
+   ],
+   "fix": {
+    "d": "An Italian-style town by the sea. The Kiss of the Sea show is about 21:00. Check if your ticket includes Kiss Bridge.",
+    "lat": 10.02833,
+    "lon": 104.00416
+   },
+   "loc_src": "osm relation/20340998 'Cầu Hôn' (Kiss Bridge), man_made=bridge (Photon). Old pin was osm way/718108394 'Sun Premier Village Primavera' landuse."
+  },
+  {
+   "id": "pq-beach",
+   "status": "fix",
+   "issue": "Beach is real and on the sheltered east side, but a Feb 2025 guide says June is generally not a good beach month, with rain and strong currents. Mark check for June to July. Pin matches OSM way 152287771 (Bãi Sao) exactly.",
+   "sources": [
+    "https://localvietnam.com/phu-quoc/phu-quoc-june-weather/",
+    "https://localvietnam.com/phu-quoc/phu-quoc-july-weather/"
+   ],
+   "fix": {
+    "d": "White sand on the sheltered south-east coast. It is calmer than the west, but waves and rain are likely in June to July.",
+    "f": "check"
+   },
+   "loc_src": "osm way/152287771 'Bãi Sao', natural=beach (pin matches to 5 decimals)"
+  },
+  {
+   "id": "pq-night",
+   "status": "fix",
+   "issue": "The Bach Dang riverside part of the Duong Dong night market lost its lease on 31 Dec 2025 and was cleared in April 2026. One guide says a stretch of about 300 m from the gate at 54 Nguyen Trai still runs; the government is looking for a new site, none announced. Mark check. Pin kept: it is in the Duong Dong night-market area (190 to 250 m from the OSM market features).",
+   "sources": [
+    "https://news.tuoitre.vn/vietnams-phu-quoc-pledges-to-keep-night-market-as-key-to-island-economy-103260401154547334.htm",
+    "https://tuoitre.vn/phunuonline/cho-dem-phu-quoc-dang-thao-do-1101581119.htm",
+    "https://vietadvisor.travel/phu-quoc/phu-quoc-night-market",
+    "https://tienphong.vn/chu-tich-dac-khu-phu-quoc-khong-co-chuyen-dep-bo-cho-dem-post1832167.tpo"
+   ],
+   "fix": {
+    "d": "The Bach Dang riverside market was cleared in 2026. A short stretch near 54 Nguyen Trai may remain. Check before you go.",
+    "f": "check"
+   },
+   "loc_src": "Pin is between osm node/12203642083 (Bạch Đằng, 190 m) and osm way/152800945 'Chợ Đêm Dinh Cậu' (Lê Thị Hồng Gấm, 250 m); both in Dương Đông night-market area. Kept."
+  },
+  {
+   "id": "pq-safari",
+   "status": "ok",
+   "issue": "Vinpearl Safari is open (about 9:00 to 16:00, ticket roughly 710,000 to 950,000 VND depending on source). The operator calls it Vietnam's first open-range zoo. Pin matches OSM way 753491820 exactly.",
+   "sources": [
+    "https://vinpearl.com/en/vinpearl-safari-phu-quoc-ticket-all-usefull-information",
+    "https://visitphuquoc.com.vn/en/explore-vinpearl-safari-phu-quoc-12098"
+   ],
+   "loc_src": "osm way/753491820 'Vinpearl Safari', tourism=zoo (pin matches to 5 decimals)"
+  },
+  {
+   "id": "cd-turtle",
+   "status": "fix",
+   "issue": "Real. The national park lists a 1 day / 1 night 'turtles laying eggs at night at Bay Canh island' tour (code CDP 009, from about 2.15M VND). Sources give May to October or April to September; the overnight stay has only about 24 beds, so book 6 to 8 weeks ahead. Pin matches OSM island Hòn Bảy Cạnh.",
+   "sources": [
+    "https://condaopark.com.vn/en/tour/detail/Xem-rua-de-trung-vuon-quoc-gia-con-dao-29.html",
+    "https://vietnamspot.ru/en/blog/con-dao-tours",
+    "https://fodors.fodors.com/world/asia/vietnam/side-trips-from-ho-chi-minh-city/things-to-do/sports-activities/wildlife-watching-302031910"
+   ],
+   "fix": {
+    "d": "Overnight with rangers on Bay Canh island, May to October. Few beds, so book early through the national park."
+   },
+   "loc_src": "osm way/751858955 'Hòn Bảy Cạnh', place=island (pin matches to 5 decimals)"
+  },
+  {
+   "id": "cd-dive",
+   "status": "fix",
+   "issue": "Sources disagree on the best window (March to June, or March to September). June and July are workable: afternoon rain, visibility 15 to 20 m. Pin matches OSM way 753518101 (Hòn Cau island), a known dive and snorkel site.",
+   "sources": [
+    "https://localvietnam.com/con-dao/diving-con-dao/",
+    "https://localvietnam.com/con-dao/con-dao-june-weather/",
+    "https://localvietnam.com/con-dao/con-dao-july-weather/"
+   ],
+   "fix": {
+    "d": "Quiet reefs and clear water. Seas are calm from March to September. Rain mostly falls in the afternoon."
+   },
+   "loc_src": "osm way/753518101 'Hòn Cau', place=island (pin matches to 5 decimals)"
+  },
+  {
+   "id": "cd-history",
+   "status": "fix",
+   "issue": "Real. Prison museum hours per one guide: 7:30 to 11:30 and 13:30 to 17:00. Pin matches OSM way 715077456 (Nhà tù Côn Đảo) exactly. Hang Duong cemetery is 600 m north.",
+   "sources": [
+    "https://junglebosstours.com/vi/kham-pha/blog-du-lich/nha-tu-con-dao",
+    "https://www.vietnamtourism.com/vi/nha-tu-con-dao-phu-hai-chuong-cop-va-cac-di-tich-tuong-niem",
+    "https://en.wikipedia.org/wiki/C%C3%B4n_%C4%90%E1%BA%A3o_Prison"
+   ],
+   "fix": {
+    "d": "A French-era prison and Hang Duong cemetery. Prison open about 7:30 to 11:30 and 13:30 to 17:00."
+   },
+   "loc_src": "osm way/715077456 'Nhà tù Côn Đảo', tourism=museum (pin matches to 5 decimals)"
+  },
+  {
+   "id": "cd-ride",
+   "status": "ok",
+   "issue": "Scooter hire and coast-road riding are standard on Con Dao. No pin needed for a general ride. Not specifically re-verified for 2026.",
+   "sources": [
+    "https://vnexpress.net/cam-nang-du-lich-con-dao-4445727.html",
+    "https://vietnam.travel/vi/things-to-do/your-beach-break-guide-con-dao"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "place": "hcmc",
+   "id": "sg-fruitfest",
+   "t": "Southern Fruit Festival at Suoi Tien",
+   "d": "Fruit market, parades and night shows at Suoi Tien park. In 2026 it ran 31 May to 30 Aug. Durian and rambutan are in season.",
+   "g": "festival food",
+   "try": "",
+   "jj": "yes",
+   "when": "2027 dates not out yet. Usual pattern: opens late May or 1 June and runs to the end of August (2026: 31 May to 30 Aug, 22nd edition).",
+   "lat": 10.86191,
+   "lon": 106.80379,
+   "loc_src": "osm way/463548000 'Khu du lịch Suối Tiên', 120 Xa lộ Hà Nội, theme_park",
+   "sources": [
+    "https://voh.com.vn/van-hoa/le-hoi-trai-cay-nam-bo-2026-khoi-dong-mua-du-lich-he-o-phuong-nam-656047.html",
+    "https://tuoitre.vn/le-hoi-trai-cay-nam-bo-ngap-tran-sac-mau-va-huong-vi-trai-cay-miet-vuon-20260531115818947.htm",
+    "https://vneconomy.vn/suoi-tien-tung-uu-dai-lon-khoi-dong-le-hoi-trai-cay-nam-bo-2026.htm"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-fete",
+   "t": "Fête de la Musique in Saigon",
+   "d": "Free live music at about 15 bars, cafes and halls, run by the French Institute. In 2026 it was 20 to 21 June.",
+   "g": "festival night",
+   "try": "",
+   "jj": "yes",
+   "when": "2027 dates not out yet. Usual pattern: the weekend around 21 June (2026: 20 to 21 June, 15 venues, 18 shows, all free). Main hub is IDECAF, 31 Thai Van Lung.",
+   "lat": 10.78011,
+   "lon": 106.70325,
+   "loc_src": "osm way/372139571 'IDECAF' (Institute for Cultural Exchange with France), 31 Thái Văn Lung, the organiser's main hub. The event itself is spread over 15 venues.",
+   "sources": [
+    "https://news.tuoitre.vn/frances-fete-de-la-musique-brings-18-live-music-performances-to-ho-chi-minh-city-this-weekend-103260619180444852.htm",
+    "https://saigoneer.com/saigon-events/29049-music-festival-2026",
+    "https://vietnamnews.vn/life-style/1783729/hcm-city-ready-for-fete-de-la-musique.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "mekong",
+   "id": "mk-bachuaxu",
+   "t": "Ba Chua Xu festival, Chau Doc",
+   "d": "UNESCO-listed festival at Sam Mountain with a bathing ceremony and a statue procession. Huge crowds. Ends on 1 June in 2027.",
+   "g": "festival culture",
+   "try": "",
+   "jj": "check",
+   "when": "2027: 27 May to 1 Jun (22nd to 27th of the 4th lunar month). Main day 30 May. Only overlaps a trip that starts 1 June.",
+   "lat": 10.68223,
+   "lon": 105.08003,
+   "loc_src": "osm way/170294233 'Miếu Bà Chúa Xứ', Núi Sam, Châu Đốc",
+   "sources": [
+    "https://ich.unesco.org/en/RL/festival-of-ba-chua-x-goddess-at-sam-mountain-01999",
+    "https://baovanhoa.vn/van-hoa/dong-nguoi-do-ve-du-le-phuc-hien-ruoc-tuong-ba-chua-xu-nui-sam-nam-2026-235193.html",
+    "https://baonghean.vn/am-duong-lich-thang-5-nam-2027.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-nghinhong",
+   "t": "Nghinh Ong whale festival, Can Gio",
+   "d": "Sea procession, boat parade and fireworks at Can Gio. In 2025 it ran 5 to 7 Oct. It is a long ride from the city.",
+   "g": "festival culture",
+   "try": "",
+   "jj": "off",
+   "when": "Not in June or July. 2027: about 14 to 16 Sep (14th to 16th of the 8th lunar month). Dates not published yet.",
+   "lat": 10.41729,
+   "lon": 106.97136,
+   "loc_src": "osm way/754264564 'Lăng Ông Thủy Tướng', Cần Thạnh, Cần Giờ",
+   "sources": [
+    "https://nhandan.vn/khai-mac-le-hoi-nghinh-ong-can-gio-2025-post913105.html",
+    "https://baovanhoa.vn/van-hoa/le-hoi-nghinh-ong-can-gio-2025-dien-ra-tu-5-710-170441.html",
+    "https://baonghean.vn/am-duong-lich-thang-9-nam-2027.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "mekong",
+   "id": "mk-okombok",
+   "t": "Ok Om Bok and Ngo boat races, Soc Trang",
+   "d": "Khmer moon festival with rowing races on the Maspero canal. Lanterns on the water at night. Held around November each year.",
+   "g": "festival culture",
+   "try": "",
+   "jj": "off",
+   "when": "Not in June or July. 2027: about 11 to 13 Nov (full moon of the 10th lunar month is 12 Nov). 2026 races were 23 to 24 Nov. Dates not published yet.",
+   "lat": 9.60808,
+   "lon": 105.98949,
+   "loc_src": "osm way/1428433854 'Kinh Maspéro' (Maspéro canal/river), Sóc Trăng. Approximate: sources say the races are on the Maspéro river in Sóc Trăng city but do not name the stretch. Found with Photon/Overpass.",
+   "sources": [
+    "https://baovanhoa.vn/le-hoi-ooc-om-boc-2026-lan-toa-net-van-hoa-khmer-nam-bo.html",
+    "https://vov.vn/en/your-vietnam/khmer-people-in-mekong-delta-preserve-ok-om-bok-festival-post1061219.vov",
+    "https://baonghean.vn/am-duong-lich-thang-11-nam-2027.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-workshop",
+   "t": "The Workshop Coffee",
+   "d": "Loft cafe up a stair on Ngo Duc Ke, with high ceilings, big windows and a long bar. Known for pour-over and clarified espresso.",
+   "g": "cafe chill",
+   "try": "Pour-over (V60) and clarified espresso (cà phê espresso lọc)",
+   "jj": "yes",
+   "when": "Daily about 8:00 to 20:30. 2nd floor, 27 Ngo Duc Ke, District 1.",
+   "lat": 10.77341,
+   "lon": 106.70554,
+   "loc_src": "osm node/4214872992 'The Workshop Coffee', 27 Ngô Đức Kế, cafe",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/ho-chi-minh-cafes",
+    "https://forevertourism.com/blog-details/ho-chi-minh-citys-coffee-culture-cafes-every-traveler-should-visit/",
+    "https://www.vietnamairlines.com/ru/en/plan-book/travel/travel-guide/best-cafe-in-ho-chi-minh"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-okkio",
+   "t": "OKKIO Cafe above Ben Thanh market",
+   "d": "Vintage upstairs cafe with a red spiral staircase and windows over Ben Thanh market. A popular photo corner near the market.",
+   "g": "cafe photo",
+   "try": "Egg coffee (cà phê trứng), Citrus Garden cold brew, Topaz Date coffee",
+   "jj": "yes",
+   "when": "Daily about 7:30 to 20:00. 2nd floor, 120-122 Le Loi, District 1.",
+   "lat": 10.77252,
+   "lon": 106.69895,
+   "loc_src": "osm node/12475137501 'OKKIO Cafe', 120-122 Lê Lợi, cafe",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/ho-chi-minh-cafes",
+    "https://forevertourism.com/blog-details/ho-chi-minh-citys-coffee-culture-cafes-every-traveler-should-visit/",
+    "https://vietpowertravel.com/blog/best-coffee-shop-in-ho-chi-minh.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-vintage",
+   "t": "The Vintage Emporium, Tan Dinh",
+   "d": "Brunch cafe on a quiet street, with antique decor, soft jazz and a pink latte. Open only until mid-afternoon.",
+   "g": "cafe photo",
+   "try": "Pink latte (no caffeine), avocado toast, fresh juice",
+   "jj": "yes",
+   "when": "Daily about 8:00 to 16:00. 95B Nguyen Van Thu, Da Kao ward.",
+   "lat": 10.7902,
+   "lon": 106.6993,
+   "loc_src": "osm node/5358026521 'The Vintage Emporium', 95B Nguyễn Văn Thủ, cafe",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/ho-chi-minh-cafes",
+    "https://www.vietnamairlines.com/ru/en/plan-book/travel/travel-guide/best-cafe-in-ho-chi-minh"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-cong",
+   "t": "Cộng Cà Phê, Ly Tu Trong",
+   "d": "Retro cafe with army-green walls and a wartime theme. Best known for its frozen coconut coffee. Busy in the evening.",
+   "g": "cafe photo",
+   "try": "Cà phê cốt dừa (coconut coffee)",
+   "jj": "yes",
+   "when": "26 Ly Tu Trong, District 1. There are other branches in the city.",
+   "lat": 10.77817,
+   "lon": 106.70103,
+   "loc_src": "osm node/5832350885 'Cộng Cà Phê', 26 Lý Tự Trọng, cafe",
+   "sources": [
+    "https://vietpowertravel.com/blog/best-coffee-shop-in-ho-chi-minh.html",
+    "https://blog.laka.ai/en/2025/04/17/top-most-instagrammable-coffee-shops-in-ho-chi-minh/",
+    "https://seasia.co/2026/11/13/cong-ca-phe-opens-its-first-indonesian-store-in-jakarta"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-runbean",
+   "t": "The Running Bean, Mac Thi Buoi",
+   "d": "A four-level cafe in a lane near Nguyen Hue, with indoor and outdoor seating. Quieter upstairs. Known for coconut drinks.",
+   "g": "cafe chill",
+   "try": "Coconut matcha, toasted coconut latte, kombucha",
+   "jj": "yes",
+   "when": "Daily about 7:30 to 22:00. Lane at 33-39 Mac Thi Buoi, District 1.",
+   "lat": 10.77526,
+   "lon": 106.70487,
+   "loc_src": "osm node/9587113804 'The Running Bean - Mạc Thị Bưởi' (Hẻm 39 Mạc Thị Bưởi); found with Photon",
+   "sources": [
+    "https://vietnamspot.ru/en/blog/ho-chi-minh-cafes",
+    "https://blog.laka.ai/en/2025/04/17/top-most-instagrammable-coffee-shops-in-ho-chi-minh/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-tandinh",
+   "t": "Tan Dinh Church, the pink church",
+   "d": "A pink church at 289 Hai Ba Trung that is a top photo stop for visitors. Morning light, about 8 to 10, gives the best colour.",
+   "g": "photo culture",
+   "try": "",
+   "jj": "yes",
+   "when": "Open to visitors in set hours. Many people take photos from across the street.",
+   "lat": 10.78922,
+   "lon": 106.69033,
+   "loc_src": "osm node/3167010081 'Nhà thờ Tân Định'",
+   "sources": [
+    "https://znews.vn/hang-tram-khach-chau-a-den-nha-tho-tan-dinh-chup-anh-moi-ngay-post1462520.html",
+    "https://tuoitre.vn/ngam-loat-nha-tho-lung-linh-diem-check-in-sieu-hot-mua-giang-sinh-nam-nay-20251218195324745.htm",
+    "https://en.wikipedia.org/wiki/T%C3%A2n_%C4%90%E1%BB%8Bnh_Church"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-skyview",
+   "t": "Landmark 81 SkyView",
+   "d": "Vietnam's highest viewing deck, floors 79 to 81. Go from about 16:00 for sunset and city lights. Combo tickets are 220,000 to 500,000 VND.",
+   "g": "photo night",
+   "try": "",
+   "jj": "yes",
+   "when": "Daily about 9:00 to 22:00. Book at least 2 hours ahead (2025 guide). Prices change.",
+   "lat": 10.79583,
+   "lon": 106.72259,
+   "loc_src": "osm node/11868700660 'Vinhomes Central Park - Tòa nhà Landmark 81'; Wikipedia gives 10.795, 106.7219 (about 80 m away)",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/landmark-81-skyview-19792",
+    "https://en.wikipedia.org/wiki/Landmark_81",
+    "https://www.headout.com/saigon-skydeck-tickets/landmark-81-saigon-skyview-tickets-e-17117/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-postoffice",
+   "t": "Saigon Central Post Office",
+   "d": "French colonial hall with an arched steel and glass roof and two big old maps. Free to enter, open about 7:00 to 19:00.",
+   "g": "photo culture",
+   "try": "",
+   "jj": "yes",
+   "when": "Daily about 7:00 to 19:00 (checked Jan 2026). Entry is free.",
+   "lat": 10.77998,
+   "lon": 106.70002,
+   "loc_src": "osm way/39514793 'Bưu điện Trung tâm Sài Gòn', 2 Công xã Paris",
+   "sources": [
+    "https://www.vietnamtourism.com/en/central-post-office-in-saigon-the-complete-guide-to-ho-chi-minh-city-s-colonial-landmark",
+    "https://tuoitre.vn/buu-dien-tp-hcm-ung-ho-viec-xep-hang-di-tich-dia-diem-nay-20251015134727028.htm"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "phuquoc",
+   "id": "pq-grandworld",
+   "t": "Grand World, the Venice of Phu Quoc",
+   "d": "A canal with gondolas, an Italian-style street, a night market and shows. Free to walk, open 24 hours. Dry season is best.",
+   "g": "photo night",
+   "try": "",
+   "jj": "check",
+   "when": "Streets and canal open 24 hours. Paid shows start from about 200,000 VND. The Venice show is about 20:30. Avoid June to August downpours if you can.",
+   "lat": 10.32543,
+   "lon": 103.85872,
+   "loc_src": "osm way/936712302 'Grand World Phú Quốc', Gành Dầu",
+   "sources": [
+    "https://www.vietnamtourism.com/en/grand-world-phu-quoc-the-complete-guide-to-vietnam-s-city-that-never-sleeps",
+    "https://localvietnam.com/phu-quoc/grand-world-phu-quoc/",
+    "https://news.tuoitre.vn/saigontimes/a-touch-of-venice-on-phu-quoc-105549748.htm"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "mekong",
+   "id": "mk-lotus",
+   "t": "Dong Thap Muoi lotus fields",
+   "d": "Pink lotus fields with boat rides and wooden bridges. Lotus bloom from June to November. About 150 km from Ho Chi Minh City.",
+   "g": "nature photo",
+   "try": "",
+   "jj": "yes",
+   "when": "June to November, best early in the morning (flowers open white, turn pink by midday). Entry about 20,000 to 30,000 VND (2023). The lotus festival is held every 2 years (2022, 2024, 2026), so not expected in 2027.",
+   "lat": 10.60442,
+   "lon": 105.82107,
+   "loc_src": "osm node/4417074190 'đồng sen Tháp mười', attraction, Mỹ Hòa, Tháp Mười",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/du-ngoan-dong-sen-thap-muoi-13812",
+    "https://baodautu.vn/le-hoi-sen-dong-thap-dien-ra-tu-18---216-d617447.html",
+    "https://vietnam.travel/vi/node/1797"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "mekong",
+   "id": "mk-sadec",
+   "t": "Sa Dec flower village",
+   "d": "The flower capital of the Mekong. Peak is December to January. In June to July expect only roses, orchids and bonsai.",
+   "g": "nature photo",
+   "try": "",
+   "jj": "check",
+   "when": "Best late Dec to Jan before Tet. In June to July the village is green and quiet. Walking is free, gardens charge about 20,000 to 60,000 VND.",
+   "lat": 10.3154,
+   "lon": 105.74972,
+   "loc_src": "osm way/335378610 'Đường Hoa Sa Đéc' (the flower road through Tân Quy Đông village, about 3 km from Sa Đéc centre)",
+   "sources": [
+    "https://localvietnam.com/mekong-delta/dong-thap/sa-dec-flower-village/",
+    "https://news.tuoitre.vn/sa-dec-flower-village-blossoms-as-vietnams-lunar-new-year-approaches-10343715.htm",
+    "https://sungetawaystravel.com/time-visit-sa-dec-flower-village/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-huynhhoa",
+   "t": "Bánh mì Huỳnh Hoa",
+   "d": "The famous loaded baguette with pate, butter and cold cuts. Long queues, mostly 18:00 to 20:30. Rolls are about 40,000 to 80,000 VND.",
+   "g": "food",
+   "try": "Bánh mì thập cẩm (the classic loaded roll with pâté, chả lụa, giò thủ, ham and butter)",
+   "jj": "yes",
+   "when": "Daily about 6:00 to 22:00. 26 Le Thi Rieng, District 1.",
+   "lat": 10.77139,
+   "lon": 106.69272,
+   "loc_src": "osm node/4216588690 'Bánh Mì Huỳnh Hoa', 26 Đường Lê Thị Riêng, bakery",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/banh-mi-huynh-hoa-20296",
+    "https://tuoitre.vn/khach-un-un-do-ve-le-hoi-banh-mi-viet-nam-doanh-nghiep-nao-cung-ban-ra-ca-ngan-o-20260424214604555.htm",
+    "https://vietnamnet.vn/en/the-most-expensive-vietnamese-banh-mi-brands-in-saigon-804388.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-bghien",
+   "t": "Cơm tấm Ba Ghiền",
+   "d": "Broken rice with a very large grilled pork rib. A Michelin Bib Gourmand pick in Phu Nhuan, a short taxi ride from the centre.",
+   "g": "food",
+   "try": "Cơm tấm sườn (grilled pork chop), cơm thập cẩm (the full plate), extra mỡ hành (spring onion oil), rau má (pennywort juice)",
+   "jj": "yes",
+   "when": "Daily about 7:30 or 8:00 to 20:30 (listings give March 2026 and June 2025). 84 Dang Van Ngu, Phu Nhuan.",
+   "lat": 10.79444,
+   "lon": 106.66936,
+   "loc_src": "enprimeurclub.com page for Cơm Tấm Ba Ghiền, 'Get directions' link: 10.794442, 106.66936 (84 Đặng Văn Ngữ). Cross-check with OSM: way 1198898395 'Đặng Văn Ngữ' centre is 10.79391, 106.66913 and house-number lanes (hẻm 33 and hẻm 150) put No. 84 within about 60 m. Not tagged as a POI in OSM.",
+   "sources": [
+    "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien",
+    "https://www.timeout.com/vietnam/restaurants/com-tam-ba-ghien",
+    "https://www.enprimeurclub.com/restaurants/com-tam-ba-ghien-ho-chi-minh-city-restaurant",
+    "https://mia.vn/cam-nang-du-lich/com-tam-ba-ghien-sai-gon-16039"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-phohoa",
+   "t": "Phở Hòa Pasteur",
+   "d": "One of the best known phở shops in the city, with a Michelin Bib Gourmand. It opens early and stays open to the evening.",
+   "g": "food",
+   "try": "Phở tái nạm (rare beef and flank), phở gân (tendon), with quẩy (fried dough sticks)",
+   "jj": "yes",
+   "when": "Daily from about 6:00 (some listings say 5:30) to 22:30. 260C Pasteur, District 3. Hours and prices change.",
+   "lat": 10.7868,
+   "lon": 106.68905,
+   "loc_src": "osm node/5015735821 'Phở Hòa Pasteur', 260C Đường Pasteur, restaurant",
+   "sources": [
+    "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-hoa-pasteur",
+    "https://nz.trip.com/restaurant/vietnam/ho-chi-minh-city/detail/pho-hoa-pasteur-488525",
+    "https://gastronomyblog.com/?p=19943"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-ocoanh",
+   "t": "Ốc Oanh, Vinh Khanh street",
+   "d": "A busy snail and seafood grill on Saigon's famous shellfish street. Michelin Plate. Open late, cash only.",
+   "g": "food night",
+   "try": "Ốc (snails), càng ghẹ rang muối ớt (salt-chilli crab claws), bạch tuộc nướng (grilled octopus), chân gà nướng",
+   "jj": "yes",
+   "when": "Evenings and late. 534 Vinh Khanh, District 4. Cash only.",
+   "lat": 10.76142,
+   "lon": 106.70283,
+   "loc_src": "osm node/5565425321 'Ốc Oanh 1', 534 Đường Vĩnh Khánh, food_court",
+   "sources": [
+    "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/oc-oanh",
+    "https://vinpearl.com/vi/an-sach-11-quan-ngon-pho-am-thuc-vinh-khanh-chi-tho-dia-moi-biet",
+    "https://www.greensm.com/vn-vi/news/pho-am-thuc-vinh-khanh-quan-4"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-banhxeo46a",
+   "t": "Bánh xèo 46A",
+   "d": "Big crispy rice pancakes with shrimp, pork and sprouts, wrapped in herbs. Michelin Bib Gourmand. About 110,000 to 180,000 VND (2024).",
+   "g": "food",
+   "try": "Bánh xèo đặc biệt (special, with shrimp and egg), gỏi cuốn (fresh rolls)",
+   "jj": "yes",
+   "when": "46A Dinh Cong Trang, Tan Dinh. Check hours and prices before you go.",
+   "lat": 10.7896,
+   "lon": 106.6913,
+   "loc_src": "osm node/3506699501 'Bánh Xèo 46A', 46A Đinh Công Tráng, restaurant",
+   "sources": [
+    "https://guide.michelin.com/de/de/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a",
+    "https://baoquocte.vn/thuong-thuc-mon-banh-xeo-noi-tieng-o-tp-ho-chi-minh-duoc-michelin-xuong-ten-287794.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hcmc",
+   "id": "sg-hongphat",
+   "t": "Hủ tiếu Nam Vang Hồng Phát",
+   "d": "Phnom Penh style noodle soup, run by the same family since 1975. A Michelin Bib Gourmand pick in District 3.",
+   "g": "food",
+   "try": "Hủ tiếu Nam Vang (pork, liver and prawn noodle soup), chả giò tôm cua (crab and prawn rolls), sủi cảo chiên (fried dumplings)",
+   "jj": "yes",
+   "when": "389-391 Vo Van Tan, District 3. Check opening hours before you go.",
+   "lat": 10.77051,
+   "lon": 106.68484,
+   "loc_src": "osm node/11782344869 'Hủ Tiếu Hồng Phát', restaurant on Võ Văn Tần, Bàn Cờ ward (Michelin gives 389-391 Võ Văn Tần). Found with Photon.",
+   "sources": [
+    "https://guide.michelin.com/kr/en/article/dining-out/behind-the-bib-hong-phat-khmer-noodle-shop-ho-chi-minh-city",
+    "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/hong-phat-district-3",
+    "https://www.enprimeurclub.com/restaurants/hng-pht-district-3-ho-chi-minh-city-restaurant"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "phuquoc",
+   "id": "pq-bunquay",
+   "t": "Bún quậy Kiến Xây, Phu Quoc",
+   "d": "The best known bún quậy shop on the island. You mix your own dipping sauce at the table. Order at the counter.",
+   "g": "food",
+   "try": "Bún quậy (rice noodles with seafood and pork, mix your own sauce)",
+   "jj": "yes",
+   "when": "Daily about 7:00 to 23:45. Main branch at 28 Bach Dang, Duong Dong. Bowls about 50,000 to 80,000 VND.",
+   "lat": 10.2188,
+   "lon": 103.9585,
+   "loc_src": "osm node/12203642083 'Kiên Xây' (restaurant) on Bạch Đằng, Phú Quốc. Matches main branch 28 Bạch Đằng. Found with Photon.",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/bun-quay-kien-xay-phu-quoc-18003",
+    "https://visitphuquoc.com.vn/vi/bun-quay-kien-xay-740",
+    "https://vnexpress.net/bun-quay-phu-quoc-4066543.html"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "new_places": []
+}

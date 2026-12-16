@@ -1,0 +1,884 @@
+{
+ "existing": [
+  {
+   "id": "h-food",
+   "status": "ok",
+   "issue": "Pin is on Phố Hàng Chĩnh in the Old Quarter, a fair centre for a food walk. Dishes and Old Quarter food scene confirmed.",
+   "sources": [
+    "https://vietnamnet.vn/en/top-hanoi-eateries-to-explore-the-capital-s-best-dishes-2397551.html",
+    "https://guide.michelin.com/qa/en/article/dining-out/michelin-street-food-in-hanoi",
+    "https://www.openstreetmap.org/way/136528935"
+   ]
+  },
+  {
+   "id": "h-beer",
+   "status": "ok",
+   "issue": "Pin sits on Phố Tạ Hiện (OSM way/1298765555), lined with bia hơi bars. Still busy in 2026 guides.",
+   "sources": [
+    "https://www.openstreetmap.org/way/1298765555",
+    "https://www.cathaypacific.com/cx/en_JP/inspiration/dining/best-street-food-in-hanoi.html"
+   ]
+  },
+  {
+   "id": "h-walk",
+   "status": "fix",
+   "issue": "Hours were vague. Car-free zone runs from 7 pm Friday to midnight Sunday. It was suspended in March 2026 for the election, so hours can change.",
+   "fix": {
+    "d": "Car-free from 7 pm Friday to midnight Sunday. Street games, music and families. Hours can change on holidays."
+   },
+   "sources": [
+    "https://e.vnexpress.net/news/places/hoan-kiem-walking-street-where-hanoi-comes-alive-during-weekends-4641597.html",
+    "https://dtinews.dantri.com.vn/print/20260313110946795.htm",
+    "https://www.vietnamtourism.com/en/hoan-kiem-lake-in-hanoi-what-to-see-the-walking-street-and-the-best-time-to-go"
+   ]
+  },
+  {
+   "id": "h-coffee",
+   "status": "fix",
+   "issue": "Description was a fragment. Pin is correct: it is Café Giảng (OSM node/4311854914) at 39 Nguyễn Hữu Huân.",
+   "fix": {
+    "d": "Egg coffee began at Café Giảng in 1946. Try salt coffee and coconut coffee too. Cups cost about 25,000 to 65,000 VND."
+   },
+   "sources": [
+    "https://e.vnexpress.net/photo/places/from-filter-to-pour-over-7-of-hanois-best-cafes-5063845.html",
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/cafe-hanoi",
+    "https://www.openstreetmap.org/node/4311854914"
+   ]
+  },
+  {
+   "id": "h-train",
+   "status": "fix",
+   "issue": "Trackside cafes are not licensed. Authorities have banned them since 2019 and cut passenger trains in Feb 2026, yet cafes were open in Aug 2026. Access can change week to week. Pin is on the Train Street attraction (OSM relation/21843768), correct.",
+   "fix": {
+    "d": "Cafes beside a live railway line. Trackside trade is not licensed, so access can change. Stay clear of the rails.",
+    "f": "check"
+   },
+   "sources": [
+    "https://vietcetera.com/en/hanoi-cuts-train-services-to-famous-train-street-can-it-remain-a-tourist-magnet",
+    "https://news.tuoitre.vn/hanois-trackside-coffee-street-remains-bustling-after-foreign-tourists-phone-knocked-away-by-train-103260811185725616.htm",
+    "https://www.openstreetmap.org/relation/21843768"
+   ]
+  },
+  {
+   "id": "h-puppet",
+   "status": "fix",
+   "issue": "Pin was about 1.3 km west of the theatre. Thăng Long Water Puppet Theatre is at 57B Đinh Tiên Hoàng, by Hoan Kiem Lake.",
+   "fix": {
+    "d": "A 50-minute traditional show at 57B Đinh Tiên Hoàng, by Hoan Kiem Lake. Tickets come in three seat tiers.",
+    "lat": 21.03171,
+    "lon": 105.85345
+   },
+   "sources": [
+    "https://www.openstreetmap.org/way/1190941789",
+    "https://www.vietnamtourism.com/en/thang-long-water-puppet-theatre-in-hanoi-showtimes-tickets-and-how-long-it-lasts",
+    "https://www.traveloka.com/en-en/activities/indonesia/product/2001486919941"
+   ],
+   "loc_src": "osm way/1190941789 'Nhà hát Múa rối nước Thăng Long', 57B Phố Đinh Tiên Hoàng, Hà Nội (theatre)"
+  },
+  {
+   "id": "h-temple",
+   "status": "ok",
+   "issue": "Pin is on Văn Miếu - Quốc Tử Giám (OSM way/1582902103). Facts correct.",
+   "sources": [
+    "https://www.openstreetmap.org/way/1582902103",
+    "https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi"
+   ]
+  },
+  {
+   "id": "h-roof",
+   "status": "ok",
+   "issue": "General activity. Pin is on land at the west shore of West Lake, a fair representative point. Sunset crowds at West Lake confirmed for May 2026. Jazz bars not individually checked.",
+   "sources": [
+    "https://dtinews.dantri.com.vn/print/20260519145627972.htm",
+    "https://hanoitimes.vn/hanois-top-spots-to-watch-a-sunset.583977.html"
+   ]
+  },
+  {
+   "id": "nb-boat",
+   "status": "fix",
+   "issue": "Pin was on the Tràng An road about 900 m from the boat wharf. Trip lengths and prices were missing. Tràng An ticket is 250,000 VND in Jan 2026 guides, with a report of 300,000 VND from mid 2026.",
+   "fix": {
+    "d": "Tràng An takes 2.5 to 3.5 hours, about 250,000 to 300,000 VND. Tam Cốc takes 1.5 to 2 hours. Boats stop around 4 pm.",
+    "lat": 20.25273,
+    "lon": 105.91808
+   },
+   "sources": [
+    "https://www.vietnamtourism.com/en/trang-an-boat-tours-the-complete-guide-to-ninh-binh-s-karst-waterways",
+    "https://www.vietnamtourism.com/en/tam-coc-bich-ong-entrance-fees-boat-ride-best-season",
+    "https://www.openstreetmap.org/way/474685617"
+   ],
+   "loc_src": "osm way/474685617 'Khu Du lịch sinh Thái Tràng An' (attraction, Trang An Road)"
+  },
+  {
+   "id": "nb-mua",
+   "status": "ok",
+   "issue": "Pin is about 165 m from the Lying Dragon peak (OSM node/937741359). 486 steps and entry fee confirmed (100,000 VND in 2025; an OSM ticket node says 150,000 VND, so check the price).",
+   "sources": [
+    "https://news.tuoitre.vn/be-sure-to-take-in-ninh-binhs-finest-lotus-pond-in-bloom-while-at-mua-cave-103250609192144813.htm",
+    "https://www.openstreetmap.org/node/937741359"
+   ]
+  },
+  {
+   "id": "nb-bike",
+   "status": "ok",
+   "issue": "General activity. Pin is in Tam Cốc village, the start of the lanes.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/tam-coc-bich-ong-entrance-fees-boat-ride-best-season",
+    "https://www.openstreetmap.org/node/13399339701"
+   ]
+  },
+  {
+   "id": "nb-hoalu",
+   "status": "ok",
+   "issue": "Pin is about 235 m from the Cố đô Hoa Lư site (OSM way/1362974362). Temples of Đinh and Lê kings are about 600 to 700 m away.",
+   "sources": [
+    "https://www.openstreetmap.org/way/1362974362",
+    "https://en.wikipedia.org/wiki/Hoa_L%C6%B0_Ancient_Capital"
+   ]
+  },
+  {
+   "id": "nb-food",
+   "status": "fix",
+   "issue": "No pin. Added a representative pin at a goat restaurant near Tam Cốc. Description kept and given Vietnamese names. Dishes not individually source-checked.",
+   "fix": {
+    "d": "Thịt dê (goat meat) and cơm cháy (crispy burnt rice) are Ninh Binh's two famous dishes.",
+    "lat": 20.24748,
+    "lon": 105.93421
+   },
+   "sources": [
+    "https://www.openstreetmap.org/node/4949207722"
+   ],
+   "loc_src": "osm node/4949207722 'Quán dê Chính Thư' (restaurant), used as a representative point"
+  },
+  {
+   "id": "hl-cruise",
+   "status": "fix",
+   "issue": "Pin is exactly on the Vịnh Lan Hạ bay node (OSM node/4858968321). Added storm advice: boats stop when storm warnings are issued, and June to August is storm season.",
+   "fix": {
+    "d": "Quieter than Ha Long Bay, with more swim and kayak stops. Sailings stop in storm warnings, so book a flexible fare."
+   },
+   "sources": [
+    "https://www.vietnamtourism.com/en/kayaking-in-lan-ha-bay-routes-from-cat-ba-lagoons-rental",
+    "https://bhayacruises.com/blog/lan-ha-bay/",
+    "https://www.openstreetmap.org/node/4858968321"
+   ]
+  },
+  {
+   "id": "hl-kayak",
+   "status": "fix",
+   "issue": "Kayak access in Lan Hạ is licensed and rules can change. A Nov 2026 guide says travellers asked in Sept 2026 whether kayaking was banned, with no clear answer. Storm warnings cancel trips.",
+   "fix": {
+    "d": "Paddle under rock arches into hidden lagoons. Trips stop in storm warnings, and June to August is storm season."
+   },
+   "sources": [
+    "https://www.vietnamtourism.com/en/kayaking-in-lan-ha-bay-routes-from-cat-ba-lagoons-rental",
+    "https://bhayacruises.com/blog/halong-bay-kayaking/"
+   ]
+  },
+  {
+   "id": "hl-climb",
+   "status": "fix",
+   "issue": "Pin was in the middle of Cát Bà island, 3 km from any climbing area. Moved to Butterfly Valley, the mapped climbing crag. Operators and wet-season climbing were not confirmed in 2026 sources.",
+   "fix": {
+    "f": "check",
+    "lat": 20.77114,
+    "lon": 106.99491
+   },
+   "sources": [
+    "https://www.openstreetmap.org/node/11639687522"
+   ],
+   "loc_src": "osm node/11639687522 'Butterfly Valley' (sport_crag)"
+  },
+  {
+   "id": "hl-catba",
+   "status": "fix",
+   "issue": "Pin was about 4 km from the Ngự Lâm trailhead. Moved to the Đỉnh Ngự Lâm viewpoint. The trail has a summit platform, with no tower mentioned in the 2026 guide. Entry is 80,000 VND.",
+   "fix": {
+    "d": "A 2.5 km jungle trail to the Ngự Lâm peak lookout, 45 to 60 minutes up. Entry about 80,000 VND. June has leeches and rain.",
+    "lat": 20.79437,
+    "lon": 106.99931
+   },
+   "sources": [
+    "https://www.vietnamtourism.com/en/cat-ba-national-park-the-complete-hiking-wildlife-guide-2026",
+    "https://www.openstreetmap.org/node/994065787",
+    "https://bhayacruises.com/blog/cat-ba-national-park/"
+   ],
+   "loc_src": "osm node/994065787 'Đinh Ngự Lâm' (viewpoint), 570 m from the Trung Trang park gate"
+  },
+  {
+   "id": "hl-cave",
+   "status": "ok",
+   "issue": "Pin is on the Hang Sửng Sốt path and cave entrance (OSM way/1479398647). Not re-checked beyond OSM.",
+   "sources": [
+    "https://www.openstreetmap.org/way/1479398647",
+    "https://www.openstreetmap.org/node/3494812595"
+   ]
+  },
+  {
+   "id": "hl-bars",
+   "status": "ok",
+   "issue": "General activity. Pin is on Cát Bà town waterfront, about 100 m from Phố Núi Ngọc. Individual bars not checked.",
+   "sources": [
+    "https://www.openstreetmap.org/way/62343797"
+   ]
+  },
+  {
+   "id": "sp-trek",
+   "status": "ok",
+   "issue": "Pin is on Mường Hoa village (OSM node/1905935412) in the valley. Fine.",
+   "sources": [
+    "https://www.openstreetmap.org/node/1905935412"
+   ]
+  },
+  {
+   "id": "sp-home",
+   "status": "ok",
+   "issue": "Pin is on Tả Van village (OSM node/2587546398), which has many homestays. Fine.",
+   "sources": [
+    "https://www.openstreetmap.org/node/2587546398",
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/sapa-food"
+   ]
+  },
+  {
+   "id": "sp-fan",
+   "status": "fix",
+   "issue": "Pin was on the summit, but the cable car starts at the Fansipan Legend station near Sa Pa town. Adult round trip is about 850,000 VND in 2026 sources.",
+   "fix": {
+    "d": "Cable car to near the top of Fansipan, 3,143 m, the highest peak in Indochina. Adult round trip is about 850,000 VND.",
+    "lat": 22.33708,
+    "lon": 103.82432
+   },
+   "sources": [
+    "https://www.yourvietnamtravel.com/fansipan-cable-car-sapa",
+    "https://wanderon.in/international-trips/vietnam/fansipan-mountain-in-vietnam",
+    "https://www.openstreetmap.org/node/4508790335"
+   ],
+   "loc_src": "osm node/4508790335 'Fansipan Legend' (lower cable car station). Summit is osm node/13282179820 at 22.30308,103.77544"
+  },
+  {
+   "id": "sp-pass",
+   "status": "fix",
+   "issue": "Pin was 790 m from Love Waterfall and about 1.3 km from the pass road. Moved to Thác Tình Yêu.",
+   "fix": {
+    "lat": 22.34734,
+    "lon": 103.77243
+   },
+   "sources": [
+    "https://www.openstreetmap.org/node/2440165325",
+    "https://www.openstreetmap.org/way/888076302"
+   ],
+   "loc_src": "osm node/2440165325 'Thác Tình Yêu' (waterfall). Pass road is osm way/888076302"
+  },
+  {
+   "id": "sp-market",
+   "status": "fix",
+   "issue": "Travel time and a tip were missing. Sapa to Bac Ha is about 100 km and 2.5 to 4 hours. Market runs on Sunday from about 6 am to 2 pm. Pin is on the market (OSM way/234956885), correct.",
+   "fix": {
+    "d": "Colourful hill-tribe market on Sunday mornings. It is 100 km and about 3 hours from Sapa, so stay in Bac Ha on Saturday night."
+   },
+   "sources": [
+    "https://www.vietnamtourism.com/en/complete-guide-to-bac-ha-vietnam-market-ethnic-groups-and-authentic-experiences-2026",
+    "https://localvietnam.com/lao-cai/bac-ha/from-sapa-to-bac-ha/",
+    "https://www.openstreetmap.org/way/234956885"
+   ]
+  },
+  {
+   "id": "hg-loop",
+   "status": "fix",
+   "issue": "June to August is the wet season, with landslides and slippery roads. Foreigners may need a border-area permit (reported at 200,000 to 250,000 VND, not backed by an official notice). Rules got stricter in April 2026 after a fatal easy-rider crash. Pin was in empty hills 3 km from the city, moved to Km 0 in Hà Giang city.",
+   "fix": {
+    "d": "A local driver rides, you sit behind. Foreigners may need a border permit (about 250,000 VND). June to August is wet and slippery.",
+    "f": "check",
+    "lat": 22.82733,
+    "lon": 104.98417
+   },
+   "sources": [
+    "https://vietnamtourism.com/en/ha-giang-loop-the-honest-2026-guide",
+    "https://www.timeout.com/asia/news/ha-giang-loop-permits-what-travellers-need-to-know-before-riding-vietnams-famous-mountain-route-061426",
+    "https://news.tuoitre.vn/vietnam-tightens-safety-rules-on-ha-giang-loop-motorbike-tours-103260415184453028.htm"
+   ],
+   "loc_src": "osm node/7958012224 'Km0 Hà Giang' (attraction), start and end of the loop"
+  },
+  {
+   "id": "hg-mpl",
+   "status": "ok",
+   "issue": "Pin is on the Mã Pì Lèng attraction node (OSM node/4556557890), Pải Lủng. Fine.",
+   "sources": [
+    "https://www.openstreetmap.org/node/4556557890",
+    "https://www.vietnamtourism.com/en/ma-pi-leng-pass-and-skywalk-the-complete-guide-to-ha-giang"
+   ]
+  },
+  {
+   "id": "hg-boat",
+   "status": "fix",
+   "issue": "Pin was 1.7 km from the boat dock. Moved to the Tu Sản boat dock. Price is about 250,000 VND per person in an Oct 2026 guide.",
+   "fix": {
+    "d": "About 250,000 VND for a boat through Tu San, one of the deepest canyons in Southeast Asia. Go when it is not crowded.",
+    "lat": 23.23107,
+    "lon": 105.42668
+   },
+   "sources": [
+    "https://vietnamtourism.com/en/ha-giang-loop-the-honest-2026-guide",
+    "https://www.openstreetmap.org/node/7229562885"
+   ],
+   "loc_src": "osm node/7229562885 'Thuyen du Lich' (boat_rental) next to osm node/7418418185 'Nhà Ăn Bến Thuyền Tu Sản'"
+  },
+  {
+   "id": "hg-party",
+   "status": "ok",
+   "issue": "Pin is on Du Già town (OSM node/6419224830), full of homestays. Homestay rates 300,000 to 500,000 VND a night in a 2026 guide.",
+   "sources": [
+    "https://www.openstreetmap.org/node/6419224830",
+    "https://vietnamtourism.com/en/ha-giang-loop-the-honest-2026-guide"
+   ]
+  },
+  {
+   "id": "hg-dongvan",
+   "status": "ok",
+   "issue": "Pin is on the Phố cổ Đồng Văn attraction node (OSM node/7961606192). Sunday market confirmed.",
+   "sources": [
+    "https://www.openstreetmap.org/node/7961606192",
+    "https://vietnamtourism.com/en/ha-giang-loop-the-honest-2026-guide"
+   ]
+  },
+  {
+   "id": "hg-lungcu",
+   "status": "ok",
+   "issue": "Pin is on Cột cờ Lũng Cú (OSM way/504649258). One 2026 guide calls it skippable, but it is correct as described.",
+   "sources": [
+    "https://www.openstreetmap.org/way/504649258",
+    "https://vietnamtourism.com/en/ha-giang-loop-the-honest-2026-guide"
+   ]
+  },
+  {
+   "id": "mcc-terraces",
+   "status": "fix",
+   "issue": "Water terraces only last from late May to mid June, and the fields are deep green in July. Pin was in the town area, 4 km from the terraces. Moved to Mam Xoi viewpoint in the La Pán Tẩn area.",
+   "fix": {
+    "d": "Flooded mirror terraces from late May to mid June, then deep green in July. La Pán Tẩn and Mam Xoi are the main viewpoints.",
+    "lat": 21.79408,
+    "lon": 104.15191
+   },
+   "sources": [
+    "https://www.vietnamtourism.com/en/mu-cang-chai-rice-terraces-the-complete-guide-for-2026",
+    "https://vietnamnews.vn/life-style/1781811/water-filling-season-turns-northwestern-rice-fields-into-a-masterpiece.html",
+    "https://www.openstreetmap.org/node/6784238480"
+   ],
+   "loc_src": "osm node/6784238480 'Mam xoi' (viewpoint)"
+  },
+  {
+   "id": "mcc-para",
+   "status": "ok",
+   "issue": "Pin is on Đèo Khau Phạ (OSM node/8392587557), correct. The main season is the Sept to Oct harvest. A Nov 2026 guide does not say whether flights run in June or July, so keep the check flag.",
+   "sources": [
+    "https://www.vietnamtourism.com/en/paragliding-in-sa-pa-and-mu-cang-chai-tandem-flights-prices",
+    "https://www.openstreetmap.org/node/8392587557"
+   ]
+  },
+  {
+   "id": "pl-trek",
+   "status": "fix",
+   "issue": "July is wet and trails are slippery. Added that. Rice colour in June varies year to year, so ask the homestay.",
+   "fix": {
+    "d": "Easy village trails past terraces and water wheels. July is wet and slippery, so June is the safer month."
+   },
+   "sources": [
+    "https://www.vietnamtourism.com/en/things-to-do-in-pu-luong-treks-waterfalls-water-wheels",
+    "https://impresstravel.com/pu-luong-tours-in-summer-is-it-really-worth-the-trip/"
+   ]
+  },
+  {
+   "id": "pl-stay",
+   "status": "ok",
+   "issue": "Pin is on Bản Đôn hamlet (OSM node/11990107332), about 240 m from Puluong Retreat. Many eco-lodges there. Fine.",
+   "sources": [
+    "https://www.openstreetmap.org/node/11990107332",
+    "https://www.openstreetmap.org/node/4248664712"
+   ]
+  },
+  {
+   "id": "pl-ride",
+   "status": "fix",
+   "issue": "No pin. Added a representative point on Quốc lộ 15C through Pù Luông. This is the main road, so traffic is light but not zero.",
+   "fix": {
+    "lat": 20.42759,
+    "lon": 105.1693
+   },
+   "sources": [
+    "https://www.openstreetmap.org/way/244173540"
+   ],
+   "loc_src": "osm way/244173540 'Quốc lộ 15C' (primary road through Pù Luông)"
+  },
+  {
+   "id": "bg-raft",
+   "status": "ok",
+   "issue": "Pin is on Thác Bản Giốc (OSM node/13540875950) and the raft docks are 130 to 220 m away. Rafts about 50,000 VND in older guides, not confirmed for 2026.",
+   "sources": [
+    "https://www.openstreetmap.org/node/13540875950",
+    "https://junglebosstours.com/explorer/tourism-blog/ban-gioc-waterfall"
+   ]
+  },
+  {
+   "id": "bg-cave",
+   "status": "ok",
+   "issue": "Pin is on Động Ngườm Ngao (OSM node/4457979489). Entry about 45,000 VND in older guides.",
+   "sources": [
+    "https://www.openstreetmap.org/node/4457979489",
+    "https://junglebosstours.com/explorer/tourism-blog/ban-gioc-waterfall"
+   ]
+  },
+  {
+   "id": "bg-loop",
+   "status": "fix",
+   "issue": "Pin was on a ring road 4 km outside Cao Bằng. Moved to Cao Bằng city, where the loop starts.",
+   "fix": {
+    "lat": 22.66578,
+    "lon": 106.25878
+   },
+   "sources": [
+    "https://www.openstreetmap.org/node/369486922"
+   ],
+   "loc_src": "osm node/369486922 'Cao Bằng' (city)"
+  }
+ ],
+ "new": [
+  {
+   "place": "hanoi",
+   "id": "h-lotusfest",
+   "t": "Hanoi Lotus Festival at West Lake",
+   "d": "Three days of lotus shows, lotus tea, crafts and an ao dai parade in Tay Ho. The 2026 edition ran 26 to 28 June.",
+   "g": "festival culture photo",
+   "try": "",
+   "jj": "check",
+   "when": "2026: 26 to 28 June (Tay Ho, West Lake; about 300,000 visitors). 2027 dates not out yet. Organisers want it yearly, so expect late June.",
+   "lat": 21.0605,
+   "lon": 105.82778,
+   "loc_src": "osm relation/9806915 'Phường Quảng An' (ward centre, West Lake shore). The festival garden venues are not named in OSM",
+   "sources": [
+    "https://vietnamnet.vn/en/hanoi-festival-celebrates-cultural-heritage-of-lotus-2529908.html",
+    "https://news.tuoitre.vn/hanoi-lotus-festival-to-showcase-culture-tourism-at-west-lake-103260623163524775.htm",
+    "https://en.vietnamplus.vn/hanoi-lotus-festival-2026-attracts-300000-visitors-post347366.vnp"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "halong",
+   "id": "hl-quanlan",
+   "t": "Quan Lan Festival, boat races",
+   "d": "Two village teams stage a mock battle and a rowing race on Quan Lạn island. The main day is the 18th of the 6th lunar month.",
+   "g": "festival culture",
+   "try": "",
+   "jj": "yes",
+   "when": "2027: 13 to 22 July, main day 21 July (lunar 6/10 to 6/19). Converted with Ho Ngoc Duc's UTC+7 algorithm, which matches 2021, 2025 and 2026 dates. 2026 ran 23 July to 1 Aug.",
+   "lat": 20.87635,
+   "lon": 107.49394,
+   "loc_src": "osm node/1637299336 'Quan Lạn' (village centre). Communal house and Trấn Hải temple are in the village but not mapped, so pin is approximate",
+   "sources": [
+    "https://thuonghieucongluan.com.vn/le-hoi-truyen-thong-van-don-nam-2026-se-duoc-khai-mac-vao-ngay-31-7-a325938.html",
+    "https://vietnam.travel/things-to-do/festival-event/quan-lan-festival",
+    "https://vietnamtourism.vn/en/index.php/tourism/items/1502"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "ninhbinh",
+   "id": "nb-goldfest",
+   "t": "Tam Coc Golden Season Festival",
+   "d": "Held when the Tam Cốc rice turns gold. Product parades, folk songs and farm-life shows beside the Ngô Đồng River.",
+   "g": "festival nature photo",
+   "try": "",
+   "jj": "check",
+   "when": "Usually late May to early June, so it may end just before the trip. 2026 ran about 23 to 31 May. 2027 dates not out yet.",
+   "lat": 20.21634,
+   "lon": 105.93746,
+   "loc_src": "osm node/4567308091 'Tam Cốc -Bích Động' (attraction)",
+   "sources": [
+    "https://vovworld.vn/current-affairs/heritage-and-nature-take-center-stage-at-ninh-binh-tourism-week-2026-2437382.vov5",
+    "https://www.vietnamtourism.com/en/tam-coc-bich-ong-entrance-fees-boat-ride-best-season",
+    "https://news.laodong.vn/du-lich/tin-tuc/tai-hien-net-dep-van-minh-lua-nuoc-tai-le-hoi-sac-vang-tam-coc-1706515.html",
+    "https://news.tuoitre.vn/vietnams-ninh-binh-kicks-off-2025-tourism-week-amid-golden-rice-harvest-103250524102330258.htm"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "halong",
+   "id": "hl-vuifest",
+   "t": "VUI-Fest Ha Long night show",
+   "d": "Bai Chay night festival with food stalls, DJs and a 9 pm light and fireworks show. The show ticket is 50,000 VND.",
+   "g": "festival night food",
+   "try": "",
+   "jj": "check",
+   "when": "Opened 25 April 2026, show at 9 pm nightly. A Sun Group venue, so check it still runs in June to July 2027.",
+   "lat": 20.94727,
+   "lon": 107.05539,
+   "loc_src": "osm way/673097051 'Hải đăng Hạ Long' (Bai Chay lighthouse). Sun Group says the ticket office is near the lighthouse; the festival street is beside it",
+   "sources": [
+    "https://sunparadiseland.com/en/SunParadiseLandQuangNinh/tin-tuc/su-kien-anh-sang-ha-long-2026-vui-fest-co-gi-20412",
+    "https://news.laodong.vn/du-lich/tin-tuc/khong-con-la-tin-don-tu-47-ha-long-to-chuc-dai-tiec-phao-hoa-moi-cuoi-tuan-1534456.html",
+    "https://sunparadiseland.com/en/SunParadiseLandQuangNinh/tin-tuc/phao-hoa-vui-fest-ha-long-dien-ra-luc-nao-21621"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "sapa",
+   "id": "sp-summerfest",
+   "t": "Sa Pa Summer Festival",
+   "d": "Folk shows, khèn dances and culture days at the town square from late April to September. The 2026 edition opened 29 April.",
+   "g": "festival culture",
+   "try": "",
+   "jj": "check",
+   "when": "2026: late April to end of September. 2027 programme not out yet.",
+   "lat": 22.33521,
+   "lon": 103.84147,
+   "loc_src": "osm way/1574003342 'Quảng Trường Trung Tâm' (attraction, Sa Pa central square)",
+   "sources": [
+    "https://vietnamnet.vn/en/sa-pa-summer-festival-underway-2511705.html",
+    "https://news.laodong.vn/du-lich/tin-tuc/sa-pa-bung-no-mua-du-lich-he-voi-loat-trai-nghiem-cho-gia-dinh-1687081.html",
+    "https://news.laodong.vn/du-lich/tin-tuc/sa-pa-khai-hoi-mua-he-2026-voi-chuoi-su-kien-bung-no-1694015.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hagiang",
+   "id": "hg-buckwheat",
+   "t": "Buckwheat Flower Festival, Dong Van",
+   "d": "Pink buckwheat fields across the stone plateau, with a festival in Dong Van. It is held in late October and November.",
+   "g": "festival nature photo",
+   "try": "",
+   "jj": "off",
+   "when": "Bloom and festival are October to November, not June to July. 2026: 12th edition opened 25 Oct. 2024: 9 to 21 Nov. 2027 dates not out yet.",
+   "lat": 23.2783,
+   "lon": 105.36152,
+   "loc_src": "osm node/2887623621 'Đồng Văn' (town). Fields lie around the plateau, mainly near Lũng Cú and Đồng Văn",
+   "sources": [
+    "https://en.vietnamplus.vn/buckwheat-flower-festival-opens-in-tuyen-quang-post354298.vnp",
+    "https://vietnam.travel/node/1657",
+    "https://vietnam.travel/things-to-do/festival-event/ha-giang-buckwheat-flower-festival"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "mucangchai",
+   "id": "mcc-goldfest",
+   "t": "Mu Cang Chai Golden Season Festival",
+   "d": "Late September rice harvest, with a paragliding festival over the golden terraces. Not possible in June or July.",
+   "g": "festival adventure photo",
+   "try": "",
+   "jj": "off",
+   "when": "Usually late September to October. The 2026 edition has passed. 2027 dates not out yet, expected September to October 2027.",
+   "lat": 21.75094,
+   "lon": 104.23901,
+   "loc_src": "osm node/8392587557 'Đèo Khau Phạ' (Khau Pha pass, the flight point)",
+   "sources": [
+    "https://www.vietnamtourism.com/en/paragliding-in-sa-pa-and-mu-cang-chai-tandem-flights-prices",
+    "https://vietnam.travel/things-to-do/paragliding-festival-flying-over-golden-season-mu-cang-chai",
+    "https://www.vietnamtourism.com/en/mu-cang-chai-rice-terraces-the-complete-guide-for-2026"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-lotus",
+   "t": "West Lake lotus ponds",
+   "d": "Lotus ponds around West Lake bloom from late May to September, with a peak in June. Go early, before the petals close.",
+   "g": "nature photo",
+   "try": "",
+   "jj": "yes",
+   "when": "Late May to September, peak June. Best early morning, before about 10 am.",
+   "lat": 21.05985,
+   "lon": 105.8262,
+   "loc_src": "osm way/28378551 'Phố Quảng An', the lakeside road in Tay Ho with lotus ponds. Individual ponds are not named in OSM",
+   "sources": [
+    "https://en.vietnamplus.vn/west-lake-lotus-blossoms-showcase-pure-beauty-at-heart-of-hanoi-post343858.vnp",
+    "https://news.tuoitre.vn/fragrant-revival-hanois-west-lake-lotus-blooms-again-after-years-of-decline-103250707110746633.htm",
+    "https://vietnamnet.vn/en/hanoi-festival-celebrates-cultural-heritage-of-lotus-2529908.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "ninhbinh",
+   "id": "nb-lotus",
+   "t": "Hang Mua lotus pond",
+   "d": "A lotus pond below Mua Cave, in bloom from late May to August and full in June. Go at 5 to 8 am. Entry was 100,000 VND in 2025.",
+   "g": "nature photo",
+   "try": "",
+   "jj": "yes",
+   "when": "Late May to August, full bloom around June. Early morning, 5 to 8 am, for soft light.",
+   "lat": 20.23159,
+   "lon": 105.9359,
+   "loc_src": "osm node/10220706862 'Lotus Lake Board Walk' (attraction) beside osm way/762921892 'Lotus Lake'",
+   "sources": [
+    "https://news.tuoitre.vn/be-sure-to-take-in-ninh-binhs-finest-lotus-pond-in-bloom-while-at-mua-cave-103250609192144813.htm",
+    "https://en.vietnamplus.vn/lotus-season-comes-alive-in-ninh-binh-province-post288472.vnp",
+    "https://vietnamnet.vn/en/ninh-binh-s-lotus-pond-draws-crowds-overwhelming-hosts-with-beauty-2292405.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-note",
+   "t": "The Note Coffee, wall of Post-its",
+   "d": "Walls, ceiling and tables are covered in notes left by guests. Write one and stick it up. The top floor looks over the lake.",
+   "g": "cafe photo chill",
+   "try": "Cà phê trứng (egg coffee); coconut latte",
+   "jj": "yes",
+   "when": "Open daily, about 7 am to 11 pm (listings differ). 64 Lương Văn Can.",
+   "lat": 21.03162,
+   "lon": 105.85084,
+   "loc_src": "osm node/4486254298 'The Note Coffee', 64 Phố Lương Văn Can",
+   "sources": [
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/08/25/the-note-coffee-in-hanoi-is-covered-in-post-its-what-do-they-say",
+    "https://localvietnam.com/hanoi/instagram-spots-cafes-hanoi/",
+    "https://www.openstreetmap.org/node/4486254298"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-loadingt",
+   "t": "Loading T Cafe, French villa",
+   "d": "A second-floor cafe in a French colonial villa in the Old Quarter. It is popular with visitors, so a wait is possible.",
+   "g": "cafe photo chill",
+   "try": "Cà phê trứng (egg coffee); cà phê sữa chua (yogurt coffee); black coffee roasted with cinnamon",
+   "jj": "yes",
+   "when": "Daily. 8 Chân Cầm. Expect a wait at busy times.",
+   "lat": 21.03052,
+   "lon": 105.84859,
+   "loc_src": "osm node/4381918992 'Cà Phê Loading T', 8 Phố Chân Cầm",
+   "sources": [
+    "https://e.vnexpress.net/photo/places/from-filter-to-pour-over-7-of-hanois-best-cafes-5063845.html",
+    "https://localvietnam.com/hanoi/instagram-spots-cafes-hanoi/",
+    "https://www.openstreetmap.org/node/4381918992"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-cong",
+   "t": "Cộng Cà Phê, coconut coffee",
+   "d": "Retro 1980s decor with green walls and low stools. The Nhà Thờ branch is by St Joseph's Cathedral. Try the coconut coffee.",
+   "g": "cafe photo chill",
+   "try": "Cà phê cốt dừa (coconut coffee slush); drinks cost about 29,000 to 65,000 VND",
+   "jj": "yes",
+   "when": "Daily, about 7:30 am to 11:30 pm. The chain has many Hanoi branches.",
+   "lat": 21.02881,
+   "lon": 105.84965,
+   "loc_src": "osm node/5133284823 'Cộng Cà Phê' on Phố Nhà Thờ (listed as 27 Nhà Thờ by Vietnam Airlines)",
+   "sources": [
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/cafe-hanoi",
+    "https://localvietnam.com/hanoi/instagram-spots-cafes-hanoi/",
+    "https://uk.trip.com/moments/poi-cong-cafe-147796498"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-tranquil",
+   "t": "Tranquil Books & Coffee",
+   "d": "A quiet vintage book cafe with floor-to-ceiling shelves. People post the hot coconut coffee in a pink mug.",
+   "g": "cafe photo chill",
+   "try": "Hot coconut coffee (cà phê cốt dừa nóng); cold brew with sấu (Vietnamese plum)",
+   "jj": "yes",
+   "when": "Daily 8 am to 10 pm. Open mic on Tuesday evenings. This pin is the 5 Nguyễn Quang Bích branch; other branches exist.",
+   "lat": 21.0325,
+   "lon": 105.8455,
+   "loc_src": "osm node/4596779991 'Tranquil Books & Coffee', 5 Phố Nguyễn Quang Bích",
+   "sources": [
+    "https://eternalarrival.com/?p=74568",
+    "https://mia.vn/cam-nang-du-lich/tranquil-books-coffee-ha-noi-19177",
+    "https://www.openstreetmap.org/node/4596779991"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-cafe-dinh",
+   "t": "Café Đinh, egg coffee near the lake",
+   "d": "A modest local cafe at 13 Đinh Tiên Hoàng, linked to the family behind egg coffee. Cups cost about 25,000 to 35,000 VND.",
+   "g": "cafe chill",
+   "try": "Cà phê trứng (egg coffee)",
+   "jj": "yes",
+   "when": "Daily 7 am to 10 pm.",
+   "lat": 21.032,
+   "lon": 105.85239,
+   "loc_src": "osm node/4486828192 'Cà Phê Dinh 13', 13 Phố Đinh Tiên Hoàng",
+   "sources": [
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/cafe-hanoi",
+    "https://localvietnam.com/hanoi/instagram-spots-cafes-hanoi/",
+    "https://www.openstreetmap.org/node/4486828192"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-longbien",
+   "t": "Long Biên Bridge at sunset",
+   "d": "A 1903 iron bridge with a rail line down the middle. Photographers come at sunrise and late afternoon. Free, open all day.",
+   "g": "photo culture",
+   "try": "",
+   "jj": "yes",
+   "when": "Open 24 hours. Best 5:30 to 7 am or 4:30 to 6 pm. Keep off the tracks.",
+   "lat": 21.04316,
+   "lon": 105.8582,
+   "loc_src": "osm way/28366870 'Cầu Long Biên' (rail), centre of the bridge. Wikipedia gives 21.04333,105.85889",
+   "sources": [
+    "https://dtinews.dantri.com.vn/print/20260519145627972.htm",
+    "https://www.vietnamtourism.com/en/long-bien-bridge-in-hanoi-the-complete-guide-to-the-city-s-steel-survivor",
+    "https://en.wikipedia.org/wiki/Long_Bi%C3%AAn_Bridge"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-nightmkt",
+   "t": "Old Quarter weekend night market",
+   "d": "A 1 km car-free market from Hàng Đào to Đồng Xuân on Friday to Sunday evenings. Cheap snacks, souvenirs and bia hơi.",
+   "g": "night food",
+   "try": "",
+   "jj": "yes",
+   "when": "Fri to Sun, about 6 pm to midnight. Sunday stalls close earlier. Watch your phone.",
+   "lat": 21.03351,
+   "lon": 105.85096,
+   "loc_src": "osm node/4489385889 'Chợ Đêm Hàng Đào – Đồng Xuân' (attraction)",
+   "sources": [
+    "https://www.vietnamtourism.com/en/hanoi-weekend-night-market-what-to-eat-and-buy-on-the-old-quarter-walking-street",
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/hanoi-night-market",
+    "https://www.openstreetmap.org/node/4489385889"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "ninhbinh",
+   "id": "nb-baidinh",
+   "t": "Bái Đính Pagoda",
+   "d": "The largest Buddhist temple complex in Vietnam, with a 10 m bronze Buddha. Entry is free. An electric cart is 30,000 VND each way.",
+   "g": "culture photo",
+   "try": "",
+   "jj": "yes",
+   "when": "Daily, about 6 am to 6 pm. Allow 2 to 3 hours.",
+   "lat": 20.27366,
+   "lon": 105.86439,
+   "loc_src": "osm way/449263549 'Chùa Bái Đính' (attraction)",
+   "sources": [
+    "https://www.vietnamtourism.com/en/bai-dinh-pagoda-a-complete-guide-to-vietnam-s-largest-temple-complex",
+    "https://www.jonnymelon.com/bai-dinh-pagoda/",
+    "https://www.openstreetmap.org/way/449263549"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "sapa",
+   "id": "sp-church",
+   "t": "Sa Pa Stone Church and square",
+   "d": "A stone Gothic church on the town square, lit up at night. Free to see. Evening food stalls and shows on weekends.",
+   "g": "photo culture",
+   "try": "",
+   "jj": "yes",
+   "when": "Go before 9 am for fewer people, or after dark for the lights.",
+   "lat": 22.3351,
+   "lon": 103.84232,
+   "loc_src": "osm way/1379648108 'Our Lady of Rosary Church - Sapa Catholic Parish'",
+   "sources": [
+    "https://sungetawaystravel.com/sapa-church-vietnam-2026/",
+    "https://vinwonders.com/en/wonderpedia/news/sapa-church-explore-an-iconic-cultural-attraction/",
+    "https://www.openstreetmap.org/way/1379648108"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-huonglien",
+   "t": "Bún chả Hương Liên (Obama's lunch)",
+   "d": "The bún chả shop where Obama and Bourdain ate in 2016. The Obama combo costs about 100,000 to 130,000 VND.",
+   "g": "food",
+   "try": "Bún chả with nem hải sản (seafood spring roll) and a cold bia Hà Nội (Hanoi beer), as in the Obama combo",
+   "jj": "yes",
+   "when": "About 8 am to 8:30 pm daily. Quietest 9 to 10:30 am and 2 to 5 pm. 24 Lê Văn Hưu. Pay cash.",
+   "lat": 21.01805,
+   "lon": 105.85388,
+   "loc_src": "osm node/4272727197 'Cửa Hàng Bún Chả Hương Liên', 24 Phố Lê Văn Hưu",
+   "sources": [
+    "https://www.vietnamtourism.com/en/bun-cha-huong-lien-in-hanoi-the-obama-bun-cha-restaurant",
+    "https://vietnamnet.vn/en/top-hanoi-eateries-to-explore-the-capital-s-best-dishes-2397551.html",
+    "https://localvietnam.com/hanoi/bun-cha-huong-lien/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-phothin",
+   "t": "Phở Thìn Lò Đúc",
+   "d": "The original 1979 shop for phở tái lăn, with beef stir-fried in garlic first. A bowl was listed at 100,000 to 120,000 VND in 2026.",
+   "g": "food",
+   "try": "Phở bò tái lăn (pho with garlic stir-fried beef)",
+   "jj": "yes",
+   "when": "13 Lò Đúc. Hours differ by source, about 6 am to 9 pm. Pay cash. Other Phở Thìn shops are not the original.",
+   "lat": 21.01818,
+   "lon": 105.8553,
+   "loc_src": "osm node/5334178022 'Quán Phở Thìn', 13 Phố Lò Đúc (a second node, osm node/4186819465, sits 130 m away)",
+   "sources": [
+    "https://cafef.vn/pho-thin-lo-duc-co-tu-bao-gio-188261209065855876.chn",
+    "https://www.vietnamtourism.com/vi/pho-thin-ha-noi-pho-bo-tai-lan-tru-danh-pho-lo-duc",
+    "https://special.nhandan.vn/chuyen-pho-thin-ha-noi/index.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-chacathanglong",
+   "t": "Chả Cá Thăng Long",
+   "d": "Turmeric catfish cooked at your table with dill and spring onion. One 140,000 VND set feeds two.",
+   "g": "food",
+   "try": "Chả cá (turmeric catfish fried at the table) with bún (rice noodles), peanuts and herbs; ask for mắm tôm (shrimp paste); a cold Saigon beer",
+   "jj": "yes",
+   "when": "Daily 11 am to 9:30 pm. 6B Đường Thành.",
+   "lat": 21.03297,
+   "lon": 105.84612,
+   "loc_src": "osm node/11491405059 'Chả Cá Thăng Long', 6B Đường Thành",
+   "sources": [
+    "https://www.timeout.com/hanoi/restaurants/cha-ca-thang-long",
+    "https://vietnamnet.vn/en/top-hanoi-eateries-to-explore-the-capital-s-best-dishes-2397551.html",
+    "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/cha-ca-thang-long"
+   ],
+   "confidence": "high"
+  },
+  {
+   "place": "hanoi",
+   "id": "h-f-banhcuon",
+   "t": "Bánh cuốn Bà Hoành",
+   "d": "A family shop for Thanh Trì style steamed rice rolls at 66 Tô Hiến Thành. A portion is about 60,000 VND.",
+   "g": "food",
+   "try": "Bánh cuốn (steamed rice rolls) with chả (pork roll) or thịt nướng (grilled pork belly); cà cuống (giant water bug) sauce if you ask",
+   "jj": "yes",
+   "when": "Daily 6 am to 8 pm. A second shop is listed at 33 Tô Hiến Thành.",
+   "lat": 21.01354,
+   "lon": 105.84956,
+   "loc_src": "osm node/5384962122 'Bánh Cuốn Bà Hoanh', 66 Phố Tô Hiến Thành",
+   "sources": [
+    "https://mia.vn/cam-nang-du-lich/banh-cuon-ba-hoanh-hang-an-ngot-nghet-tram-nam-tuoi-giua-long-thu-do-11124",
+    "https://saigoneer.com/hanoi-street-food-restaurants/22431-ngõ-nooks-authentic-bánh-cuốn-that-took-a-century-to-perfect",
+    "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/banh-cuon-ba-hoanh"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "place": "halong",
+   "id": "hl-f-gocbang",
+   "t": "Gốc Bàng bánh cuốn chả mực",
+   "d": "A street stall in Hồng Gai for steamed rice rolls with squid cake, Ha Long's signature dish. About 40,000 to 50,000 VND.",
+   "g": "food",
+   "try": "Bánh cuốn chả mực (steamed rice rolls with hand-pounded squid cake); buy chả mực to take home",
+   "jj": "yes",
+   "when": "Stall in Alley 1, Nhà Hát Street. Opening hours not confirmed.",
+   "lat": 20.9509,
+   "lon": 107.07929,
+   "loc_src": "osm way/363160891 'Phố Nhà Hát' (street centre). The stall is in alley no. 1 off this street, so the pin is approximate",
+   "sources": [
+    "https://news.tuoitre.vn/ha-longs-steamed-rice-rolls-with-squid-cake-offer-taste-of-local-tradition-in-vietnam-10385595.htm",
+    "https://sunparadiseland.com/en/tin-tuc/top-delicious-eateries-in-ha-long-loved-by-locals-12863"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "new_places": []
+}

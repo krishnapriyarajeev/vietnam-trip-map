@@ -1,0 +1,983 @@
+{
+ "pn-dark": {
+  "t": "Dark Cave: zipline, kayak and mud bath",
+  "place": "Phong Nha",
+  "km_from_place": 3.3,
+  "name": "Dark Cave",
+  "type": "cave_entrance",
+  "addr": "Dark Cave, West Ho Chi Minh Highway, Thượng Trạch Commune, Chày Lập, Phong Nha Commune, Quảng Trị Province, 47257, Vietnam"
+ },
+ "pn-paradise": {
+  "t": "Paradise Cave",
+  "place": "Phong Nha",
+  "km_from_place": 9.9,
+  "name": "Paradise Cave",
+  "type": "cave_entrance",
+  "addr": "Paradise Cave, West Ho Chi Minh Highway, Thượng Trạch Commune, Chày Lập, Phong Nha Commune, Quảng Trị Province, 47257, Vietnam"
+ },
+ "pn-boat": {
+  "t": "Boat into Phong Nha Cave",
+  "place": "Phong Nha",
+  "km_from_place": 1.2,
+  "name": "Phong Nha cave",
+  "type": "cave_entrance",
+  "addr": "Phong Nha cave, West Ho Chi Minh Highway, Thượng Trạch Commune, Chày Lập, Phong Nha Commune, Quảng Trị Province, 47257, Vietnam"
+ },
+ "pn-bonglai": {
+  "t": "Bong Lai valley by bicycle or scooter",
+  "place": "Phong Nha",
+  "km_from_place": 8.9,
+  "name": "Pub With Cold Beer",
+  "type": "pub",
+  "addr": "Pub With Cold Beer, East Ho Chi Minh Highway, Bố Trạch Commune, Quảng Trị Province, Vietnam"
+ },
+ "pn-tulan": {
+  "t": "Tu Lan cave trek and swim",
+  "place": "Phong Nha",
+  "km_from_place": 29.6,
+  "name": "Tú Làn Caves System",
+  "type": "cave_entrance",
+  "addr": "Tú Làn Caves System, Provincial Road 559B, Kim Phú Commune, Quảng Trị Province, Vietnam"
+ },
+ "pn-hangen": {
+  "t": "Hang En overnight expedition",
+  "place": "Phong Nha",
+  "km_from_place": 17.4,
+  "name": "Swallow Cave",
+  "type": "cave_entrance",
+  "addr": "Swallow Cave, West Ho Chi Minh Highway, Thượng Trạch Commune, Quảng Trị Province, Vietnam"
+ },
+ "pn-sondoong": {
+  "t": "Son Doong, the world's largest cave",
+  "place": "Phong Nha",
+  "km_from_place": 14.8,
+  "name": "Sơn Đoòng Cave",
+  "type": "cave_entrance",
+  "addr": "Sơn Đoòng Cave, West Ho Chi Minh Highway, Thượng Trạch Commune, Quảng Trị Province, Vietnam"
+ },
+ "hu-citadel": {
+  "t": "Imperial City",
+  "place": "Hue",
+  "km_from_place": 1.5,
+  "name": "",
+  "type": "square",
+  "addr": "Đông Ba, Tổ dân phố Thành Nội, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-tombs": {
+  "t": "Royal tombs",
+  "place": "Hue",
+  "km_from_place": 7.2,
+  "name": "Royal Tomb of Khai Dinh",
+  "type": "place_of_worship",
+  "addr": "Royal Tomb of Khai Dinh, Dai Nam, Tổ dân phố 3, Thủy Xuân Ward, Huế, 530000, Vietnam"
+ },
+ "hu-dragon": {
+  "t": "Dragon boat to Thien Mu Pagoda",
+  "place": "Hue",
+  "km_from_place": 5.1,
+  "name": "Thich Quang Duc's car",
+  "type": "attraction",
+  "addr": "Thich Quang Duc's car, Van Thanh, Tổ dân phố Xuân Hòa, Kim Long Ward, Huế, 54000, Vietnam"
+ },
+ "hu-food": {
+  "t": "Hue food crawl",
+  "place": "Hue",
+  "km_from_place": 1.0,
+  "name": "o thong",
+  "type": "restaurant",
+  "addr": "o thong, Chương Dương, Tổ dân phố Đông Ba, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-lagoon": {
+  "t": "Sunset at Tam Giang lagoon",
+  "place": "Hue",
+  "km_from_place": 16.1,
+  "name": "Quảng Công 3",
+  "type": "quarter",
+  "addr": "Quảng Công 3, Phong Quảng Ward, Huế, Vietnam"
+ },
+ "hu-night": {
+  "t": "Walking street and riverside bars",
+  "place": "Hue",
+  "km_from_place": 0.6,
+  "name": "Cầu Trường Tiền",
+  "type": "attraction",
+  "addr": "Cầu Trường Tiền, Truong Tien Bridge, Tổ dân phố 3, Thuận Hóa Ward, Tổ dân phố Đông Ba, Phú Xuân Ward, Huế, 54000, Vietnam"
+ },
+ "hu-dmz": {
+  "t": "DMZ day trip and Vinh Moc tunnels",
+  "place": "Hue",
+  "km_from_place": 84.0,
+  "name": "",
+  "type": "unclassified",
+  "addr": "Cửa Tùng Commune, Vịnh Mốc, Quảng Trị Province, Vietnam"
+ },
+ "hv-ride": {
+  "t": "Ride the pass by motorbike or jeep",
+  "place": "Hai Van Pass",
+  "km_from_place": 2.4,
+  "name": "Hai Van Pass",
+  "type": "trunk",
+  "addr": "Hai Van Pass, Tổ dân phố Kim Liên 3, Hải Vân Ward, Đà Nẵng, Huế, 50611, Vietnam"
+ },
+ "hv-langco": {
+  "t": "Swim at Lang Co lagoon and beach",
+  "place": "Hai Van Pass",
+  "km_from_place": 11.4,
+  "name": "Chan May",
+  "type": "secondary",
+  "addr": "Chan May, Phú Hải Trong, Chân Mây - Lăng Cô Commune, Huế, Vietnam"
+ },
+ "hv-elephant": {
+  "t": "Elephant Springs",
+  "place": "Hai Van Pass",
+  "km_from_place": 17.8,
+  "name": "National Route 1",
+  "type": "trunk",
+  "addr": "National Route 1, Suối Voi, Chân Mây - Lăng Cô Commune, Phước An, Huế, Vietnam"
+ },
+ "dn-fire": {
+  "t": "International Fireworks Festival",
+  "place": "Da Nang",
+  "km_from_place": 1.1,
+  "name": "",
+  "type": "construction",
+  "addr": "Tổ dân phố An Trung 3, An Hải Ward, Đà Nẵng, 50413, Vietnam"
+ },
+ "dn-bana": {
+  "t": "Ba Na Hills",
+  "place": "Da Nang",
+  "km_from_place": 24.8,
+  "name": "Golden Bridge",
+  "type": "path",
+  "addr": "Golden Bridge, Bà Nà Commune, Đà Nẵng, Vietnam"
+ },
+ "dn-sontra": {
+  "t": "Son Tra peninsula",
+  "place": "Da Nang",
+  "km_from_place": 8.0,
+  "name": "",
+  "type": "artwork",
+  "addr": "Đường Hoàng Sa, Sơn Trà, Sơn Trà Ward, Đà Nẵng, 50408, Vietnam"
+ },
+ "dn-para": {
+  "t": "Tandem paraglide from Son Tra",
+  "place": "Da Nang",
+  "km_from_place": 9.1,
+  "name": "Ban Co Peak",
+  "type": "viewpoint",
+  "addr": "Ban Co Peak, Đường Yết Kiêu, Sơn Trà Ward, Đà Nẵng, 50414, Vietnam"
+ },
+ "dn-bungee": {
+  "t": "Bungee at Ba Na Hills",
+  "place": "Da Nang",
+  "km_from_place": 25.5,
+  "name": "Sun World Bà Nà Hills",
+  "type": "theme_park",
+  "addr": "Sun World Bà Nà Hills, Wine Cellar, Bà Nà Commune, Đà Nẵng, Vietnam"
+ },
+ "dn-marble": {
+  "t": "Marble Mountains",
+  "place": "Da Nang",
+  "km_from_place": 7.2,
+  "name": "",
+  "type": "guidepost",
+  "addr": "Đường Huyền Trân Công Chúa, Ngũ Hành Sơn, Ngũ Hành Sơn Ward, Đà Nẵng, 84051, Vietnam"
+ },
+ "dn-beach": {
+  "t": "My Khe beach",
+  "place": "Da Nang",
+  "km_from_place": 3.7,
+  "name": "Danang Surf School",
+  "type": "water_sports",
+  "addr": "Danang Surf School, Đường Võ Nguyên Giáp, Tổ dân phố Mỹ Thạnh, An Hải Ward, Đà Nẵng, 50413, Vietnam"
+ },
+ "dn-surf": {
+  "t": "Surf lessons",
+  "place": "Da Nang",
+  "km_from_place": 3.9,
+  "name": "",
+  "type": "lifeguard",
+  "addr": "Đường Võ Nguyên Giáp, Tổ dân phố Mỹ Thạnh, An Hải Ward, Đà Nẵng, 50408, Vietnam"
+ },
+ "dn-dragon": {
+  "t": "Dragon Bridge show",
+  "place": "Da Nang",
+  "km_from_place": 1.2,
+  "name": "",
+  "type": "viewpoint",
+  "addr": "Dragon Bridge, Tổ dân phố An Trung 1, An Hải Ward, Hải Châu Ward, Đà Nẵng, 02363, Vietnam"
+ },
+ "dn-bars": {
+  "t": "An Thuong bars and rooftop bars",
+  "place": "Da Nang",
+  "km_from_place": 2.7,
+  "name": "",
+  "type": "house",
+  "addr": "N23, Đường An Thượng 37, Ngũ Hành Sơn Ward, Đà Nẵng, 50507, Vietnam"
+ },
+ "dn-market": {
+  "t": "Con Market and Han Market",
+  "place": "Da Nang",
+  "km_from_place": 1.7,
+  "name": "Exchange in Gold Shop Better course",
+  "type": "bureau_de_change",
+  "addr": "Exchange in Gold Shop Better course, 119, Tran Phu Street, Tổ dân phố 32 Hải Châu, Hải Châu Ward, Đà Nẵng, 50206, Vietnam"
+ },
+ "ha-lantern": {
+  "t": "Lantern Festival (full-moon night)",
+  "place": "Hoi An",
+  "km_from_place": 0.1,
+  "name": "Japanese Bridge",
+  "type": "footway",
+  "addr": "Japanese Bridge, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-old": {
+  "t": "Old town at sunrise",
+  "place": "Hoi An",
+  "km_from_place": 0.2,
+  "name": "Hoi An Roastery",
+  "type": "cafe",
+  "addr": "Hoi An Roastery, 135, Tran Phu Street, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-boat": {
+  "t": "Candle-lit river boat",
+  "place": "Hoi An",
+  "km_from_place": 0.3,
+  "name": "Homestay Mây Trắng",
+  "type": "hotel",
+  "addr": "Homestay Mây Trắng, 38, Luu Quy Ky, An Hội, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam"
+ },
+ "ha-basket": {
+  "t": "Basket boat in the coconut forest",
+  "place": "Hoi An",
+  "km_from_place": 4.8,
+  "name": "Đường Rừng Dừa Bảy Mẫu",
+  "type": "tertiary",
+  "addr": "Đường Rừng Dừa Bảy Mẫu, Hội An Đông Ward, Hoi An, Đà Nẵng, 51320, Vietnam"
+ },
+ "ha-cycle": {
+  "t": "Cycle Tra Que herb village",
+  "place": "Hoi An",
+  "km_from_place": 3.0,
+  "name": "",
+  "type": "residential",
+  "addr": "Tra Que herb village, Hội An Tây Ward, Hoi An, Đà Nẵng, 51321, Vietnam"
+ },
+ "ha-cook": {
+  "t": "Cooking class with a market tour",
+  "place": "Hoi An",
+  "km_from_place": 0.5,
+  "name": "Cafe Mrs Diep",
+  "type": "restaurant",
+  "addr": "Cafe Mrs Diep, Tieu La Street, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam, Hoi An Old Town"
+ },
+ "ha-market": {
+  "t": "Night market and street food",
+  "place": "Hoi An",
+  "km_from_place": 0.2,
+  "name": "Nha hang cho po",
+  "type": "restaurant",
+  "addr": "Nha hang cho po, 3, Nguyen Hoang Street, An Hội, Hội An Ward, Hoi An, Đà Nẵng, 51319, Vietnam"
+ },
+ "ha-myson": {
+  "t": "My Son temple ruins",
+  "place": "Hoi An",
+  "km_from_place": 25.1,
+  "name": "",
+  "type": "waste_basket",
+  "addr": "Cầu Thẻ - Mỹ Sơn, Thu Bồn Commune, Đà Nẵng, Vietnam"
+ },
+ "ha-anbang": {
+  "t": "An Bang beach bars",
+  "place": "Hoi An",
+  "km_from_place": 4.3,
+  "name": "Nām Giã",
+  "type": "restaurant",
+  "addr": "Nām Giã, 2, Hai Bà Trưng, Tra Que herb village, Hội An Tây Ward, Hoi An, Đà Nẵng, 51321, Vietnam"
+ },
+ "ch-snorkel": {
+  "t": "Snorkel on the coral reefs",
+  "place": "Cham Islands",
+  "km_from_place": 1.4,
+  "name": "Bãi Làng",
+  "type": "hamlet",
+  "addr": "Bãi Làng, Tân Hiệp Commune, Đà Nẵng, 51318, Vietnam"
+ },
+ "ch-dive": {
+  "t": "Scuba: try dive or fun dives",
+  "place": "Cham Islands",
+  "km_from_place": 1.9,
+  "name": "Bai Huong",
+  "type": "hamlet",
+  "addr": "Bai Huong, Tân Hiệp Commune, Đà Nẵng, 51318, Vietnam"
+ },
+ "ch-stay": {
+  "t": "Night on the island",
+  "place": "Cham Islands",
+  "km_from_place": 1.1,
+  "name": "",
+  "type": "residential",
+  "addr": "Bãi Làng, Tân Hiệp Commune, Đà Nẵng, Vietnam"
+ },
+ "ls-crater": {
+  "t": "Thoi Loi crater and To Vo rock arch",
+  "place": "Ly Son Island",
+  "km_from_place": 0.8,
+  "name": "",
+  "type": "unclassified",
+  "addr": "Đồng Hộ An Hải, Lý Sơn Special Administrative Region, Quảng Ngãi Province, 54400, Vietnam"
+ },
+ "ls-be": {
+  "t": "Snorkel at Be Island",
+  "place": "Ly Son Island",
+  "km_from_place": 2.7,
+  "name": "Đảo Bé",
+  "type": "information",
+  "addr": "Đảo Bé, Đường Cơ Động, Tây An Hải, Lý Sơn Special Administrative Region, Quảng Ngãi Province, 54400, Vietnam"
+ },
+ "qn-kyco": {
+  "t": "Boat to Ky Co beach",
+  "place": "Quy Nhon",
+  "km_from_place": 11.1,
+  "name": "",
+  "type": "unclassified",
+  "addr": "East Quy Nhon, Quy Nhon, Gia Lai Province, Vietnam"
+ },
+ "qn-eogio": {
+  "t": "Eo Gio cliffs at sunset",
+  "place": "Quy Nhon",
+  "km_from_place": 14.2,
+  "name": "Eo Gio",
+  "type": "ticket",
+  "addr": "Eo Gio, Quốc lộ 19B, East Quy Nhon, Phước Hoà, Xã Tuy Phước Đông, Gia Lai Province, Vietnam"
+ },
+ "qn-ganh": {
+  "t": "Ganh Da Dia basalt rocks",
+  "place": "Quy Nhon",
+  "km_from_place": 47.5,
+  "name": "",
+  "type": "living_street",
+  "addr": "Phú Lương, Xã Tuy An Đông, Đắk Lắk Province, Vietnam"
+ },
+ "qn-cham": {
+  "t": "Twin Towers",
+  "place": "Quy Nhon",
+  "km_from_place": 1.7,
+  "name": "Doi Cham Towers",
+  "type": "ruins",
+  "addr": "Doi Cham Towers, Tháp Đôi, Tổ dân phố 20, Phường Quy Nhơn, Quy Nhon, Gia Lai Province, 55111, Vietnam"
+ },
+ "nt-dive": {
+  "t": "Scuba in Hon Mun marine park",
+  "place": "Nha Trang",
+  "km_from_place": 14.2,
+  "name": "Nha Trang",
+  "type": "city",
+  "addr": "Nha Trang, Khánh Hòa Province, 57100, Vietnam"
+ },
+ "nt-snorkel": {
+  "t": "Island-hopping snorkel trip",
+  "place": "Nha Trang",
+  "km_from_place": 8.8,
+  "name": "",
+  "type": "pitch",
+  "addr": "Cu Hin Pass, TDP Phước Hạ, South Nha Trang, Xã Cam Lâm, Khánh Hòa Province, 57600, Vietnam"
+ },
+ "nt-vin": {
+  "t": "VinWonders island",
+  "place": "Nha Trang",
+  "km_from_place": 5.4,
+  "name": "",
+  "type": "toilets",
+  "addr": "Festival Square, Nha Trang, Khánh Hòa Province, 57131, Vietnam"
+ },
+ "nt-bungee": {
+  "t": "Bungee at VinWonders",
+  "place": "Nha Trang",
+  "km_from_place": 6.1,
+  "name": "",
+  "type": "unclassified",
+  "addr": "Nha Trang, Khánh Hòa Province, Vietnam"
+ },
+ "nt-mud": {
+  "t": "Hot mineral mud bath",
+  "place": "Nha Trang",
+  "km_from_place": 4.4,
+  "name": "i-Resort",
+  "type": "resort",
+  "addr": "i-Resort, Ngô Đến, West Nha Trang, Nha Trang, Khánh Hòa Province, 57124, Vietnam"
+ },
+ "nt-ponagar": {
+  "t": "Po Nagar towers",
+  "place": "Nha Trang",
+  "km_from_place": 3.0,
+  "name": "4k",
+  "type": "parking",
+  "addr": "4k, 2 Tháng 4, North Nha Trang, Nha Trang, Khánh Hòa Province, 57100, Vietnam"
+ },
+ "dl-canyon": {
+  "t": "Canyoning",
+  "place": "Da Lat",
+  "km_from_place": 4.4,
+  "name": "Datanla Fall",
+  "type": "attraction",
+  "addr": "Datanla Fall, Đèo Prenn, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66116, Vietnam"
+ },
+ "dl-coaster": {
+  "t": "Datanla Falls alpine coaster",
+  "place": "Da Lat",
+  "km_from_place": 4.8,
+  "name": "Đèo Prenn",
+  "type": "primary",
+  "addr": "Đèo Prenn, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66116, Vietnam"
+ },
+ "dl-market": {
+  "t": "Night market food",
+  "place": "Da Lat",
+  "km_from_place": 2.3,
+  "name": "",
+  "type": "food_court",
+  "addr": "Nguyen Thi Minh Khai, Đồi Petrus Ký, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 02633, Vietnam"
+ },
+ "dl-jeep": {
+  "t": "Jeep up Langbiang mountain",
+  "place": "Da Lat",
+  "km_from_place": 12.1,
+  "name": "",
+  "type": "viewpoint",
+  "addr": "Lang Biang, Phường Lang Biang - Đà Lạt, Lạc Dương, Lâm Đồng Province, Vietnam"
+ },
+ "dl-crazy": {
+  "t": "Crazy House",
+  "place": "Da Lat",
+  "km_from_place": 3.0,
+  "name": "Hang Nga Palace",
+  "type": "hotel",
+  "addr": "Hang Nga Palace, 3, Huỳnh Thúc Kháng, Ấp Nam Thiên, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66115, Vietnam"
+ },
+ "dl-farms": {
+  "t": "Flower and strawberry farms",
+  "place": "Da Lat",
+  "km_from_place": 1.4,
+  "name": "",
+  "type": "fountain",
+  "addr": "Trần Quốc Toản, Lâm Viên, Phường Lâm Viên - Đà Lạt, Lâm Đồng Province, 66100, Vietnam"
+ },
+ "dl-bars": {
+  "t": "100 Roofs Cafe and live-music bars",
+  "place": "Da Lat",
+  "km_from_place": 2.3,
+  "name": "Maze Bar",
+  "type": "bar",
+  "addr": "Maze Bar, 57, Phan Bội Châu, Khu Golf Valley, Phường Xuân Hương - Đà Lạt, Da Lat, Lâm Đồng Province, 66100, Vietnam"
+ },
+ "mn-dunes": {
+  "t": "Sunrise jeep or ATV on the White Dunes",
+  "place": "Mui Ne",
+  "km_from_place": 20.6,
+  "name": "",
+  "type": "residential",
+  "addr": "Xã Hòa Thắng, Lâm Đồng Province, Vietnam"
+ },
+ "mn-red": {
+  "t": "Sandboarding on the Red Dunes",
+  "place": "Mui Ne",
+  "km_from_place": 2.1,
+  "name": "Sand Dunes",
+  "type": "board",
+  "addr": "Sand Dunes, Xuân Thủy, Phường Mũi Né, Lâm Đồng Province, Vietnam"
+ },
+ "mn-fairy": {
+  "t": "Fairy Stream walk",
+  "place": "Mui Ne",
+  "km_from_place": 9.0,
+  "name": "suối tiên_mũi né",
+  "type": "hotel",
+  "addr": "suối tiên_mũi né, 60, Nguyễn Đình Chiểu, Phường Mũi Né, Phan Thiết, Lâm Đồng Province, Vietnam"
+ },
+ "mn-fish": {
+  "t": "Fishing village at dawn",
+  "place": "Mui Ne",
+  "km_from_place": 1.2,
+  "name": "Mui Ne Fishing Village",
+  "type": "board",
+  "addr": "Mui Ne Fishing Village, Huỳnh Thúc Kháng, Phường Mũi Né, Lâm Đồng Province, Vietnam"
+ },
+ "mn-kite": {
+  "t": "Kitesurf lessons",
+  "place": "Mui Ne",
+  "km_from_place": 7.1,
+  "name": "",
+  "type": "yes",
+  "addr": "122, Nguyễn Đình Chiểu, Phường Mũi Né, Phan Thiết, Lâm Đồng Province, Vietnam"
+ },
+ "h-food": {
+  "t": "Old Quarter street-food walk",
+  "place": "Hanoi",
+  "km_from_place": 0.9,
+  "name": "The Veg",
+  "type": "cafe",
+  "addr": "The Veg, 18, Hang Chinh Street, Tổ dân phố Hàng Buồm 2, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-beer": {
+  "t": "Bia hơi on Ta Hien beer street",
+  "place": "Hanoi",
+  "km_from_place": 0.7,
+  "name": "Cà Phê 39 Tạ Hiển",
+  "type": "cafe",
+  "addr": "Cà Phê 39 Tạ Hiển, 39, Ta Hien Street, Old Quarter, Tổ dân phố Hàng Buồm 1, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-walk": {
+  "t": "Hoan Kiem Lake walking street",
+  "place": "Hanoi",
+  "km_from_place": 0.1,
+  "name": "",
+  "type": "toilets",
+  "addr": "Dinh Tien Hoang Street, Tổ dân phố Lý Thái Tổ 2, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-coffee": {
+  "t": "Coffee crawl: egg, salt and coconut coffee",
+  "place": "Hanoi",
+  "km_from_place": 0.7,
+  "name": "Giang Cafe Hanoi",
+  "type": "cafe",
+  "addr": "Giang Cafe Hanoi, 39, Nguyen Huu Huan Street, Tổ dân phố Hàng Bạc 1, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-train": {
+  "t": "Train Street cafes",
+  "place": "Hanoi",
+  "km_from_place": 0.9,
+  "name": "Railway Hanoi (Café & Bar)",
+  "type": "bar",
+  "addr": "Railway Hanoi (Café & Bar), Tong Duy Tan Street, Tổ dân phố Cửa Đông 2, Hoan Kiem Ward, Hà Nội, 11024, Vietnam"
+ },
+ "h-puppet": {
+  "t": "Water puppet show",
+  "place": "Hanoi",
+  "km_from_place": 1.4,
+  "name": "Thang Long Water Puppetry - Citadel theatre",
+  "type": "theatre",
+  "addr": "Thang Long Water Puppetry - Citadel theatre, Nguyen Tri Phuong Street, Ba Dinh Ward, Hà Nội, 11120, Vietnam"
+ },
+ "h-temple": {
+  "t": "Temple of Literature",
+  "place": "Hanoi",
+  "km_from_place": 1.7,
+  "name": "",
+  "type": "pedestrian",
+  "addr": "Thanh Giám, Van Mieu - Quoc Tu Giam Ward, Hà Nội, 11508, Vietnam"
+ },
+ "h-roof": {
+  "t": "Rooftop and jazz bars",
+  "place": "Hanoi",
+  "km_from_place": 5.2,
+  "name": "",
+  "type": "house",
+  "addr": "235, Trich Sai Street, Trich Sai, Ke Buoi, Tay Ho Ward, Hà Nội, 11214, Vietnam"
+ },
+ "nb-boat": {
+  "t": "Boat ride at Trang An or Tam Coc",
+  "place": "Ninh Binh",
+  "km_from_place": 2.0,
+  "name": "Tràng An",
+  "type": "secondary",
+  "addr": "Tràng An, Tây Hoa Lư Ward, Hoa Lư Ward, Ninh Bình Province, 08251, Vietnam"
+ },
+ "nb-mua": {
+  "t": "Mua Cave viewpoint",
+  "place": "Ninh Binh",
+  "km_from_place": 2.4,
+  "name": "Pearl Spring",
+  "type": "cave_entrance",
+  "addr": "Pearl Spring, Path along the Lying Dragon sculpture, Nam Hoa Lư Ward, Ninh Hải, Ninh Bình Province, 08213, Vietnam"
+ },
+ "nb-bike": {
+  "t": "Cycle the rice-field lanes",
+  "place": "Ninh Binh",
+  "km_from_place": 3.8,
+  "name": "Tam Cốc",
+  "type": "museum",
+  "addr": "Tam Cốc, Đường tỉnh 478B, Đam Khê, Nam Hoa Lư Ward, Ninh Hải, Ninh Bình Province, 08213, Vietnam"
+ },
+ "nb-hoalu": {
+  "t": "Hoa Lu, the old capital",
+  "place": "Ninh Binh",
+  "km_from_place": 4.9,
+  "name": "Hoa Lu ancient capital",
+  "type": "attraction",
+  "addr": "Hoa Lu ancient capital, Quốc lộ 38B, Trường Yên, Tây Hoa Lư Ward, Ninh Bình Province, 40000, Vietnam"
+ },
+ "hl-cruise": {
+  "t": "Overnight cruise in Lan Ha Bay",
+  "place": "Ha Long & Lan Ha Bay",
+  "km_from_place": 12.1,
+  "name": "Hải Phòng",
+  "type": "administrative",
+  "addr": "Hải Phòng, Vietnam"
+ },
+ "hl-kayak": {
+  "t": "Kayak into lagoons and caves",
+  "place": "Ha Long & Lan Ha Bay",
+  "km_from_place": 12.5,
+  "name": "Hải Phòng",
+  "type": "administrative",
+  "addr": "Hải Phòng, Vietnam"
+ },
+ "hl-climb": {
+  "t": "Rock climbing on sea cliffs",
+  "place": "Ha Long & Lan Ha Bay",
+  "km_from_place": 12.2,
+  "name": "Environment education trail",
+  "type": "path",
+  "addr": "Environment education trail, Cát Hải Special Administration Region, Hải Phòng, 05418, Vietnam"
+ },
+ "hl-catba": {
+  "t": "Cat Ba National Park hike",
+  "place": "Ha Long & Lan Ha Bay",
+  "km_from_place": 8.8,
+  "name": "Tien Duc cave",
+  "type": "cave_entrance",
+  "addr": "Tien Duc cave, Environment education trail, Cát Hải Special Administration Region, Hải Phòng, 05418, Vietnam"
+ },
+ "hl-cave": {
+  "t": "Sung Sot (Surprise) Cave",
+  "place": "Ha Long & Lan Ha Bay",
+  "km_from_place": 2.0,
+  "name": "Surprise Cave",
+  "type": "path",
+  "addr": "Surprise Cave, Hong Gai Ward, Quang Ninh City, Vietnam"
+ },
+ "hl-bars": {
+  "t": "Cat Ba town bars",
+  "place": "Ha Long & Lan Ha Bay",
+  "km_from_place": 15.9,
+  "name": "Cat Ba Love Hotel",
+  "type": "hotel",
+  "addr": "Cat Ba Love Hotel, 261, Nui Ngoc, Cát Hải Special Administration Region, Hải Phòng, 05418, Vietnam"
+ },
+ "sp-trek": {
+  "t": "Trek the Muong Hoa valley",
+  "place": "Sapa",
+  "km_from_place": 9.3,
+  "name": "VMM trail 2015",
+  "type": "residential",
+  "addr": "VMM trail 2015, Su Pan, Mường Hoa, Xã Tả Van, Lào Cai Province, Vietnam"
+ },
+ "sp-home": {
+  "t": "Homestay with a Hmong or Red Dao family",
+  "place": "Sapa",
+  "km_from_place": 5.9,
+  "name": "",
+  "type": "tertiary",
+  "addr": "Tả Van, Xã Tả Van, Lào Cai Province, 33300, Vietnam"
+ },
+ "sp-fan": {
+  "t": "Fansipan cable car",
+  "place": "Sapa",
+  "km_from_place": 7.9,
+  "name": "",
+  "type": "viewpoint",
+  "addr": "Tram Ton Trail, Xã Tả Van, Lào Cai Province, Vietnam"
+ },
+ "sp-pass": {
+  "t": "O Quy Ho Pass and Love Waterfall",
+  "place": "Sapa",
+  "km_from_place": 7.4,
+  "name": "O Quy Ho Road",
+  "type": "trunk",
+  "addr": "O Quy Ho Road, Sa Pa Ward, Xã Tả Van, Lào Cai Province, Vietnam"
+ },
+ "sp-market": {
+  "t": "Bac Ha Sunday market",
+  "place": "Sapa",
+  "km_from_place": 51.2,
+  "name": "Chợ bắc hà",
+  "type": "restaurant",
+  "addr": "Chợ bắc hà, Phố Vũ Văn Mật, Bắc Hà, Bắc Hà Commune, Lào Cai Province, Vietnam"
+ },
+ "hg-loop": {
+  "t": "3–4 day motorbike loop with an easy rider",
+  "place": "Ha Giang Loop",
+  "km_from_place": 59.1,
+  "name": "",
+  "type": "unclassified",
+  "addr": "Thôn Lúp, Khuổi My, Hà Giang, Hà Giang 1 Ward, Tuyên Quang Province, Vietnam"
+ },
+ "hg-mpl": {
+  "t": "Ma Pi Leng Pass",
+  "place": "Ha Giang Loop",
+  "km_from_place": 6.8,
+  "name": "Ma Pi Leng Pass",
+  "type": "attraction",
+  "addr": "Ma Pi Leng Pass, Sky Path, Đồng Văn Commune, Tuyên Quang Province, Vietnam"
+ },
+ "hg-boat": {
+  "t": "Boat on the Nho Que River",
+  "place": "Ha Giang Loop",
+  "km_from_place": 6.9,
+  "name": "Viewpoint Pagoda #2",
+  "type": "viewpoint",
+  "addr": "Viewpoint Pagoda #2, National Route 4C, Mèo Vạc Commune, Tuyên Quang Province, Vietnam"
+ },
+ "hg-party": {
+  "t": "Homestay nights with the group",
+  "place": "Ha Giang Loop",
+  "error": "HTTP Error 503: first byte timeout"
+ },
+ "hg-dongvan": {
+  "t": "Dong Van old quarter and market",
+  "place": "Ha Giang Loop",
+  "km_from_place": 8.9,
+  "name": "Dong Van Old Town",
+  "type": "attraction",
+  "addr": "Dong Van Old Town, Pho Co Street, Quyết Tiến, Đồng Tâm, Đồng Văn Commune, Tuyên Quang Province, Vietnam"
+ },
+ "hg-lungcu": {
+  "t": "Lung Cu flag tower",
+  "place": "Ha Giang Loop",
+  "km_from_place": 18.5,
+  "name": "Lung Cu Flag Tower",
+  "type": "tower",
+  "addr": "Lung Cu Flag Tower, Đường cột cờ quốc gia, Cẳng Tằng, Thèn Pả, Lũng Cú Commune, Tuyên Quang Province, Vietnam"
+ },
+ "mcc-terraces": {
+  "t": "Walk the La Pan Tan terraces",
+  "place": "Mu Cang Chai",
+  "km_from_place": 4.8,
+  "name": "Mù Cang Chải",
+  "type": "town",
+  "addr": "Mù Cang Chải, Mù Cang Chải Commune, Lào Cai Province, Vietnam"
+ },
+ "mcc-para": {
+  "t": "Paraglide at Khau Pha Pass",
+  "place": "Mu Cang Chai",
+  "km_from_place": 18.9,
+  "name": "Đèo Khau Phạ",
+  "type": "trunk",
+  "addr": "Đèo Khau Phạ, Tú Lệ Commune, Lào Cai Province, Vietnam"
+ },
+ "pl-trek": {
+  "t": "Trek between Thai villages",
+  "place": "Pu Luong",
+  "km_from_place": 5.5,
+  "name": "Provincial Road 521C",
+  "type": "tertiary",
+  "addr": "Provincial Road 521C, Bac Ha, Pho Doan, Pù Luông Commune, Thanh Hóa Province, Vietnam"
+ },
+ "pl-stay": {
+  "t": "Bamboo eco-lodge with a pool",
+  "place": "Pu Luong",
+  "km_from_place": 3.3,
+  "name": "Provincial Road 521C",
+  "type": "tertiary",
+  "addr": "Provincial Road 521C, Bac Ha, Pho Doan, Pù Luông Commune, Thanh Hóa Province, Vietnam"
+ },
+ "bg-raft": {
+  "t": "Bamboo raft to the foot of the falls",
+  "place": "Ban Gioc Waterfall",
+  "km_from_place": 0.1,
+  "name": "",
+  "type": "pedestrian",
+  "addr": "Xã Đàm Thủy, Cao Bằng Province, Vietnam"
+ },
+ "bg-cave": {
+  "t": "Nguom Ngao Cave",
+  "place": "Ban Gioc Waterfall",
+  "km_from_place": 2.0,
+  "name": "Ngườm Ngao Cave",
+  "type": "attraction",
+  "addr": "Ngườm Ngao Cave, Đường vào Động Ngườm Ngao, bản Gun, Xã Đàm Thủy, Cao Bằng Province, Vietnam"
+ },
+ "bg-loop": {
+  "t": "Cao Bang loop by motorbike or car",
+  "place": "Ban Gioc Waterfall",
+  "km_from_place": 51.2,
+  "name": "Đường tránh phường Thục Phán - Tân Giang",
+  "type": "trunk",
+  "addr": "Đường tránh phường Thục Phán - Tân Giang, Tan Giang Ward, Cao Bằng, Cao Bằng Province, 27000, Vietnam"
+ },
+ "sg-bui": {
+  "t": "Bui Vien walking street",
+  "place": "Ho Chi Minh City",
+  "km_from_place": 1.3,
+  "name": "Nha Khoa Hồng",
+  "type": "dentist",
+  "addr": "Nha Khoa Hồng, 101, Bui Vien Street, Khu phố 11, Ben Thanh, Ho Chi Minh City, 71009, Vietnam"
+ },
+ "sg-roof": {
+  "t": "Rooftop bars",
+  "place": "Ho Chi Minh City",
+  "km_from_place": 0.7,
+  "name": "Starbucks",
+  "type": "cafe",
+  "addr": "Starbucks, 02, Hai Trieu Street, Khu phố 9, Saigon, Ho Chi Minh City, 71016, Vietnam"
+ },
+ "sg-cuchi": {
+  "t": "Cu Chi tunnels",
+  "place": "Ho Chi Minh City",
+  "km_from_place": 37.0,
+  "name": "Củ Chi Tunnels",
+  "type": "attraction",
+  "addr": "Củ Chi Tunnels, 741, Tỉnh lộ 15, Ấp Bến Đình, Xã Nhuận Đức, Ho Chi Minh City, 71619, Vietnam"
+ },
+ "sg-war": {
+  "t": "War Remnants Museum",
+  "place": "Ho Chi Minh City",
+  "km_from_place": 0.9,
+  "name": "Highlands Coffee",
+  "type": "cafe",
+  "addr": "Highlands Coffee, 28, Vo Van Tan Street, Khu phố 3, Phường Xuân Hòa, Ho Chi Minh City, 72421, Vietnam"
+ },
+ "sg-ben": {
+  "t": "Ben Thanh market",
+  "place": "Ho Chi Minh City",
+  "km_from_place": 0.4,
+  "name": "",
+  "type": "florist",
+  "addr": "Phan Bội Châu, Khu phố 1, Ben Thanh, Ho Chi Minh City, 71009, Vietnam"
+ },
+ "sg-cafe": {
+  "t": "Cafe apartments at 42 Nguyen Hue",
+  "place": "Ho Chi Minh City",
+  "km_from_place": 0.5,
+  "name": "Cà Phê Boo",
+  "type": "cafe",
+  "addr": "Cà Phê Boo, 42, Nguyen Hue Boulevard, Khu phố 9, Saigon, Ho Chi Minh City, 80000, Vietnam"
+ },
+ "sg-cholon": {
+  "t": "Cholon (Chinatown)",
+  "place": "Ho Chi Minh City",
+  "km_from_place": 6.1,
+  "name": "Binh Tay Market",
+  "type": "marketplace",
+  "addr": "Binh Tay Market, 57A, Thap Muoi Street, Khu phố 5, Phường Bình Tây, Ho Chi Minh City, 73121, Vietnam"
+ },
+ "mk-float": {
+  "t": "Cai Rang floating market",
+  "place": "Mekong Delta",
+  "km_from_place": 4.7,
+  "name": "Cai Rang Floating Market",
+  "type": "marketplace",
+  "addr": "Cai Rang Floating Market, Lộ Vòng Cung, Phường An Bình, Cần Thơ, 94908, Vietnam"
+ },
+ "mk-canal": {
+  "t": "Small boat through coconut canals",
+  "place": "Mekong Delta",
+  "km_from_place": 82.7,
+  "name": "",
+  "type": "pier",
+  "addr": "Đường tỉnh 915B, Xã Vinh Kim, Vĩnh Long Province, Vietnam"
+ },
+ "mk-bike": {
+  "t": "Cycle the orchard islands",
+  "place": "Mekong Delta",
+  "km_from_place": 4.4,
+  "name": "",
+  "type": "watering_place",
+  "addr": "Hẻm Phà Cô Bắc, Bình Thủy, Phường Bình Thủy, Cần Thơ, 94108, Vietnam"
+ },
+ "mk-trasu": {
+  "t": "Tra Su forest by boat",
+  "place": "Mekong Delta",
+  "km_from_place": 96.4,
+  "name": "",
+  "type": "tower",
+  "addr": "Chau Doc - Can Tho - Soc Trang Expressway, Xã Thạnh Mỹ Tây, An Giang Province, 90613, Vietnam"
+ },
+ "mk-fruit": {
+  "t": "Fruit orchard lunch",
+  "place": "Mekong Delta",
+  "km_from_place": 45.0,
+  "name": "Nguyễn Văn Thâm",
+  "type": "residential",
+  "addr": "Nguyễn Văn Thâm, Cái Bè, Xã Cái Bè, Đồng Tháp Province, Vietnam"
+ },
+ "ct-gibbon": {
+  "t": "Gibbon walk at dawn",
+  "place": "Cat Tien National Park",
+  "km_from_place": 0.9,
+  "name": "Green Hope Lodge",
+  "type": "hotel",
+  "addr": "Green Hope Lodge, Đường tỉnh 774B, Nam Cát Tiên 1, Xã Nam Cát Tiên, Đồng Nai, 76813, Vietnam"
+ },
+ "ct-croc": {
+  "t": "Crocodile Lake trek",
+  "place": "Cat Tien National Park",
+  "km_from_place": 11.3,
+  "name": "Xã Đak Lua",
+  "type": "administrative",
+  "addr": "Xã Đak Lua, Đồng Nai, 76814, Vietnam"
+ },
+ "pq-cable": {
+  "t": "Hon Thom cable car",
+  "place": "Phu Quoc",
+  "km_from_place": 27.1,
+  "name": "Phú Quốc",
+  "type": "administrative",
+  "addr": "Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "pq-snorkel": {
+  "t": "Snorkel the An Thoi islands",
+  "place": "Phu Quoc",
+  "km_from_place": 24.1,
+  "name": "",
+  "type": "residential",
+  "addr": "5 An Thới, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "pq-sunset": {
+  "t": "Sunset Town and Kiss Bridge",
+  "place": "Phu Quoc",
+  "km_from_place": 22.9,
+  "name": "Trần Hưng Đạo",
+  "type": "service",
+  "addr": "Trần Hưng Đạo, Sun Premier Village Primavera, 5 An Thới, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "pq-beach": {
+  "t": "Sao Beach",
+  "place": "Phu Quoc",
+  "km_from_place": 21.4,
+  "name": "Câu Lạc Bộ Bãi Biển",
+  "type": "yes",
+  "addr": "Câu Lạc Bộ Bãi Biển, Gia Long, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "pq-night": {
+  "t": "Night market seafood",
+  "place": "Phu Quoc",
+  "km_from_place": 1.5,
+  "name": "Đường 30 Tháng 4",
+  "type": "primary",
+  "addr": "Đường 30 Tháng 4, 2 Dương Đông, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "pq-safari": {
+  "t": "Vinpearl Safari",
+  "place": "Phu Quoc",
+  "km_from_place": 14.1,
+  "name": "Vinpearl Safari",
+  "type": "zoo",
+  "addr": "Vinpearl Safari, Đường tỉnh 974, Gành Dầu, Phú Quốc, An Giang Province, 92516, Vietnam"
+ },
+ "cd-turtle": {
+  "t": "Watch sea turtles nest at night",
+  "place": "Con Dao",
+  "km_from_place": 8.7,
+  "name": "Bãi Bờ Đập",
+  "type": "locality",
+  "addr": "Bãi Bờ Đập, Đặc khu Côn Đảo, Ho Chi Minh City, 78807, Vietnam"
+ },
+ "cd-dive": {
+  "t": "Scuba and snorkel",
+  "place": "Con Dao",
+  "km_from_place": 14.2,
+  "name": "Mộ Cô Vân",
+  "type": "tomb",
+  "addr": "Mộ Cô Vân, Đặc khu Côn Đảo, Ho Chi Minh City, Vietnam"
+ },
+ "cd-history": {
+  "t": "Con Dao prison history",
+  "place": "Con Dao",
+  "km_from_place": 1.1,
+  "name": "Phu Phong Camp",
+  "type": "museum",
+  "addr": "Phu Phong Camp, Nguyễn Văn Cừ, Khu 8, Đặc khu Côn Đảo, Đất Dốc, Ho Chi Minh City, 78400, Vietnam"
+ }
+}

@@ -1,0 +1,1736 @@
+<title>Vietnam Pick Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: the map stays pinned on the left while the place guide scrolls on the right; phones stack header, map, guide. */
+:root{
+  --bg:#EAF0ED; --panel:#F7FAF8; --card:#FFFFFF; --sea:#C9DFDA; --land:#FBFCF7; --land-edge:#5F8C82;
+  --nbr:#DFE6E2; --nbr-edge:#BACAC4; --grid:#A9C6C0;
+  --ink:#10302A; --muted:#526E67; --line:#CBDAD5; --accent:#C2311B; --accent-ink:#FFFFFF;
+  --gold:#A87905; --gold-soft:#F6E8BD;
+  --north:#3A5EC2; --central:#C95C12; --coast:#7647BF; --south:#0B8574;
+  --great:#1F7D37; --good:#2C73A0; --mixed:#9F6A12; --poor:#B93226;
+  --font-display:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;
+  --font-body:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --tray-h:64px; --road:#CDBE9C; --road-major:#D99A45; --route:#2E4D46;
+  --lb-bg:rgba(5,13,11,.92); --lb-ink:#E6F1EC; --lb-muted:#A7C0B9; --lb-btn:#1B312C;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1614; --panel:#0F1F1C; --card:#132824; --sea:#0C2724; --land:#1A302B; --land-edge:#5D9186;
+    --nbr:#12221F; --nbr-edge:#21372F; --grid:#1D3D37;
+    --ink:#E3EFEA; --muted:#93ADA6; --line:#21403A; --accent:#FF6E52; --accent-ink:#1A0A06;
+    --gold:#EBBD4E; --gold-soft:#3A2F10;
+    --north:#86A2FF; --central:#FF9A4D; --coast:#B795FF; --south:#3FCDB6;
+    --great:#63D076; --good:#71BCE8; --mixed:#EBB052; --poor:#FF7D6E;
+    --road:#3F554D; --road-major:#9A7642; --route:#BFD8D0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1614; --panel:#0F1F1C; --card:#132824; --sea:#0C2724; --land:#1A302B; --land-edge:#5D9186;
+  --nbr:#12221F; --nbr-edge:#21372F; --grid:#1D3D37;
+  --ink:#E3EFEA; --muted:#93ADA6; --line:#21403A; --accent:#FF6E52; --accent-ink:#1A0A06;
+  --gold:#EBBD4E; --gold-soft:#3A2F10;
+  --north:#86A2FF; --central:#FF9A4D; --coast:#B795FF; --south:#3FCDB6;
+  --great:#63D076; --good:#71BCE8; --mixed:#EBB052; --poor:#FF7D6E;
+  --road:#3F554D; --road-major:#9A7642; --route:#BFD8D0;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.5;
+  padding-bottom:calc(var(--tray-h) + env(safe-area-inset-bottom,0px) + 16px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ic.fill{fill:currentColor;stroke:none}
+
+/* ---------- page grid ---------- */
+.app{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "map" "list";
+  gap:20px 32px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:20px 0;max-width:1500px;margin:0 auto}
+.head{grid-area:head;min-width:0}
+.mapcol{grid-area:map;min-width:0;display:flex;flex-direction:column;gap:10px}
+.list{grid-area:list;min-width:0}
+@media (min-width:920px){
+  .app{grid-template-columns:minmax(380px,46fr) minmax(0,54fr);grid-template-areas:"map head" "map list"}
+  .mapcol{grid-row:1 / span 2;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);align-self:start;
+    height:calc(100vh - var(--tray-h) - 40px);height:calc(100dvh - var(--tray-h) - 40px)}
+  .frame{flex:1;aspect-ratio:auto!important;max-height:none!important}
+}
+
+/* ---------- header ---------- */
+.eyebrow{font:500 12px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+h1{font:800 clamp(30px,4.2vw,46px)/1.02 var(--font-display);letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance}
+h1 .red{color:var(--accent)}
+.lede{max-width:62ch;margin:0 0 16px;color:var(--ink)}
+.steps{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:8px;align-items:baseline;font-size:14px;color:var(--muted)}
+.steps li::before{content:counter(s);font:600 12px/20px var(--font-mono);width:20px;height:20px;text-align:center;border-radius:50%;
+  background:var(--ink);color:var(--bg);flex:none}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:0 0 16px;background:var(--line);
+  border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.facts div{background:var(--panel);padding:10px 12px;min-width:0}
+@media (min-width:560px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts dt{font:600 20px/1.1 var(--font-display);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.facts dd{margin:3px 0 0;font-size:12.5px;color:var(--muted);line-height:1.35}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px;color:var(--muted);margin:0 0 4px;padding:0;list-style:none}
+.legend li{display:flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none;background:var(--rc,var(--muted))}
+.lg-pulse{width:14px;height:14px;border-radius:50%;border:2px solid var(--great);display:inline-block}
+.lg-gold{width:14px;height:14px;border-radius:50%;border:2.5px solid var(--gold);background:var(--gold-soft);display:inline-block}
+.lg-line{width:22px;height:0;border-top:2px solid var(--muted);display:inline-block}
+.lg-line.fl{border-top:2px dashed var(--accent)}
+.lg-line.bt{border-top:2px dotted var(--muted)}
+
+/* ---------- map column ---------- */
+.mapbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:4px;padding:3px;background:var(--panel);border:1px solid var(--line);border-radius:999px}
+.seg button{border:0;background:none;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:500;color:var(--muted);display:flex;align-items:center;gap:6px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.seg button .sw{width:8px;height:8px}
+.tourbtn{margin-left:auto;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:999px;
+  padding:6px 14px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:7px}
+.tourbtn[aria-pressed="true"]{background:transparent;color:var(--accent)}
+.frame{position:relative;width:100%;aspect-ratio:507/924;max-height:76vh;background:var(--sea);border-radius:16px;overflow:hidden;
+  border:1px solid var(--line);min-height:0}
+#map{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+#map.dragging{cursor:grabbing}
+.zoomctl{position:absolute;top:44px;right:10px;z-index:3;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;
+  background:color-mix(in srgb,var(--panel) 92%,transparent);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.zoomctl button{width:34px;height:34px;border:0;background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.zoomctl button+button{border-top:1px solid var(--line)}
+.zoomctl button:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.zoomctl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.scale{position:absolute;top:10px;right:10px;font:500 11px/1 var(--font-mono);color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);
+  padding:5px 7px;border-radius:6px;display:flex;flex-direction:column;gap:4px;align-items:flex-start;pointer-events:none}
+.scale i{display:block;height:5px;border:1.5px solid var(--ink);border-top:0}
+.cap{position:absolute;left:10px;right:10px;bottom:10px;background:color-mix(in srgb,var(--card) 94%,transparent);
+  border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 8px 28px rgba(0,0,0,.14);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);max-width:520px}
+.cap-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.cap-reg{font:600 11px/1 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--rc,var(--muted));display:flex;align-items:center;gap:5px}
+.cap-step{font:500 11px/1 var(--font-mono);color:var(--muted);margin-left:auto}
+.cap h2{font:700 19px/1.15 var(--font-display);margin:0;letter-spacing:-.01em}
+.cap h2 .vn{font:400 13px var(--font-body);color:var(--muted);margin-left:6px;letter-spacing:0}
+.cap p{margin:4px 0 0;font-size:13.5px;line-height:1.45;padding-right:18px}
+.cap p b{color:var(--great)}
+.cap-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.cap-x{position:absolute;top:8px;right:8px;border:0;background:none;color:var(--muted);padding:4px;border-radius:6px;display:flex}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* ---------- svg map ---------- */
+.sea{fill:var(--sea)}
+.grat line{stroke:var(--grid);stroke-width:.6;vector-effect:non-scaling-stroke;stroke-dasharray:2 4}
+.grat text{font:500 8px var(--font-mono);fill:var(--muted);opacity:.8}
+.nbr{fill:var(--nbr);stroke:var(--nbr-edge);stroke-width:.8;vector-effect:non-scaling-stroke}
+.ctry{font:600 10px var(--font-body);letter-spacing:.3em;fill:var(--muted);opacity:.55;text-anchor:middle}
+.vn-fill{fill:var(--land);animation:fadein 1.1s .5s both}
+.vn-draw{fill:none;stroke:var(--land-edge);stroke-width:1.2;stroke-dasharray:1;animation:draw 2.2s cubic-bezier(.5,0,.3,1) both,fadeout .4s 2.3s forwards}
+.vn-edge{fill:none;stroke:var(--land-edge);stroke-width:1.1;vector-effect:non-scaling-stroke;animation:fadein .4s 2.2s both}
+.regl{font:800 15px var(--font-display);letter-spacing:.22em;opacity:.38;animation:fadein 1s 1.4s both}
+#map.z-close .regl,#map.z-close .ctry{display:none}
+.net path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round;animation:fadein 1s 1.6s both}
+.rd-minor{stroke:var(--road);stroke-width:.6;opacity:.6}
+.rd-main{stroke:var(--road);stroke-width:1.1}
+.rd-major{stroke:var(--road-major);stroke-width:1.6}
+.leg{fill:none;vector-effect:non-scaling-stroke;stroke:var(--route);stroke-opacity:.55;stroke-width:1.6;stroke-linejoin:round;transition:stroke-opacity .2s,stroke-width .2s}
+.leg.loop{stroke:var(--north);stroke-dasharray:5 3;stroke-opacity:.75}
+.leg.boat{stroke-dasharray:2 3}
+.leg.flight{stroke:var(--accent);stroke-opacity:.5;stroke-dasharray:6 5;animation:flow 1.4s linear infinite,fadein .8s 2s both}
+.leg.road,.leg.boat{animation:fadein .8s 1.8s both}
+.leg.hot{stroke-opacity:1;stroke-width:2.4;stroke:var(--ink)}
+.leg.flight.hot{stroke:var(--accent)}
+.legs.dimmed .leg:not(.hot){stroke-opacity:.15}
+.leglbl{display:none;pointer-events:none}
+.leglbl.show{display:inline}
+.leglbl rect{fill:var(--card);stroke:var(--line)}
+.leglbl text{font:500 10.5px var(--font-mono);fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.leglbl.flight text{fill:var(--accent)}
+.pin{cursor:pointer;outline:none}
+.pin-in{animation:pop .55s cubic-bezier(.2,1.5,.4,1) var(--d,0ms) both;transition:opacity .25s}
+.pin .hit{fill:transparent}
+.pin .dot{stroke:var(--card);stroke-width:2;transition:transform .2s}
+.pin .ring{fill:none;stroke:none}
+.pin .pulse{fill:none;stroke:var(--great);stroke-width:2;animation:pulse 2.6s ease-out infinite;animation-delay:calc(var(--d,0ms) + 1.2s)}
+.pin .lbl{font:600 12px var(--font-body);fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+.pin.minor .lbl{display:none}
+#map.z-minor .pin.minor .lbl,.pin.minor.sel .lbl,.pin.minor:hover .lbl,.pin.minor.hotp .lbl{display:inline}
+.pin.picked .ring{fill:var(--gold-soft);stroke:var(--gold);stroke-width:2.5}
+.pin.sel .dot,.pin.hotp .dot{transform:scale(1.4)}
+.pin.sel .lbl{font-weight:800}
+.pin:focus-visible .dot{stroke:var(--accent);stroke-width:3}
+.pin.dim .pin-in{opacity:.22}
+.spot{display:none;cursor:pointer;outline:none}
+#map.z-spots .spot,.spot.on{display:inline}
+.spot .hit{fill:transparent}
+.spot .sd{fill:var(--card);stroke-width:2.2;transition:transform .2s}
+.spot.starred .sd{fill:var(--gold)}
+.spot .slbl{display:none;font:600 11px var(--font-body);fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.spot:hover .slbl,.spot.sel .slbl{display:inline}
+.spot.sel .sd{transform:scale(1.4);stroke-width:2.8}
+.measure{fill:none;stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:1 5;stroke-linecap:round}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes fadeout{to{opacity:0}}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes pulse{0%{transform:scale(1);opacity:.85}70%,100%{transform:scale(2.7);opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-22}}
+
+/* ---------- filters ---------- */
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0 10px;margin-top:6px;
+  display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line)}
+.filters .lab{font:500 11px/26px var(--font-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-right:2px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 10px 4px 8px;font-size:12.5px;font-weight:500;
+  display:inline-flex;align-items:center;gap:5px;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.clear{border-style:dashed;color:var(--muted)}
+@media (max-width:640px){
+  .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .filters::-webkit-scrollbar{display:none}
+  .filters .chip,.filters .lab{flex:none}
+}
+.fnote{font-size:12.5px;color:var(--muted);margin:8px 0 0;min-height:1.2em}
+
+/* ---------- regions & cards ---------- */
+.region{margin-top:30px;scroll-margin-top:70px}
+.rhead{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:start;padding-bottom:12px;margin-bottom:14px;border-bottom:2px solid var(--rc)}
+.rtitle{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rtitle .sw{width:14px;height:14px}
+.rhead h2{font:800 26px/1.1 var(--font-display);letter-spacing:-.02em;margin:0}
+.rcount{font:500 12px var(--font-mono);color:var(--muted)}
+.rwx{grid-column:1 / -1;margin:2px 0 0;font-size:14px;max-width:70ch}
+.rhub{grid-column:1 / -1;margin:0;font:500 12px var(--font-mono);color:var(--muted)}
+.rhead .btn{grid-column:2;grid-row:1}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.place{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 10px;scroll-margin-top:70px;transition:border-color .2s,box-shadow .2s}
+.place.sel{border-color:var(--rc);box-shadow:0 0 0 2px color-mix(in srgb,var(--rc) 40%,transparent)}
+.place.picked{border-color:color-mix(in srgb,var(--gold) 60%,var(--line))}
+.place.hidden{display:none}
+.ph{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.pname{border:0;background:none;padding:0;text-align:left;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0}
+.pname .sw{align-self:center}
+.ptitle{margin:0;min-width:0}
+.pname .pn{font:700 20px/1.15 var(--font-display);letter-spacing:-.01em}
+.pname:hover .pn{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.vn{font-size:13px;color:var(--muted)}
+.wx{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:3px 9px 3px 7px;border-radius:999px;white-space:nowrap;
+  color:var(--wc);background:color-mix(in srgb,var(--wc) 12%,transparent);border:1px solid color-mix(in srgb,var(--wc) 35%,transparent)}
+.wx-great{--wc:var(--great)} .wx-good{--wc:var(--good)} .wx-mixed{--wc:var(--mixed)} .wx-poor{--wc:var(--poor)}
+.famous{font-size:15px;margin:8px 0 10px;font-weight:500;max-width:68ch}
+.meta{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin:0 0 10px;font-size:13px}
+@media (min-width:560px){.meta{grid-template-columns:minmax(0,1.3fr) minmax(0,1.3fr) minmax(0,.7fr)}}
+.meta div{min-width:0}
+.meta dt{font:500 10.5px/1.4 var(--font-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.meta dd{margin:0;line-height:1.4}
+.exps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.exp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.exp:last-child{border-bottom:0}
+.exp.hidden{display:none}
+.exp-btn{border:0;background:none;padding:0;text-align:left;display:flex;gap:10px;align-items:flex-start;min-width:0}
+.star{width:22px;height:22px;flex:none;margin-top:1px;fill:none;stroke:var(--muted);stroke-width:1.4;stroke-linejoin:round;transition:transform .15s}
+.exp-btn:hover .star{stroke:var(--gold)}
+.exp-btn[aria-pressed="true"] .star{fill:var(--gold);stroke:var(--gold);transform:scale(1.08)}
+.exp-btn[aria-pressed="true"] .exp-t{color:var(--ink)}
+.exp-text{display:block;min-width:0}
+.exp-t{font-weight:600;font-size:14.5px}
+.exp-d{display:block;font-size:13px;color:var(--muted);line-height:1.4;margin-top:1px}
+.exp-x{display:block;font-size:12.5px;color:var(--ink);line-height:1.4;margin-top:3px}
+.exp-x b,.cap .x b{font:600 10.5px/1 var(--font-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin-right:4px}
+.cap .x{font-size:13px;margin-top:5px}
+.flag{display:inline-block;font:600 10.5px/1 var(--font-mono);letter-spacing:.03em;padding:3px 6px;border-radius:5px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.flag.wish{background:var(--gold-soft);color:var(--gold)}
+.flag.off{background:color-mix(in srgb,var(--poor) 14%,transparent);color:var(--poor)}
+.flag.check{background:color-mix(in srgb,var(--mixed) 16%,transparent);color:var(--mixed)}
+.exp-tags{display:flex;gap:3px;color:var(--muted);padding-top:3px}
+.exp-tags .ic{width:15px;height:15px}
+.who{grid-column:1 / -1;padding-left:32px;font-size:12px;color:var(--gold);font-weight:600}
+.showmap{margin:10px 0 4px}
+.exp.spotsel{background:color-mix(in srgb,var(--rc) 9%,transparent);border-radius:8px}
+.exp-links{grid-column:1 / -1;padding-left:32px;display:flex;gap:14px;flex-wrap:wrap}
+.lnk{border:0;background:none;padding:2px 0;font-size:12.5px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:4px;text-decoration:none;cursor:pointer}
+.lnk:hover{color:var(--ink);text-decoration:underline}
+.lnk .ic{width:14px;height:14px}
+.routes{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:3px;font-size:13px}
+.routes li{display:flex;align-items:center;gap:6px;flex-wrap:wrap;color:var(--ink)}
+.routes li .ic{color:var(--muted)}
+.cap-back{border:0;background:none;padding:0;font:600 12px var(--font-mono);color:var(--rc,var(--muted));cursor:pointer}
+.howto{margin:12px 0 0;padding-left:20px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}
+.howto a{color:var(--ink)}
+
+/* ---------- tools ---------- */
+.tool{margin-top:36px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+.tool h2{font:800 22px/1.15 var(--font-display);margin:0 0 4px;letter-spacing:-.015em}
+.tool p.sub{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.dist{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dist label{font:500 11px var(--font-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.dist select{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:14px;max-width:100%}
+.dout{margin:12px 0 0;font-size:14.5px}
+.dout strong{font:700 24px/1 var(--font-display);font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font:500 10.5px var(--font-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.notes{margin:28px 0 10px;font-size:12.5px;color:var(--muted);max-width:75ch}
+.notes p{margin:0 0 6px}
+
+/* ---------- tray & drawer ---------- */
+.tray{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);
+  box-shadow:0 -6px 24px rgba(0,0,0,.08);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tray-in{max-width:1500px;margin:0 auto;min-height:64px;box-sizing:border-box;display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:8px}
+.tsum{display:flex;flex-direction:column;min-width:0}
+.tsum strong{font:700 15px/1.2 var(--font-display)}
+.tsum span{font-size:12.5px;color:var(--muted)}
+.meter{flex:1;min-width:120px;max-width:320px}
+.mbar{position:relative;height:8px;border-radius:99px;background:var(--line);overflow:visible}
+.mbar .lo,.mbar .hi{position:absolute;left:0;top:0;bottom:0;border-radius:99px;transition:width .3s}
+.mbar .hi{background:color-mix(in srgb,var(--gold) 40%,transparent)}
+.mbar .lo{background:var(--gold)}
+.mbar .mark{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);left:calc(9 / 14 * 100%)}
+.mtext{font-size:11.5px;color:var(--muted);margin-top:4px;display:flex;justify-content:space-between;gap:8px}
+.status{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+.status.ok i{background:var(--great)} .status.warn i{background:var(--mixed)}
+.tray .btn.primary{margin-left:auto}
+.drawer{position:fixed;left:0;right:0;bottom:calc(var(--tray-h) + env(safe-area-inset-bottom,0px));z-index:19;max-height:68vh;overflow:auto;
+  background:var(--card);border-top:1px solid var(--line);box-shadow:0 -12px 40px rgba(0,0,0,.18)}
+.drawer-in{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px}
+.drawer h2{font:800 20px var(--font-display);margin:0 0 4px}
+.drawer .sub{margin:0 0 12px;font-size:13px;color:var(--muted)}
+.dgroup{margin:0 0 12px}
+.dgroup h3{font:700 15px var(--font-display);margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.dgroup ul{list-style:none;margin:0;padding:0}
+.dgroup li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}
+.rm{border:0;background:none;color:var(--muted);display:flex;padding:4px;border-radius:6px}
+.rm:hover{color:var(--poor)}
+.dact{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.copybox{width:100%;min-height:140px;margin-top:10px;font:12.5px/1.5 var(--font-mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.empty{color:var(--muted);font-size:14px}
+#gBox{margin:0 0 16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.gh{font:700 15px var(--font-display);margin:0 0 6px}
+.gpeople{font-size:13px;color:var(--muted);margin:0 0 8px}
+.gtop{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13.5px}
+.gtop li{display:flex;gap:8px;align-items:baseline}
+.gtop b{font:600 12px var(--font-mono);color:var(--gold);min-width:28px}
+.gtop span.n{color:var(--muted)}
+.namebox{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.namebox label{font:500 11px var(--font-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.namebox input{flex:1;min-width:0;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:15px}
+
+.shots{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding-left:32px;max-width:440px;margin-top:6px}
+.shot{border:0;padding:0;background:var(--line);border-radius:8px;overflow:hidden;aspect-ratio:3 / 2;display:block;cursor:zoom-in;min-width:0}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.shot:hover img{transform:scale(1.06)}
+.cap-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:9px;max-width:330px}
+.lb{position:fixed;inset:0;z-index:40;background:var(--lb-bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  padding-top:max(16px,env(safe-area-inset-top,0px));padding-bottom:max(16px,env(safe-area-inset-bottom,0px));
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lb figure{margin:0;width:min(960px,100%);display:flex;flex-direction:column;gap:10px;min-height:0}
+.lb img{width:100%;max-height:70vh;object-fit:contain;border-radius:10px}
+.lb figcaption{color:var(--lb-ink);font-size:14px;display:flex;flex-direction:column;gap:3px}
+.lb figcaption b{font:700 18px/1.2 var(--font-display)}
+.lb .credit{color:var(--lb-muted);font-size:12px}
+.lb .credit a{color:var(--lb-muted);text-decoration:underline}
+.lb-nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center}
+.lb-nav button{border:1px solid var(--lb-muted);background:var(--lb-btn);color:var(--lb-ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}
+.lb-nav button:disabled{opacity:.35;cursor:default}
+.lb-nav span{color:var(--lb-muted);font:500 12px var(--font-mono);min-width:44px;text-align:center}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+
+<div class="app">
+  <header class="head">
+    <p class="eyebrow">Trip planner · 3 friends · June–July 2027</p>
+    <h1>Vietnam <span class="red">Pick Map</span></h1>
+    <p class="lede">24 places in 4 regions. Each one shows what it is famous for, how June–July weather treats it, and how to get there. Star the things you want to do. Claude builds the plan only from your stars.</p>
+    <ol class="steps">
+      <li>Tap a pin or a place below</li>
+      <li>Star the activities you want</li>
+      <li>Press Review picks, then Copy list, and send it to the group</li>
+    </ol>
+    <dl class="facts">
+      <div><dt>1,650 km</dt><dd>from the north tip to the south tip</dd></div>
+      <div><dt>50 km</dt><dd>wide at the narrowest point, near Dong Hoi</dd></div>
+      <div><dt>3 hubs</dt><dd>Hanoi, Da Nang and Ho Chi Minh City airports</dd></div>
+      <div><dt>33 h</dt><dd>Hanoi to Saigon by train (1,726 km). Fly instead.</dd></div>
+    </dl>
+    <ul class="legend" aria-label="Map key">
+      <li><span class="sw" style="--rc:var(--north)"></span>North</li>
+      <li><span class="sw" style="--rc:var(--central)"></span>Central</li>
+      <li><span class="sw" style="--rc:var(--coast)"></span>Coast &amp; Highlands</li>
+      <li><span class="sw" style="--rc:var(--south)"></span>South</li>
+      <li><span class="lg-pulse"></span>Pulse: great weather in Jun–Jul</li>
+      <li><span class="lg-gold"></span>You starred something here</li>
+      <li><span class="lg-line"></span>Road route</li>
+      <li><span class="lg-line" style="border-top:2px solid var(--road)"></span>Main roads</li>
+      <li><span class="lg-gold" style="border-color:var(--muted);background:var(--card);width:11px;height:11px"></span>Activity spot (zoom in)</li>
+      <li><span class="lg-line bt"></span>Boat</li>
+      <li><span class="lg-line fl"></span>Flight</li>
+    </ul>
+  </header>
+
+  <section class="mapcol" aria-label="Map of Vietnam">
+    <div class="mapbar">
+      <div class="seg" id="zoomSeg" role="group" aria-label="Zoom to region"></div>
+      <button class="tourbtn" id="tourBtn" aria-pressed="false"></button>
+    </div>
+    <div class="frame" id="frame">
+      <svg id="map" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of Vietnam with 24 places"></svg>
+      <div class="scale" id="scale" aria-hidden="true"><span id="scaleTxt">100 km</span><i id="scaleBar" style="width:54px"></i></div>
+      <div class="zoomctl" id="zoomCtl" role="group" aria-label="Zoom the map">
+        <button type="button" data-zm="in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button>
+        <button type="button" data-zm="out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10"/></svg></button>
+        <button type="button" data-zm="fit" aria-label="Show all of Vietnam" title="Show all of Vietnam"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10"/></svg></button>
+      </div>
+      <div class="cap" id="cap" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <main class="list">
+    <div class="filters" id="filters" role="toolbar" aria-label="Filter places and activities"></div>
+    <p class="fnote" id="fnote"></p>
+    <div id="regions"></div>
+
+    <section class="tool" id="distTool">
+      <h2>How far is it?</h2>
+      <p class="sub">Pick two places. The map draws the line and gives the usual way to travel.</p>
+      <div class="dist">
+        <label for="dA">From</label><select id="dA"></select>
+        <label for="dB">To</label><select id="dB"></select>
+      </div>
+      <p class="dout" id="dOut"></p>
+    </section>
+
+    <section class="tool" id="gmTool">
+      <h2>Open it in Google Maps</h2>
+      <p class="sub">Export a map file with every place, activity spot, photo and road route. Import it once in Google My Maps. Then it shows in the Google Maps app and you can share it with friends.</p>
+      <div class="dact"><button class="btn primary" type="button" id="kmlAll"></button><button class="btn" type="button" id="kmlMine"></button><span class="status" id="kmlMsg"></span></div>
+      <ol class="howto">
+        <li>On a computer, open <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener">Google My Maps</a> and press <b>Create a new map</b>.</li>
+        <li>Press <b>Import</b> and pick the file <b>vietnam-trip.kml</b>.</li>
+        <li>On your phone, open Google Maps and go to <b>You → Maps</b>.</li>
+      </ol>
+    </section>
+
+    <section class="tool">
+      <h2>Main flights inside Vietnam</h2>
+      <p class="sub">Typical flight times. Domestic flights are cheap and frequent, so fly any leg over about 450 km.</p>
+      <div class="tablewrap"><table id="flights"><thead><tr><th>Between</th><th>And</th><th>Flight time</th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <div class="notes">
+      <p>Weather notes show the usual June–July pattern, not a forecast. Hoi An lantern nights in 2027: 18 June and 17 July. Da Nang fireworks festival 2027 dates are not out yet; in 2026 it ran from 30 May to 11 July.</p>
+      <p>Photos come from Wikimedia Commons. Tap a photo to see who took it and its license.</p>
+      <p>Roads: Natural Earth. Road routes and activity spots: © OpenStreetMap contributors (OSRM, Nominatim).</p>
+      <p>Road routes follow real roads. Flight lines show connections only. Times are typical and can change with traffic and weather.</p>
+      <p>In July 2025 Vietnam merged many provinces, so new maps can show new province names (for example, Hoi An is now part of Da Nang city). Town names did not change.</p>
+    </div>
+  </main>
+</div>
+
+<div class="drawer" id="drawer" hidden role="region" aria-label="Your picks">
+  <div class="drawer-in">
+    <h2>Your picks</h2>
+    <p class="sub" id="dSub"></p>
+    <div id="gBox" hidden><h3 class="gh">The group</h3><div id="gList"></div></div>
+    <div class="namebox"><label for="myName">Your name</label><input id="myName" type="text" maxlength="40" placeholder="So the group knows whose list it is" autocomplete="given-name"></div>
+    <div id="dList"></div>
+    <div class="dact">
+      <button class="btn primary" id="copyBtn"></button>
+      <button class="btn" type="button" id="kmlStars"></button>
+      <button class="btn" id="closeDrawer">Close</button>
+      <span class="status" id="copyMsg"></span>
+    </div>
+    <textarea class="copybox" id="copyBox" hidden readonly aria-label="Your picks as text"></textarea>
+  </div>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <figure><img id="lbImg" alt=""><figcaption><b id="lbT"></b><span id="lbP"></span><span class="credit" id="lbC"></span></figcaption></figure>
+  <div class="lb-nav"><button type="button" id="lbPrev">Previous</button><span id="lbN"></span><button type="button" id="lbNext">Next</button><button type="button" id="lbX">Close</button></div>
+</div>
+
+<div class="tray" id="tray">
+  <div class="tray-in">
+    <div class="tsum"><strong id="tCount">No picks yet</strong><span id="tNights">Star activities to start</span></div>
+    <div class="meter" aria-hidden="true">
+      <div class="mbar"><span class="hi" id="mHi"></span><span class="lo" id="mLo"></span><span class="mark"></span></div>
+      <div class="mtext"><span id="mText">10-day trip = 9 nights</span></div>
+    </div>
+    <span class="status" id="tStatus"><i></i><span>Picks save in this browser</span></span>
+    <button class="btn primary" id="openDrawer" aria-expanded="false" aria-controls="drawer"></button>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var SHEET_URL = /*SHEET_URL*/"";
+var GEO = /*GEO*/null;
+var PJ = GEO.proj, W = GEO.w, H = GEO.h, NS = "http://www.w3.org/2000/svg";
+function XY(lat, lon){ return [(lon - PJ.lon0) * PJ.k * PJ.s, (PJ.lat1 - lat) * PJ.s]; }
+var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+function $(s, el){ return (el || document).querySelector(s); }
+function $$(s, el){ return Array.prototype.slice.call((el || document).querySelectorAll(s)); }
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+
+var ICON = {
+  adventure:"M1.5 13.5 6 5l3 5 2-3 3.5 6.5Z",
+  water:"M1 6.5c1.2-1.4 2.3-1.4 3.5 0s2.3 1.4 3.5 0 2.3-1.4 3.5 0 2.3 1.4 3.5 0M1 10.5c1.2-1.4 2.3-1.4 3.5 0s2.3 1.4 3.5 0 2.3-1.4 3.5 0 2.3 1.4 3.5 0",
+  nature:"M3 13c0-6 4-10 10.5-10.5C13 9 9.5 13 3 13Zm0 0 6-6",
+  culture:"M1.5 6 8 2l6.5 4M3 6.5h10M4 6.5v6.5M12 6.5v6.5M8 6.5v6.5M2 13.5h12",
+  food:"M1.5 8h13a6.5 6.5 0 0 1-13 0ZM6 5.5c-.8-.9.8-1.6 0-2.5M9.5 5.5c-.8-.9.8-1.6 0-2.5",
+  night:"M2.5 2.5h11L8 8.5v5M5 13.5h6M4.5 4.7h7",
+  cafe:"M2.5 6h8.5v3.5a4.25 4.25 0 0 1-8.5 0ZM11 7h1.2a1.6 1.6 0 0 1 0 3.2H11M5 1.5v2M8 1.5v2",
+  chill:"M8 13.5S2 9.8 2 5.8a3 3 0 0 1 6-1.3 3 3 0 0 1 6 1.3c0 4-6 7.7-6 7.7Z",
+  photo:"M1.5 5h3l1.2-1.8h4.6L11.5 5h3v8h-13ZM8 11.2a2.3 2.3 0 1 0 0-4.6 2.3 2.3 0 0 0 0 4.6Z",
+  festival:"M8 1v2M5.5 3h5M4.5 4.2Q2.5 8 4.5 11.8h7Q13.5 8 11.5 4.2ZM8 4v7.8M6 13.5h4",
+  star:"M8 1.6l1.95 4.1 4.45.55-3.3 3.05.9 4.4L8 11.5l-4 2.2.9-4.4-3.3-3.05 4.45-.55Z",
+  sun:"M8 4.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8ZM8 .8v1.6M8 13.6v1.6M.8 8h1.6M13.6 8h1.6M2.9 2.9 4 4M12 12l1.1 1.1M2.9 13.1 4 12M12 4l1.1-1.1",
+  suncloud:"M5.6 3.4a3 3 0 0 1 4.9 2M6 .8v1M2.6 2.4l.8.8M1.2 6h1M4.5 13.5h7a2.75 2.75 0 0 0 .3-5.5 3.75 3.75 0 0 0-7.2 1 2.25 2.25 0 0 0-.1 4.5Z",
+  rain:"M4.5 9.5h7a2.75 2.75 0 0 0 .3-5.5 3.75 3.75 0 0 0-7.2 1 2.25 2.25 0 0 0-.1 4.5ZM5 11.5l-.8 2.5M8 11.5l-.8 2.5M11 11.5l-.8 2.5",
+  storm:"M4.5 9h7a2.75 2.75 0 0 0 .3-5.5 3.75 3.75 0 0 0-7.2 1 2.25 2.25 0 0 0-.1 4.5ZM8.5 9.5 6.5 12.5h3l-2 3",
+  play:"M4.5 2.8v10.4l8.6-5.2Z",
+  stop:"M4 4h8v8H4Z",
+  pin:"M8 15s5-4.7 5-8.5a5 5 0 0 0-10 0C3 10.3 8 15 8 15Zm0-6.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z",
+  copy:"M5.5 5.5h8v8h-8ZM10.5 5.5v-3h-8v8h3",
+  close:"M3.5 3.5l9 9M12.5 3.5l-9 9",
+  list:"M5.5 4h8M5.5 8h8M5.5 12h8M2.5 4h.01M2.5 8h.01M2.5 12h.01",
+  route:"M3.5 12.5c2.5 0 2.5-3 4.5-4.5s2-4.5 4.5-4.5M3.5 14a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM12.5 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z",
+  plane:"M14.5 1.5 1.5 7l5 2.2 2.3 5.3ZM6.5 9.2l8-7.7",
+  download:"M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11",
+  ext:"M9 2.5h4.5V7M13.5 2.5 7 9M11.5 9.5v4h-9v-9h4"
+};
+function icon(name, extra){ return '<svg class="ic' + (extra ? " " + extra : "") + '" viewBox="0 0 16 16" aria-hidden="true"><path d="' + ICON[name] + '"/></svg>'; }
+
+var TAGS = [
+  ["adventure","Adventure & rides"], ["water","Sea: dive, snorkel, beach"], ["nature","Nature & wildlife"],
+  ["culture","Old towns & history"], ["food","Food & markets"], ["cafe","Aesthetic cafes"], ["night","Bars & nightlife"],
+  ["chill","Slow & cute"], ["photo","Viral & photo spots"], ["festival","Festivals"]
+];
+/* Extra lines under an activity: tr = must-try items, wh = when to go or dates. */
+function extraHtml(e, cls){
+  return (e.tr ? '<span class="' + cls + '"><b>Must try</b>' + esc(e.tr) + '</span>' : '') +
+         (e.wh ? '<span class="' + cls + '"><b>When</b>' + esc(e.wh) + '</span>' : '');
+}
+var TAGNAME = {}; TAGS.forEach(function(t){ TAGNAME[t[0]] = t[1]; });
+var WX = { great:["Great in Jun–Jul","sun"], good:["Good in Jun–Jul","suncloud"], mixed:["Mixed in Jun–Jul","rain"], poor:["Poor in Jun–Jul","storm"] };
+
+var REGIONS = [
+  { id:"north", name:"North", hub:"Hub airport: Hanoi (HAN)", box:[102.7,19.85,108.1,23.55],
+    wx:"Hot (33–36°C), humid and rainy. The rice terraces are at their greenest. Storms can cancel bay cruises and close mountain roads." },
+  { id:"central", name:"Central", hub:"Airports: Da Nang (DAD), Hue (HUI), Dong Hoi (VDH), Quy Nhon (UIH)", box:[105.9,13.5,109.6,18.0],
+    wx:"The best region for June–July. Dry, sunny and hot (32–38°C), with a calm sea for boats and diving." },
+  { id:"coast", name:"Coast & Highlands", hub:"Airports: Nha Trang (CXR), Da Lat (DLI)", box:[107.4,10.6,109.6,12.7],
+    wx:"The coast is dry and the sea is calm, so diving is good. The hills around Da Lat are cool (17–24°C), with rain most afternoons." },
+  { id:"south", name:"South", hub:"Hub airport: Ho Chi Minh City (SGN)", box:[103.5,8.4,107.9,11.8],
+    wx:"Rainy season: hot (32–34°C), with a heavy shower most afternoons, often for about an hour. The Mekong has fruit season. Phu Quoc has rough sea." }
+];
+var RBY = {}; REGIONS.forEach(function(r){ RBY[r.id] = r; });
+
+/* lab: label side. r right, l left, ru right-up, ld left-down, b below */
+var PLACES = [
+ { id:"hanoi", r:"north", name:"Hanoi", vn:"Hà Nội", lat:21.028, lon:105.852, lab:"l", n:[1,2], wx:"mixed",
+   famous:"The capital. Old Quarter street food, beer corners, lakes and coffee culture.",
+   wxNote:"34–36°C and humid, with heavy afternoon storms. Walk the streets in the evening.",
+   access:"International airport (HAN). Most direct flights from India land here or in Ho Chi Minh City.",
+   exps:[
+    {id:"h-food", t:"Old Quarter street-food walk", d:"Bún chả, phở, bánh mì and egg coffee. Go at night with a local guide or on your own.", g:"food", w:1},
+    {id:"h-beer", t:"Bia hơi on Ta Hien beer street", d:"Cheap fresh beer on tiny plastic stools. Busy every night.", g:"night"},
+    {id:"h-walk", t:"Hoan Kiem Lake walking street", d:"Car-free from 7 pm Friday to midnight Sunday. Street games, music and families. Hours can change on holidays.", g:"chill"},
+    {id:"h-coffee", t:"Coffee crawl: egg, salt and coconut coffee", d:"Egg coffee began at Café Giảng in 1946. Try salt coffee and coconut coffee too. Cups cost about 25,000 to 65,000 VND.", g:"cafe food", w:1},
+    {id:"h-train", t:"Train Street cafes", d:"Cafes beside a live railway line. Trackside trade is not licensed, so access can change. Stay clear of the rails.", g:"cafe photo", f:"check"},
+    {id:"h-puppet", t:"Water puppet show", d:"A 50-minute traditional show at 57B Đinh Tiên Hoàng, by Hoan Kiem Lake. Tickets come in three seat tiers.", g:"culture"},
+    {id:"h-temple", t:"Temple of Literature", d:"A temple from 1070 that became Vietnam's first university.", g:"culture"},
+    {id:"h-roof", t:"Rooftop and jazz bars", d:"West Lake sunsets, and live jazz in the Old Quarter.", g:"night"},
+    {id:"h-lotusfest", t:"Hanoi Lotus Festival at West Lake", d:"Three days of lotus shows, lotus tea, crafts and an ao dai parade in Tay Ho. The 2026 edition ran 26 to 28 June.", g:"festival culture photo", wh:"Late June. 2026 ran 26–28 June; 2027 dates not out yet.", f:"check"},
+    {id:"h-lotus", t:"West Lake lotus ponds", d:"Lotus ponds around West Lake bloom from late May to September, with a peak in June. Go early, before the petals close.", g:"nature photo", wh:"Late May to September, best in June. Go before 10:00."},
+    {id:"h-longbien", t:"Long Biên Bridge at sunset", d:"A 1903 iron bridge with a rail line down the middle. Photographers come at sunrise and late afternoon. Free, open all day.", g:"photo culture", wh:"Open all day. Best at 05:30–07:00 or 16:30–18:00. Keep off the tracks."},
+    {id:"h-cafe-note", t:"The Note Coffee, wall of Post-its", d:"Walls, ceiling and tables are covered in notes left by guests. Write one and stick it up. The top floor looks over the lake.", g:"cafe photo chill", tr:"Cà phê trứng (egg coffee); coconut latte", wh:"Daily, about 07:00–23:00. 64 Lương Văn Can."},
+    {id:"h-cafe-loadingt", t:"Loading T Cafe, French villa", d:"A second-floor cafe in a French colonial villa in the Old Quarter. It is popular with visitors, so a wait is possible.", g:"cafe photo chill", tr:"Cà phê trứng (egg coffee); cà phê sữa chua (yogurt coffee); black coffee roasted with cinnamon", wh:"Daily. 8 Chân Cầm. Expect a wait at busy times."},
+    {id:"h-cafe-cong", t:"Cộng Cà Phê, coconut coffee", d:"Retro 1980s decor with green walls and low stools. The Nhà Thờ branch is by St Joseph's Cathedral. Try the coconut coffee.", g:"cafe photo chill", tr:"Cà phê cốt dừa (coconut coffee slush); drinks cost about 29,000 to 65,000 VND", wh:"Daily, about 07:30–23:30. Many branches; this one is by the cathedral."},
+    {id:"h-cafe-tranquil", t:"Tranquil Books & Coffee", d:"A quiet vintage book cafe with floor-to-ceiling shelves. People post the hot coconut coffee in a pink mug.", g:"cafe photo chill", tr:"Hot coconut coffee (cà phê cốt dừa nóng); cold brew with sấu (Vietnamese plum)", wh:"Daily 08:00–22:00. Open mic on Tuesday evenings."},
+    {id:"h-cafe-dinh", t:"Café Đinh, egg coffee near the lake", d:"A modest local cafe at 13 Đinh Tiên Hoàng, linked to the family behind egg coffee. Cups cost about 25,000 to 35,000 VND.", g:"cafe chill", tr:"Cà phê trứng (egg coffee)", wh:"Daily 07:00–22:00. 13 Đinh Tiên Hoàng."},
+    {id:"h-f-huonglien", t:"Bún chả Hương Liên (Obama's lunch)", d:"The bún chả shop where Obama and Bourdain ate in 2016. The Obama combo costs about 100,000 to 130,000 VND.", g:"food", tr:"Bún chả with nem hải sản (seafood spring roll) and a cold bia Hà Nội (Hanoi beer), as in the Obama combo", wh:"Daily, about 08:00–20:30. Quietest at 09:00–10:30 and 14:00–17:00. Cash only."},
+    {id:"h-f-phothin", t:"Phở Thìn Lò Đúc", d:"The original 1979 shop for phở tái lăn, with beef stir-fried in garlic first. A bowl was listed at 100,000 to 120,000 VND in 2026.", g:"food", tr:"Phở bò tái lăn (pho with garlic stir-fried beef)", wh:"About 06:00–21:00. 13 Lò Đúc is the original shop. Cash only."},
+    {id:"h-f-chacathanglong", t:"Chả Cá Thăng Long", d:"Turmeric catfish cooked at your table with dill and spring onion. One 140,000 VND set feeds two.", g:"food", tr:"Chả cá (turmeric catfish fried at the table) with bún (rice noodles), peanuts and herbs; ask for mắm tôm (shrimp paste); a cold Saigon beer", wh:"Daily 11:00–21:30. 6B Đường Thành."},
+    {id:"h-f-banhcuon", t:"Bánh cuốn Bà Hoành", d:"A family shop for Thanh Trì style steamed rice rolls at 66 Tô Hiến Thành. A portion is about 60,000 VND.", g:"food", tr:"Bánh cuốn (steamed rice rolls) with chả (pork roll) or thịt nướng (grilled pork belly); cà cuống (giant water bug) sauce if you ask", wh:"Daily 06:00–20:00. 66 Tô Hiến Thành."},
+    {id:"h-nightmkt", t:"Old Quarter weekend night market", d:"A 1 km car-free market from Hàng Đào to Đồng Xuân on Friday to Sunday evenings. Cheap snacks, souvenirs and bia hơi.", g:"night food", wh:"Friday to Sunday, about 18:00 to midnight."}
+ ]},
+ { id:"ninhbinh", r:"north", name:"Ninh Binh", vn:"Ninh Bình", lat:20.25, lon:105.93, lab:"r", n:[1,2], wx:"good",
+   famous:"Ha Long Bay on land: rowing boats through caves, between limestone peaks and rice fields.",
+   wxNote:"Hot but very green. In Tam Coc the rice turns gold in late May and early June.",
+   access:"From Hanoi: 100 km, about 2 h by road.",
+   exps:[
+    {id:"nb-boat", t:"Boat ride at Trang An or Tam Coc", d:"Tràng An takes 2.5 to 3.5 hours, about 250,000 to 300,000 VND. Tam Cốc takes 1.5 to 2 hours. Boats stop around 4 pm.", g:"nature chill"},
+    {id:"nb-mua", t:"Mua Cave viewpoint", d:"About 500 steps to a dragon statue and the best view of Tam Coc. Go at sunrise or sunset.", g:"adventure nature photo"},
+    {id:"nb-bike", t:"Cycle the rice-field lanes", d:"Flat, quiet lanes between the peaks.", g:"adventure chill"},
+    {id:"nb-hoalu", t:"Hoa Lu, the old capital", d:"Temples of Vietnam's 10th-century capital.", g:"culture"},
+    {id:"nb-food", t:"Goat meat and crispy burnt rice", d:"Thịt dê (goat meat) and cơm cháy (crispy burnt rice) are Ninh Binh's two famous dishes.", g:"food"},
+    {id:"nb-goldfest", t:"Tam Coc Golden Season Festival", d:"Held when the Tam Cốc rice turns gold. Product parades, folk songs and farm-life shows beside the Ngô Đồng River.", g:"festival nature photo", wh:"Usually late May to early June (2026: 23–31 May), so it may end before you arrive.", f:"check"},
+    {id:"nb-lotus", t:"Hang Mua lotus pond", d:"A lotus pond below Mua Cave, in bloom from late May to August and full in June. Go at 5 to 8 am. Entry was 100,000 VND in 2025.", g:"nature photo", wh:"Late May to August, full bloom in June. Go at 05:00–08:00."},
+    {id:"nb-baidinh", t:"Bái Đính Pagoda", d:"The largest Buddhist temple complex in Vietnam, with a 10 m bronze Buddha. Entry is free. An electric cart is 30,000 VND each way.", g:"culture photo", wh:"Daily, about 06:00–18:00. Allow 2–3 hours."}
+ ]},
+ { id:"halong", r:"north", name:"Ha Long & Lan Ha Bay", short:"Ha Long Bay", vn:"Vịnh Hạ Long", lat:20.86, lon:107.1, lab:"r", n:[1,2], wx:"mixed",
+   famous:"UNESCO bay with about 1,600 limestone islands. Overnight cruises and kayaks.",
+   wxNote:"Cruises run and the sea is warm, but storms can cancel trips at short notice. Storm season starts in June.",
+   access:"From Hanoi: about 150 km to Ha Long, 2.5 h on the expressway.",
+   exps:[
+    {id:"hl-cruise", t:"Overnight cruise in Lan Ha Bay", d:"Quieter than Ha Long Bay, with more swim and kayak stops. Sailings stop in storm warnings, so book a flexible fare.", g:"water nature chill"},
+    {id:"hl-kayak", t:"Kayak into lagoons and caves", d:"Paddle under rock arches into hidden lagoons. Trips stop in storm warnings, and June to August is storm season.", g:"adventure water"},
+    {id:"hl-climb", t:"Rock climbing on sea cliffs", d:"Guided climbs on Lan Ha's limestone, for beginners too.", g:"adventure", f:"check"},
+    {id:"hl-catba", t:"Cat Ba National Park hike", d:"A 2.5 km jungle trail to the Ngự Lâm peak lookout, 45 to 60 minutes up. Entry about 80,000 VND. June has leeches and rain.", g:"adventure nature"},
+    {id:"hl-cave", t:"Sung Sot (Surprise) Cave", d:"One of the biggest caves in the bay.", g:"nature"},
+    {id:"hl-bars", t:"Cat Ba town bars", d:"A small, lively bar street by the harbour.", g:"night"},
+    {id:"hl-quanlan", t:"Quan Lan Festival, boat races", d:"Two village teams stage a mock battle and a rowing race on Quan Lạn island. The main day is the 18th of the 6th lunar month.", g:"festival culture", wh:"About 13–22 July 2027, main day 21 July (lunar dates, not yet announced)."},
+    {id:"hl-vuifest", t:"VUI-Fest Ha Long night show", d:"Bai Chay night festival with food stalls, DJs and a 9 pm light and fireworks show. The show ticket is 50,000 VND.", g:"festival night food", wh:"Show at 21:00 nightly since April 2026. Check that it still runs in 2027.", f:"check"},
+    {id:"hl-f-gocbang", t:"Gốc Bàng bánh cuốn chả mực", d:"A street stall in Hồng Gai for steamed rice rolls with squid cake, Ha Long's signature dish. About 40,000 to 50,000 VND.", g:"food", tr:"Bánh cuốn chả mực (steamed rice rolls with hand-pounded squid cake); buy chả mực to take home", wh:"Alley 1, Nhà Hát Street, Hồng Gai. Opening hours not confirmed."}
+ ]},
+ { id:"sapa", r:"north", name:"Sapa", vn:"Sa Pa", lat:22.336, lon:103.844, lab:"l", n:[2,3], wx:"mixed",
+   famous:"Rice terraces, hill-tribe homestays, and Fansipan, the highest peak in Indochina (3,143 m).",
+   wxNote:"Rainy season. The terraces are very green, but clouds often hide the views. Cool, 18–25°C.",
+   access:"From Hanoi: 315 km, about 5.5 h by bus, or a night train to Lao Cai and 1 h by road.",
+   exps:[
+    {id:"sp-trek", t:"Trek the Muong Hoa valley", d:"1–2 days through rice terraces and villages, with a Hmong guide.", g:"adventure nature"},
+    {id:"sp-home", t:"Homestay with a Hmong or Red Dao family", d:"Home-cooked dinner and rice wine in a village.", g:"culture chill"},
+    {id:"sp-fan", t:"Fansipan cable car", d:"Cable car to near the top of Fansipan, 3,143 m, the highest peak in Indochina. Adult round trip is about 850,000 VND.", g:"nature adventure"},
+    {id:"sp-pass", t:"O Quy Ho Pass and Love Waterfall", d:"One of the four great mountain passes of the north.", g:"nature adventure", w:1},
+    {id:"sp-market", t:"Bac Ha Sunday market", d:"Colourful hill-tribe market on Sunday mornings. It is 100 km and about 3 hours from Sapa, so stay in Bac Ha on Saturday night.", g:"food culture"},
+    {id:"sp-summerfest", t:"Sa Pa Summer Festival", d:"Folk shows, khèn dances and culture days at the town square from late April to September. The 2026 edition opened 29 April.", g:"festival culture", wh:"Late April to September in 2026. The 2027 programme is not out yet.", f:"check"},
+    {id:"sp-church", t:"Sa Pa Stone Church and square", d:"A stone Gothic church on the town square, lit up at night. Free to see. Evening food stalls and shows on weekends.", g:"photo culture", wh:"Before 09:00 for fewer people, or after dark for the lights."}
+ ]},
+ { id:"hagiang", r:"north", name:"Ha Giang Loop", vn:"Hà Giang", lat:23.2, lon:105.35, lab:"r", n:[3,4], wx:"mixed",
+   famous:"Vietnam's most famous motorbike loop: Ma Pi Leng Pass, a karst plateau and the Nho Que River.",
+   wxNote:"Very green, with rain. Landslides can close roads after storms. Go with an experienced driver.",
+   access:"From Hanoi: 285 km, 6–7 h by sleeper bus. The loop itself is about 390 km.",
+   exps:[
+    {id:"hg-loop", t:"3–4 day motorbike loop with an easy rider", d:"A local driver rides, you sit behind. Foreigners may need a border permit (about 250,000 VND). June to August is wet and slippery.", g:"adventure nature", w:1},
+    {id:"hg-mpl", t:"Ma Pi Leng Pass", d:"A cliff road high above a deep green canyon.", g:"nature photo"},
+    {id:"hg-boat", t:"Boat on the Nho Que River", d:"About 250,000 VND for a boat through Tu San, one of the deepest canyons in Southeast Asia. Go when it is not crowded.", g:"nature water"},
+    {id:"hg-party", t:"Homestay nights with the group", d:"Dinner, karaoke and corn wine with riders from other groups.", g:"night culture"},
+    {id:"hg-dongvan", t:"Dong Van old quarter and market", d:"Old stone houses and a Sunday market for the hill tribes.", g:"culture food"},
+    {id:"hg-lungcu", t:"Lung Cu flag tower", d:"Near the northern tip of Vietnam.", g:"culture"},
+    {id:"hg-buckwheat", t:"Buckwheat Flower Festival, Dong Van", d:"Pink buckwheat fields across the stone plateau, with a festival in Dong Van. It is held in late October and November.", g:"festival nature photo", wh:"October to November.", f:"off"}
+ ]},
+ { id:"mucangchai", r:"north", name:"Mu Cang Chai", vn:"Mù Cang Chải", lat:21.85, lon:104.09, lab:"l", minor:1, n:[1,2], wx:"mixed",
+   famous:"The most dramatic rice terraces in Vietnam, and paragliding at Khau Pha Pass.",
+   wxNote:"In June the terraces fill with water and shine like mirrors. Golden rice comes in late September.",
+   access:"From Hanoi: 285 km, 6–7 h by road.",
+   exps:[
+    {id:"mcc-terraces", t:"Walk the La Pan Tan terraces", d:"Flooded mirror terraces from late May to mid June, then deep green in July. La Pán Tẩn and Mam Xoi are the main viewpoints.", g:"nature photo"},
+    {id:"mcc-para", t:"Paraglide at Khau Pha Pass", d:"The main season is September–October. Ask the operators about June.", g:"adventure", f:"check"},
+    {id:"mcc-goldfest", t:"Mu Cang Chai Golden Season Festival", d:"Late September rice harvest, with a paragliding festival over the golden terraces. Not possible in June or July.", g:"festival adventure photo", wh:"Late September to October.", f:"off"}
+ ]},
+ { id:"puluong", r:"north", name:"Pu Luong", vn:"Pù Luông", lat:20.47, lon:105.17, lab:"l", minor:1, n:[2,2], wx:"good",
+   famous:"A quiet nature reserve: bamboo homestays, rice terraces and water wheels.",
+   wxNote:"Green and fresh, with some rain.",
+   access:"From Hanoi: 140 km, about 3.5 h by road.",
+   exps:[
+    {id:"pl-trek", t:"Trek between Thai villages", d:"Easy village trails past terraces and water wheels. July is wet and slippery, so June is the safer month.", g:"adventure nature"},
+    {id:"pl-stay", t:"Bamboo eco-lodge with a pool", d:"Slow days with a view over the valley.", g:"chill"},
+    {id:"pl-ride", t:"Scooter the valley road", d:"A quiet road with very little traffic.", g:"adventure chill"}
+ ]},
+ { id:"bangioc", r:"north", name:"Ban Gioc Waterfall", short:"Ban Gioc Falls", vn:"Thác Bản Giốc", lat:22.855, lon:106.723, lab:"r", minor:1, n:[2,3], wx:"good",
+   famous:"The biggest waterfall in Vietnam, on the China border.",
+   wxNote:"The rainy season gives the strongest flow. June–September is the time to see it full.",
+   access:"From Hanoi: 310 km, 6–7 h by road. Best on a 2–3 day Cao Bang loop.",
+   exps:[
+    {id:"bg-raft", t:"Bamboo raft to the foot of the falls", d:"Feel the spray from the biggest waterfall in Vietnam.", g:"nature water"},
+    {id:"bg-cave", t:"Nguom Ngao Cave", d:"A large cave a short drive from the falls.", g:"nature"},
+    {id:"bg-loop", t:"Cao Bang loop by motorbike or car", d:"2–3 days of mountain roads and quiet valleys.", g:"adventure", w:1}
+ ]},
+ { id:"phongnha", r:"central", name:"Phong Nha", short:"Phong Nha caves", vn:"Phong Nha – Kẻ Bàng", lat:17.59, lon:106.28, lab:"l", n:[2,3], wx:"great",
+   famous:"The world's biggest caves, inside a UNESCO jungle national park.",
+   wxNote:"Dry season means cave season. Many caves close from September to December for floods.",
+   access:"Fly Hanoi → Dong Hoi (1 h 15 min), then 45 min by road. From Hue: 210 km, about 4 h.",
+   exps:[
+    {id:"pn-dark", t:"Dark Cave: zipline, kayak and mud bath", d:"Zipline over the river, swim into the cave, then bathe in mud in the dark.", g:"adventure water", w:1},
+    {id:"pn-paradise", t:"Paradise Cave", d:"31 km long. Walk a boardwalk through huge halls of stalactites.", g:"nature"},
+    {id:"pn-boat", t:"Boat into Phong Nha Cave", d:"A river boat goes deep inside the mountain.", g:"nature chill"},
+    {id:"pn-bonglai", t:"Bong Lai valley by bicycle or scooter", d:"Farm stays, a duck farm and a pub with a swimming hole.", g:"chill adventure"},
+    {id:"pn-tulan", t:"Tu Lan cave trek and swim", d:"1–2 days of jungle trekking and swimming through river caves.", g:"adventure nature water", w:1},
+    {id:"pn-hangen", t:"Hang En overnight expedition", d:"Camp inside Hang En, one of the world's largest caves. 2 days, about 9.5 million VND. Book early.", g:"adventure nature"},
+    {id:"pn-sondoong", t:"Son Doong, the world's largest cave", d:"4-day trek, about USD 3,000. 2027 slots are reported sold out. Watch for cancellations or book 2028.", g:"adventure", f:"check"}
+ ]},
+ { id:"hue", r:"central", name:"Hue", vn:"Huế", lat:16.4637, lon:107.5909, lab:"l", n:[2,2], wx:"great",
+   famous:"The old imperial capital: a walled citadel, royal tombs and the best food in central Vietnam.",
+   wxNote:"Dry but very hot (often 36–38°C). See the sights before 10:00 and after 16:00.",
+   access:"From Da Nang: 100 km. 2 h through the tunnel, or a half day over the Hai Van Pass. Own airport (HUI).",
+   exps:[
+    {id:"hu-citadel", t:"Imperial City", d:"The walled palace of the last royal family, 1802–1945.", g:"culture", w:1},
+    {id:"hu-tombs", t:"Royal tombs", d:"Khai Dinh, Minh Mang and Tu Duc, in gardens outside the city.", g:"culture"},
+    {id:"hu-dragon", t:"Dragon boat to Thien Mu Pagoda", d:"A slow ride on the Perfume River.", g:"chill culture"},
+    {id:"hu-food", t:"Hue food crawl", d:"Bún bò Huế, bánh khoái and small steamed rice cakes.", g:"food", tr:"Bún bò Huế (spicy beef noodle soup), cơm hến (clam rice), bánh khoái (crispy crepe), bánh bèo (small steamed rice cakes)", w:1},
+    {id:"hu-lagoon", t:"Sunset at Tam Giang lagoon", d:"Fishing nets, stilt houses and seafood, 30 min from town.", g:"nature chill"},
+    {id:"hu-night", t:"Walking street and riverside bars", d:"The south bank comes alive after dark.", g:"night"},
+    {id:"hu-dmz", t:"DMZ day trip and Vinh Moc tunnels", d:"War history at the old border line.", g:"culture"},
+    {id:"hu-festweek", t:"Hue International Festival Week", d:"Street shows and parades at Hue's heritage sites. Dates are published: 6 to 10 June 2027.", g:"festival culture night", wh:"6–10 June 2027 (published). The programme is not out yet."},
+    {id:"hu-light", t:"Hue International Light Festival", d:"Light art along the Perfume River and Truong Tien Bridge. Dates are published: 11 to 13 June 2027.", g:"festival night photo", wh:"11–13 June 2027 (published), in the evenings."},
+    {id:"hu-wonder", t:"Hue Wonderverse Music Fest", d:"Music festival in Hue, 28 August to 1 September 2027. Falls after your trip, noted for a later visit.", g:"festival night", wh:"28 August to 1 September 2027.", f:"off"},
+    {id:"hu-lotus", t:"Tinh Tam Lake lotus season", d:"White lotus peak in June. A 3-day lotus festival ran 19 to 21 June in 2026. 2027 dates not out yet.", g:"nature photo festival", wh:"Peak in June. Go just after sunrise. 2026 festival: 19–21 June."},
+    {id:"hu-thanhtoan", t:"Thanh Toan tile-roofed bridge", d:"A covered bridge over 250 years old in rice fields east of Hue. Open 24 hours, entry about 30,000. VND", g:"photo culture chill", wh:"Open all day. Morning for the market, evening for the lights."},
+    {id:"hu-thuytien", t:"Thuy Tien Lake abandoned water park", d:"Old dragon shaped water park on a pine hill, 10 km from Hue. Now a free community park. Skip the old slides.", g:"photo adventure", wh:"Daytime only. Paths are slippery after rain."},
+    {id:"hu-tan", t:"tan. cafe on Dinh Tien Hoang", d:"Modern cafe near the citadel that young locals like. Known for corn coffee and a coconut coffee with banana chips.", g:"cafe photo chill", tr:"Cà phê bắp (corn coffee), Banutfee (coconut coffee with banana chips and coconut)", wh:"86 Đinh Tiên Hoàng. Check opening hours before you go."},
+    {id:"hu-banhkhoai", t:"Lạc Thiện", d:"Family restaurant near the citadel for bánh khoái, Hue's crispy crepe, and grilled pork skewers.", g:"food", tr:"Bánh khoái (crispy Hue crepe), nem lụi (grilled pork skewers)", wh:"Daily, about 10:00–21:30. 6 Đinh Tiên Hoàng."},
+    {id:"hu-bunbo", t:"Bún bò Huế Bà Tuyết", d:"Busy bún bò shop at 47 Nguyen Cong Tru with a spicy lemongrass broth. Open about 07:00 to 22:00.", g:"food", tr:"Bún bò Huế (spicy beef and pork noodle soup)", wh:"Daily, about 07:00–22:00. 47 Nguyễn Công Trứ."}
+ ]},
+ { id:"haivan", r:"central", name:"Hai Van Pass", vn:"Đèo Hải Vân", lat:16.19, lon:108.13, lab:"l", minor:1, n:[0,0], wx:"great",
+   famous:"One of the most beautiful coast roads in Asia, between Hue and Da Nang.",
+   wxNote:"Clear views on most days.",
+   access:"30 km north of Da Nang. Ride it on the way between Da Nang and Hue.",
+   exps:[
+    {id:"hv-ride", t:"Ride the pass by motorbike or jeep", d:"With a driver, so you only enjoy the view. Stop at the old hilltop fort.", g:"adventure nature", w:1},
+    {id:"hv-langco", t:"Swim at Lang Co lagoon and beach", d:"Calm, clear water at the foot of the pass.", g:"water chill"},
+    {id:"hv-elephant", t:"Elephant Springs", d:"A jungle stream with rock pools for a swim. Busy at weekends, so go on a weekday morning.", g:"nature water"}
+ ]},
+ { id:"danang", r:"central", name:"Da Nang", vn:"Đà Nẵng", lat:16.054, lon:108.22, lab:"ru", n:[2,3], wx:"great",
+   famous:"Beach city with nightlife, Ba Na Hills, and the fireworks festival in June–July.",
+   wxNote:"Calm sea and sun. Surf season is September–March only.",
+   access:"International airport (DAD). The main hub for the centre.",
+   exps:[
+    {id:"dn-fire", t:"International Fireworks Festival", d:"Saturday night shows. The 2026 edition ran 30 May to 11 July. Seats 1 to 4 million VND. 2027 dates not out yet.", g:"festival night", w:1},
+    {id:"dn-bana", t:"Ba Na Hills", d:"Cable car, the Golden Bridge held by giant hands, and an alpine coaster.", g:"adventure photo", w:1},
+    {id:"dn-sontra", t:"Son Tra peninsula", d:"See rare red-shanked douc langurs and the Lady Buddha.", g:"nature", w:1},
+    {id:"dn-para", t:"Tandem paraglide from Son Tra", d:"Fly over the beach with a pilot from the Son Tra summit. About 1.2 to 2 million VND, wind permitting.", g:"adventure"},
+    {id:"dn-marble", t:"Marble Mountains", d:"Climb into caves and pagodas inside marble hills.", g:"culture adventure"},
+    {id:"dn-beach", t:"My Khe beach", d:"Swim, paddle board, or watch the sunrise.", g:"water chill"},
+    {id:"dn-surf", t:"Surf lessons", d:"Waves come only from September to March.", g:"water", w:1, f:"off"},
+    {id:"dn-dragon", t:"Dragon Bridge show", d:"The bridge breathes fire and water at 21:00, normally Friday to Sunday. Check the night before.", g:"chill night photo"},
+    {id:"dn-bars", t:"An Thuong bars and rooftop bars", d:"The main bar area, near the beach.", g:"night"},
+    {id:"dn-market", t:"Con Market and Han Market", d:"Street food and snacks, fast and cheap.", g:"food", w:1},
+    {id:"dn-sunfest", t:"Sun Fest at Ba Na Hills", d:"A summer-long season of shows, craft beer and flower gardens on the hill. The 2027 edition is not announced yet.", g:"festival night", wh:"All summer in 2026. 2027 dates not out yet.", f:"check"},
+    {id:"dn-jardin", t:"Le Jardin D'Amour flower gardens", d:"Nine themed gardens with 100+ flower kinds, including summer hydrangeas. Open 08:00 to 19:00 at Ba Na Hills.", g:"nature photo", wh:"Daily 08:00–19:00. Best at 08:00–10:00 or 15:00–17:00."},
+    {id:"dn-pinkchurch", t:"Da Nang Cathedral (Pink Church)", d:"Pink Gothic church with a rooster weather vane in the city centre. Free. Use the Yen Bai side gate.", g:"photo culture", wh:"Visits Monday–Saturday 08:00–11:30 and 13:30–16:30. Dress modestly."},
+    {id:"dn-marina", t:"Son Tra Marina Cafe", d:"Santorini style cafe with white domes and blue shutters by the sea. Go before 08:30, it is busy after 09:00.", g:"cafe photo", tr:"Cà phê sữa đá (iced milk coffee), cà phê muối (salt coffee), cà phê cốt dừa (coconut coffee)", wh:"About 07:00–21:30. Go before 08:30."},
+    {id:"dn-xliii", t:"XLIII Specialty Coffee", d:"Specialty coffee with big windows and an outdoor koi pond. Popular for photos.", g:"cafe photo chill", tr:"Specialty arabica coffee (cà phê specialty)", wh:"422 Ngô Thì Sĩ. Check opening hours before you go."},
+    {id:"dn-miquang1a", t:"Mì Quảng 1A", d:"A shop built around Da Nang's noodle dish. Michelin listed. At 1A Hai Phong Street.", g:"food", tr:"Mì Quảng đặc biệt (special bowl: pork, shrimp, chicken, egg)", wh:"1A Hải Phòng Street. Walk-ins only."},
+    {id:"dn-banhxeo", t:"Bánh xèo Bà Dưỡng", d:"Crispy pancakes with a rich peanut sauce, down an alley at K280/23 Hoang Dieu. Michelin listed, often full.", g:"food", tr:"Bánh xèo (crispy pancake), nem lụi (grilled pork skewers)", wh:"Daily, about 09:00–21:30. Go outside meal times."},
+    {id:"dn-bunchaca", t:"Bún chả cá 109", d:"Fish cake noodle soup with a sweet and sour pineapple and tomato broth. Michelin Bib Gourmand. Cash only.", g:"food", tr:"Bún chả cá (fish cake noodle soup), with extra crab balls or tuna cake", wh:"Daily 06:00–22:00. 109 Nguyễn Chí Thanh. Cash only."}
+ ]},
+ { id:"hoian", r:"central", name:"Hoi An", vn:"Hội An", lat:15.877, lon:108.327, lab:"ld", n:[3,3], wx:"great",
+   famous:"UNESCO old trading town of lanterns, tailors, cafes and rice fields.",
+   wxNote:"Hot and dry. The old town is best before 08:00 and after 17:00.",
+   access:"From Da Nang airport: 30 km, about 45 min.",
+   exps:[
+    {id:"ha-lantern", t:"Lantern Festival (full-moon night)", d:"Lights go down, lanterns go up, and candles float on the river. 18 June and 17 July 2027.", g:"festival chill culture", w:1},
+    {id:"ha-old", t:"Old town at sunrise", d:"Empty streets and yellow walls before 08:00.", g:"culture chill photo", w:1},
+    {id:"ha-cafes", t:"Cafe hopping", d:"Rooftop cafes, coconut coffee and quiet courtyards.", g:"cafe chill", w:1},
+    {id:"ha-boat", t:"Candle-lit river boat", d:"Float a lantern on the Thu Bon River at dusk.", g:"chill"},
+    {id:"ha-basket", t:"Basket boat in the coconut forest", d:"Round bamboo boats in Cam Thanh, with spinning boatmen.", g:"water chill"},
+    {id:"ha-cycle", t:"Cycle Tra Que herb village", d:"Rice fields, buffalo and vegetable gardens.", g:"chill adventure"},
+    {id:"ha-cook", t:"Cooking class with a market tour", d:"Buy the food at the market, then cook it.", g:"food"},
+    {id:"ha-tailor", t:"Tailor-made clothes in 24 h", d:"Pick a cloth, get measured, collect the next day.", g:"chill"},
+    {id:"ha-lanternmake", t:"Make your own lantern", d:"A 1–2 h workshop. You keep the lantern.", g:"chill culture"},
+    {id:"ha-market", t:"Night market and street food", d:"Cao lầu noodles and the famous bánh mì.", g:"food", w:1},
+    {id:"ha-myson", t:"My Son temple ruins", d:"Hindu Cham temples from the 4th to 13th century, 1 h away.", g:"culture"},
+    {id:"ha-anbang", t:"An Bang beach bars", d:"Sunset drinks with your feet in the sand.", g:"night chill water"},
+    {id:"ha-bougain", t:"Bougainvillea in the old town", d:"Pink and orange blooms spill over the yellow walls. Peak March to June, strong in May and June.", g:"photo culture", wh:"Best March–June, early in the morning."},
+    {id:"ha-faifo", t:"Faifo Coffee rooftop", d:"Rooftop over the old town's red tile roofs, at 130 Tran Phu. Busy, so go early or near sunset.", g:"cafe photo", tr:"Faifo Special coffee, cà phê dừa (coconut coffee)", wh:"From 08:00 (07:30 Friday–Sunday) to 21:30. 130 Trần Phú."},
+    {id:"ha-reaching", t:"Reaching Out Teahouse", d:"Quiet tea house with antique teapots and soft light, staffed by people who are deaf or hard of hearing.", g:"cafe chill culture", tr:"Trà sen (lotus tea), trà gừng (ginger tea), homemade cookies", wh:"About 08:00–20:00. 131 Trần Phú."},
+    {id:"ha-banhmi", t:"Bánh Mì Phượng", d:"Hoi An's most famous bánh mì stall, at 2B Phan Chu Trinh. About 30,000 to 45,000 VND each.", g:"food", tr:"Bánh mì thập cẩm (mixed pork and pâté, about 40,000 VND)", wh:"Daily 06:30–21:00. 2B Phan Châu Trinh."},
+    {id:"ha-caulau", t:"Cao Lầu Thanh", d:"Old family shop for cao lầu, Hoi An's own noodle dish. Thick noodles, pork, greens and crackers.", g:"food", tr:"Cao lầu (Hoi An noodles with pork and crackers, about 40,000 VND)", wh:"Daily, about 06:30–13:30. 26 Thái Phiên."},
+    {id:"ha-comga", t:"Cơm gà Bà Buội", d:"Old Hoi An chicken rice shop at 22 Phan Chu Trinh. Come around 11:00 to find a seat.", g:"food", tr:"Cơm gà xé (shredded chicken rice, about 55,000 VND), cháo gà (chicken porridge), cao lầu", wh:"About 10:30–20:00. 22 Phan Châu Trinh. Arrive around 11:00."},
+    {id:"ha-memories", t:"Hoi An Memories show", d:"A one hour night show with about 500 performers on an island by the old town. Starts 20:00. Closed Tuesdays.", g:"night culture", wh:"Show 20:00–21:00, closed Tuesdays. Tickets about 400,000–1,200,000 VND."}
+ ]},
+ { id:"cham", r:"central", name:"Cham Islands", vn:"Cù Lao Chàm", lat:15.95, lon:108.51, lab:"r", minor:1, n:[0,1], wx:"great",
+   famous:"A marine reserve 18 km off Hoi An. Snorkel and dive on coral reefs.",
+   wxNote:"Boats run from March to September. June–August is the calmest time.",
+   access:"From Hoi An: 20–30 min by speedboat from Cua Dai.",
+   exps:[
+    {id:"ch-snorkel", t:"Snorkel on the coral reefs", d:"Reef fish, corals and clear water.", g:"water nature", w:1},
+    {id:"ch-dive", t:"Scuba: try dive or fun dives", d:"No licence needed for a try dive. The reef is good, not world class.", g:"water nature", w:1},
+    {id:"ch-stay", t:"Night on the island", d:"A quiet village homestay after the day boats leave.", g:"chill"}
+ ]},
+ { id:"lyson", r:"central", name:"Ly Son Island", short:"Ly Son", vn:"Đảo Lý Sơn", lat:15.38, lon:109.12, lab:"r", minor:1, n:[1,2], wx:"great",
+   famous:"A volcanic island with crater views, garlic fields and clear water.",
+   wxNote:"Calm sea in summer, so the boats run.",
+   access:"From Da Nang: 145 km (about 2.5 h) to Sa Ky port, then 30 min by speedboat.",
+   exps:[
+    {id:"ls-crater", t:"Thoi Loi crater and To Vo rock arch", d:"Volcano views and a sunset arch.", g:"nature adventure"},
+    {id:"ls-be", t:"Snorkel at Be Island", d:"Be Island has better reefs than the main island. Boats leave the west port 07:00 to 10:00.", g:"water"},
+    {id:"ls-food", t:"Seafood and Ly Son garlic", d:"Fresh seafood and dishes with Ly Son garlic, which is small and strong. Try garlic products as gifts.", g:"food"}
+ ]},
+ { id:"quynhon", r:"central", name:"Quy Nhon", vn:"Quy Nhơn", lat:13.776, lon:109.223, lab:"r", n:[2,2], wx:"great",
+   famous:"A calm beach city with few tourists, empty coves and cheap seafood.",
+   wxNote:"Dry and sunny, with a calm sea.",
+   access:"From Hoi An: about 290 km, 5–6 h by road. Own airport (UIH).",
+   exps:[
+    {id:"qn-kyco", t:"Ky Co beach and Hon Kho snorkelling", d:"Turquoise cove at Ky Co. Snorkel at Hon Kho, which has the better reef. Boats run April to September.", g:"water", w:1},
+    {id:"qn-eogio", t:"Eo Gio cliff walk at sunrise", d:"A cliff path above the sea. Go at sunrise, before the coaches at 07:00. No swimming. Entry 22,000 to 40,000. VND", g:"nature"},
+    {id:"qn-ganh", t:"Ganh Da Dia basalt rocks", d:"Columns of volcanic rock, 2 h south.", g:"nature photo"},
+    {id:"qn-food", t:"Seafood by the beach", d:"Fresh and cheap, with few tourists.", g:"food"},
+    {id:"qn-cham", t:"Twin Towers", d:"Cham brick towers from the 12th century.", g:"culture"},
+    {id:"qn-summerfest", t:"Quy Nhon summer tourism festival", d:"Opening concert, art kites and beach events in June. The 2026 festival opened on 20 June. 2027 dates not out yet.", g:"festival night chill", wh:"Opens in June (2026: 20 June). 2027 dates not out yet.", f:"check"}
+ ]},
+ { id:"nhatrang", r:"coast", name:"Nha Trang", vn:"Nha Trang", lat:12.238, lon:109.196, lab:"r", n:[2,3], wx:"great",
+   famous:"The best-value scuba diving in Vietnam, islands, mud baths and a big night scene.",
+   wxNote:"Dry season (January–August), calm sea and good visibility.",
+   access:"Cam Ranh airport (CXR), 35 km away. From Quy Nhon: 215 km, about 4 h.",
+   exps:[
+    {id:"nt-dive", t:"Scuba and PADI courses, Nha Trang Bay", d:"Diving at Hon Mun is limited since 2022. Ask the school which sites are open. PADI courses take 3 to 4 days.", g:"water nature", w:1, f:"check"},
+    {id:"nt-snorkel", t:"Island-hopping snorkel trip", d:"Coral, fish and a beach lunch.", g:"water", w:1},
+    {id:"nt-vin", t:"VinWonders island", d:"Cable car over the sea to a theme park and water park.", g:"adventure"},
+    {id:"nt-mud", t:"Hot mineral mud bath", d:"Mud and hot-spring pools.", g:"chill"},
+    {id:"nt-ponagar", t:"Po Nagar towers", d:"Cham temples still in use today.", g:"culture"},
+    {id:"nt-night", t:"Beach bars and night market", d:"The busiest night scene on the coast.", g:"night food"},
+    {id:"nt-seafest", t:"Nha Trang Sea Festival", d:"Beach festival with a street carnival, concerts and fireworks. 2026 edition: 17-19 Jul. 2027 dates are not out yet.", g:"festival night", wh:"June or July in recent years (2026: 17–19 July). 2027 dates not out yet.", f:"check"},
+    {id:"nt-ponagar-fest", t:"Po Nagar (Tháp Bà) Festival", d:"Cham and Vietnamese festival at the towers, with robe changing, lantern release and folk shows. 26-29 Apr 2027.", g:"festival culture", wh:"26–29 April 2027 (20th–23rd day of the 3rd lunar month).", f:"off"},
+    {id:"nt-honchong", t:"Hòn Chồng rocks", d:"Stacked granite boulders by the sea. Free and open all day. Best at sunrise or sunset, with cafes on the slope.", g:"photo nature chill", tr:"Cà phê phin (phin coffee) and fresh fruit juice at Hòn Chồng Cafe", wh:"Open all day, free. Best at sunrise or sunset."},
+    {id:"nt-longson", t:"Long Sơn Pagoda white Buddha", d:"Big white Buddha on a hill, up 152 steps. Free, open 06:00 to 18:00, with views over the city.", g:"culture photo", wh:"Daily 06:00–18:00, free."},
+    {id:"nt-sailing", t:"Sailing Club beach bar and cafe", d:"Beachfront cafe by day and party spot at night, with live music and fire shows. Open 10:00 to 02:00.", g:"cafe night chill", tr:"Cocktails and cold beer on the sand, plus seafood plates", wh:"Daily 10:00–02:00. 72–74 Trần Phú."},
+    {id:"nt-nem", t:"Nem nướng Đặng Văn Quyên", d:"Ninh Hòa-style grilled pork rolls since 1987. Wrap them in rice paper with herbs. Meals about 55,000-120,000 VND.", g:"food", tr:"Nem nướng Ninh Hòa (grilled pork rolls), bún cá Ninh Hòa, nem chua to take home", wh:"About 07:00–21:00. The original shop is at 16A Lãn Ông."},
+    {id:"nt-laccanh", t:"Bò nướng Lạc Cảnh", d:"Beef marinated with honey and spices, grilled at your table over hot embers. Dishes cost 35,000-275,000 VND.", g:"food", tr:"Bò nướng (grilled beef), chả tôm nướng mía (shrimp paste on sugarcane), cơm chiên muối ớt (chili-salt fried rice), lươn đùm (eel)", wh:"Daily 10:00–23:00. 44 Nguyễn Bỉnh Khiêm."},
+    {id:"nt-buncha", t:"Bún cá and bún sứa Nguyên Loan", d:"Fish cake and jellyfish noodle soup, the Nha Trang breakfast. Bowls cost about 45,000-60,000 VND.", g:"food", tr:"Bún chả cá (fish cake noodles), bún sứa (jellyfish noodles)", wh:"Opens about 05:00, best for breakfast. 123 Ngô Gia Tự."}
+ ]},
+ { id:"dalat", r:"coast", name:"Da Lat", vn:"Đà Lạt", lat:11.94, lon:108.458, lab:"l", n:[2,3], wx:"mixed",
+   famous:"A cool hill town of pine forests, waterfalls, canyoning and the best cafes in Vietnam.",
+   wxNote:"Sunny mornings, rain most afternoons. Cool, 17–24°C. Canyoning can stop after heavy rain.",
+   access:"Own airport (DLI). From Nha Trang: 135 km, about 3.5 h.",
+   exps:[
+    {id:"dl-canyon", t:"Canyoning", d:"Abseil down waterfalls and jump into pools. Da Lat's top adventure.", g:"adventure water", w:1},
+    {id:"dl-coaster", t:"Datanla Falls alpine coaster", d:"A rail ride down through the pine forest.", g:"adventure"},
+    {id:"dl-cafe", t:"Cafe hopping in the pines", d:"Hillside and pine-forest cafes with valley views. Drinks cost about 40,000-80,000 VND.", g:"cafe chill", w:1},
+    {id:"dl-market", t:"Night market food", d:"Grilled rice paper (bánh tráng nướng) and hot soy milk.", g:"food", w:1},
+    {id:"dl-jeep", t:"Jeep and hike up Langbiang mountain", d:"Jeeps stop at Radar Hill viewpoint, about 15 min up. The summit is a 2.5 km walk beyond. Jeep about 120,000 VND each.", g:"adventure nature", w:1},
+    {id:"dl-crazy", t:"Crazy House", d:"A fairy-tale house you can walk through.", g:"culture photo"},
+    {id:"dl-farms", t:"Flower and strawberry farms", d:"Vạn Thành is the main flower-growing area, with greenhouses and roses. Strawberry and coffee farms are nearby.", g:"chill nature"},
+    {id:"dl-bars", t:"100 Roofs maze bar", d:"A maze of tunnels and stairs with a rooftop garden. Open until midnight. You must order a drink to go in.", g:"night"},
+    {id:"dl-flowerfest", t:"Da Lat Flower Festival", d:"Big flower show with jazz and a street carnival, held in December every two years. 11th edition planned 19-31 Dec 2026.", g:"festival nature photo", wh:"December, every 2 years. The next one is likely in December 2028.", f:"off"},
+    {id:"dl-flowerpark", t:"Da Lat Flower Park", d:"City garden by Xuân Hương Lake with giant flower arches and art displays. Roses, hydrangeas, lavender and orchids grow here.", g:"nature photo chill", wh:"Open daily, quietest in the morning. Hydrangeas bloom May–October."},
+    {id:"dl-hydrangea", t:"Trại Mát hydrangea fields", d:"Hillside hydrangea garden with photo stairs, about 2 ha. Season is May to October, so June-July is good. Ticket about 15,000-20,000 VND.", g:"nature photo", wh:"Blooms May–October. Open 07:00–17:00."},
+    {id:"dl-valley", t:"Valley of Love gardens", d:"Heart-shaped lake and flower gardens north of town. Entry about 30,000 VND. Best light at 08:00-10:00.", g:"nature photo chill", wh:"Best light at 08:00–10:00."},
+    {id:"dl-caudat", t:"Cầu Đất tea hill", d:"Tea hills with wind turbines, a wooden bridge and a container cafe, 23 km out. Go at dawn for clouds. Entry is free.", g:"photo nature chill", wh:"Hill open 07:30–17:00. For clouds, be there at 05:30–06:30."},
+    {id:"dl-linhphuoc", t:"Linh Phước (Bottle) Pagoda", d:"Pagoda covered in mosaic, with a 49 m dragon made of beer bottles. Free entry. Best after 15:30 for warm light.", g:"culture photo", wh:"About 08:00–17:00. Cover shoulders and knees. 8 km from town."},
+    {id:"dl-clay", t:"Clay Sculpture Tunnel", d:"Clay carvings of Da Lat's history, with a hydrangea garden. Open 07:00-17:00. Entry about 60,000 VND or more.", g:"culture photo", wh:"Daily 07:00–17:00. Entry 60,000–120,000 VND."},
+    {id:"dl-station", t:"Da Lat Railway Station", d:"Art Deco station from 1938 with old train cars. A 7 km tourist train runs to Trại Mát.", g:"culture photo", wh:"Best light at 07:00–09:00. You need a train ticket for the platform."},
+    {id:"dl-tuimoto", t:"Túi Mơ To cafe", d:"Hillside cafe with a white daisy garden and a valley view that is best at night. Drinks about 45,000-70,000 VND.", g:"cafe photo chill", tr:"Choco dừa (coconut chocolate), latte, cà phê Việt (Vietnamese coffee)", wh:"Daily 07:30–21:30. Best from sunset, for the valley lights."},
+    {id:"dl-binhminhoi", t:"Bình Minh Ơi, sunrise cafe", d:"Opens at 04:30 for sunrise and cloud views over the valley. White daisy garden. Drinks about 70,000-80,000 VND.", g:"cafe photo", tr:"Cà phê (coffee) with bánh mì xíu mại (meatball baguette) for breakfast", wh:"Daily 04:30–22:00. Arrive before sunrise for the clouds."},
+    {id:"dl-still", t:"Still Cafe, Japanese style", d:"Japanese-style cafe in the Still Dalat complex, with a Totoro photo spot and a bamboo grove. Drinks 40,000-79,000 VND.", g:"cafe photo", tr:"Trà (tea), cà phê (coffee), handmade pastries", wh:"Daily 08:00–22:00. 59 Nguyễn Trãi."},
+    {id:"dl-melinh", t:"Mê Linh Coffee Garden", d:"Large garden with photo spots, live music and a civet coffee area. Prices are high: a coffee cost 110,000 VND in 2025.", g:"cafe photo", tr:"Americano, trà atiso (artichoke tea)", wh:"About 06:30–17:00. In Tà Nung, about 20 km from town."},
+    {id:"dl-banhcan", t:"Bánh căn Cây Bơ", d:"Mini rice cakes grilled over charcoal with quail egg and xíu mại sauce. A Da Lat breakfast and snack at 56 Tăng Bạt Hổ.", g:"food", tr:"Bánh căn xíu mại (rice cakes with meatball sauce), quail egg (trứng cút)", wh:"56 Tăng Bạt Hổ. Opening hours not confirmed."},
+    {id:"dl-nem", t:"Nem nướng Bà Hùng", d:"Grilled pork rolls you wrap in rice paper with herbs. Several branches use this name, so check Maps. About 200,000 VND for two.", g:"food", tr:"Nem nướng (grilled pork rolls) with rice paper, herbs and sweet-sour dip", wh:"Several branches use this name. Check the address on Google Maps."},
+    {id:"dl-banhtrang", t:"Bánh tráng nướng, 112 Nguyễn Văn Trỗi", d:"Top-listed stall for Da Lat's grilled rice paper. Open 12:30 to 23:00. Prices 10,000-50,000 VND.", g:"food night", tr:"Bánh tráng nướng with egg, scallion, sausage, dried beef and cheese", wh:"Daily 12:30–23:00. More stalls on the same street."},
+    {id:"dl-lauga", t:"Lẩu gà lá é Tao Ngộ", d:"Chicken hot pot with lá é leaves, a Da Lat favourite. About 200,000 VND for two.", g:"food", tr:"Lẩu gà lá é (chicken hot pot with lá é leaves)", wh:"Two addresses are listed. Check Google Maps before you go."}
+ ]},
+ { id:"muine", r:"coast", name:"Mui Ne", vn:"Mũi Né", lat:10.933, lon:108.287, lab:"l", n:[1,2], wx:"good",
+   famous:"Red and white sand dunes, a fishing village and kitesurfing.",
+   wxNote:"Mostly dry. Kitesurfing season is November–April.",
+   access:"From Ho Chi Minh City: 195 km, about 3 h. From Da Lat: 155 km, about 4 h.",
+   exps:[
+    {id:"mn-dunes", t:"Sunrise jeep or ATV on the White Dunes", d:"Big dunes and a lake. Leave at 04:30 for sunrise.", g:"adventure", w:1},
+    {id:"mn-red", t:"Sandboarding on the Red Dunes", d:"Best at sunset.", g:"adventure"},
+    {id:"mn-fairy", t:"Fairy Stream walk", d:"Walk barefoot up a shallow stream past red rock.", g:"nature chill"},
+    {id:"mn-fish", t:"Fishing village at dawn", d:"Colourful boats at the village entrance and a small morning market for fresh seafood. Go at dawn.", g:"culture"},
+    {id:"mn-kite", t:"Kitesurf lessons", d:"Wind is usually best Nov to Apr. June and July are lighter, so ask the school about wind before you book.", g:"water", f:"check"},
+    {id:"mn-food", t:"Seafood on Bo Ke street", d:"Pick live seafood and they cook it. Try mực một nắng (sun-dried squid) on the Bờ Kè strip in Hàm Tiến.", g:"food"},
+    {id:"mn-cau-ngu", t:"Phan Thiet Whale (Cầu Ngư) Festival", d:"Fishermen's festival with a sea boat parade, lantern release and street food. 2026 ran 1-8 Aug. 2027 dates not out.", g:"festival culture", wh:"Early August in recent years (2026: 1–8 August). 2027 dates not out yet.", f:"check"},
+    {id:"mn-goicamai", t:"Gỏi cá mai Vân Anh", d:"Raw mai fish salad wrapped in rice paper, a Phan Thiết dish. Open about 09:00 to 21:45.", g:"food", tr:"Gỏi cá mai (mai fish salad), also cá trích (herring) and cá suốt", wh:"Daily 09:00–21:45. 19 Huỳnh Thúc Kháng."}
+ ]},
+ { id:"hcmc", r:"south", name:"Ho Chi Minh City", vn:"Sài Gòn", lat:10.776, lon:106.7, lab:"l", n:[2,2], wx:"mixed",
+   famous:"Fast, loud and fun: rooftop bars, street food, war history and the best nightlife in Vietnam.",
+   wxNote:"Hot (32–34°C), with a heavy shower most afternoons, often for about 1 h.",
+   access:"International airport (SGN). The main hub for the south.",
+   exps:[
+    {id:"sg-moto", t:"Night street-food tour by motorbike", d:"Ride pillion with a local guide to street-food spots. Tours last 3 to 4.5 hours and cost about US$58 to 82.", g:"food adventure", w:1},
+    {id:"sg-bui", t:"Bui Vien walking street", d:"Loud bars and music until late. Closed to traffic on weekend nights, about 19:00 to 02:00.", g:"night"},
+    {id:"sg-roof", t:"Rooftop bars", d:"City views from bars 20+ floors up.", g:"night"},
+    {id:"sg-cuchi", t:"Cu Chi tunnels", d:"Crawl through war tunnels at Ben Dinh, about 55 km out. Allow a half day. Entry is about 110,000 to 135,000 VND.", g:"culture adventure"},
+    {id:"sg-war", t:"War Remnants Museum", d:"Hard, but important history.", g:"culture"},
+    {id:"sg-ben", t:"Ben Thanh market", d:"Food stalls by day, a street-food market by night.", g:"food", w:1},
+    {id:"sg-cafe", t:"Cafe apartments at 42 Nguyen Hue", d:"An old block full of small cafes and shops.", g:"cafe photo", w:1},
+    {id:"sg-cholon", t:"Cholon (Chinatown)", d:"Temples, markets and dim sum.", g:"culture food"},
+    {id:"sg-fruitfest", t:"Southern Fruit Festival at Suoi Tien", d:"Fruit market, parades and night shows at Suoi Tien park. In 2026 it ran 31 May to 30 Aug. Durian and rambutan are in season.", g:"festival food", wh:"Early June to August (2026: 31 May–30 August). 2027 dates not out yet."},
+    {id:"sg-fete", t:"Fête de la Musique in Saigon", d:"Free live music at about 15 bars, cafes and halls, run by the French Institute. In 2026 it was 20 to 21 June.", g:"festival night", wh:"The weekend around 21 June (2026: 20–21 June). 2027 dates not out yet."},
+    {id:"sg-nghinhong", t:"Nghinh Ong whale festival, Can Gio", d:"Sea procession, boat parade and fireworks at Can Gio. In 2025 it ran 5 to 7 Oct. It is a long ride from the city.", g:"festival culture", wh:"Mid-September 2027 (lunar dates, not yet announced).", f:"off"},
+    {id:"sg-tandinh", t:"Tan Dinh Church, the pink church", d:"A pink church at 289 Hai Ba Trung that is a top photo stop for visitors. Morning light, about 8 to 10, gives the best colour.", g:"photo culture", wh:"Best light at 08:00–10:00. 289 Hai Bà Trưng."},
+    {id:"sg-skyview", t:"Landmark 81 SkyView", d:"Vietnam's highest viewing deck, floors 79 to 81. Go from about 16:00 for sunset and city lights. Combo tickets are 220,000 to 500,000 VND.", g:"photo night", wh:"Daily, about 09:00–22:00. Go from 16:00 for the sunset."},
+    {id:"sg-postoffice", t:"Saigon Central Post Office", d:"French colonial hall with an arched steel and glass roof and two big old maps. Free to enter, open about 7:00 to 19:00.", g:"photo culture", wh:"Daily, about 07:00–19:00. Free."},
+    {id:"sg-workshop", t:"The Workshop Coffee", d:"Loft cafe up a stair on Ngo Duc Ke, with high ceilings, big windows and a long bar. Known for pour-over and clarified espresso.", g:"cafe chill", tr:"Pour-over (V60) and clarified espresso (cà phê espresso lọc)", wh:"Daily, about 08:00–20:30. 2nd floor, 27 Ngô Đức Kế."},
+    {id:"sg-okkio", t:"OKKIO Cafe above Ben Thanh market", d:"Vintage upstairs cafe with a red spiral staircase and windows over Ben Thanh market. A popular photo corner near the market.", g:"cafe photo", tr:"Egg coffee (cà phê trứng), Citrus Garden cold brew, Topaz Date coffee", wh:"Daily, about 07:30–20:00. 2nd floor, 120–122 Lê Lợi."},
+    {id:"sg-vintage", t:"The Vintage Emporium, Tan Dinh", d:"Brunch cafe on a quiet street, with antique decor, soft jazz and a pink latte. Open only until mid-afternoon.", g:"cafe photo", tr:"Pink latte (no caffeine), avocado toast, fresh juice", wh:"Daily, about 08:00–16:00. 95B Nguyễn Văn Thủ."},
+    {id:"sg-cong", t:"Cộng Cà Phê, Ly Tu Trong", d:"Retro cafe with army-green walls and a wartime theme. Best known for its frozen coconut coffee. Busy in the evening.", g:"cafe photo", tr:"Cà phê cốt dừa (coconut coffee)", wh:"26 Lý Tự Trọng. Busy in the evening."},
+    {id:"sg-runbean", t:"The Running Bean, Mac Thi Buoi", d:"A four-level cafe in a lane near Nguyen Hue, with indoor and outdoor seating. Quieter upstairs. Known for coconut drinks.", g:"cafe chill", tr:"Coconut matcha, toasted coconut latte, kombucha", wh:"Daily, about 07:30–22:00. Lane at 33–39 Mạc Thị Bưởi."},
+    {id:"sg-huynhhoa", t:"Bánh mì Huỳnh Hoa", d:"The famous loaded baguette with pate, butter and cold cuts. Long queues, mostly 18:00 to 20:30. Rolls are about 40,000 to 80,000 VND.", g:"food", tr:"Bánh mì thập cẩm (the classic loaded roll with pâté, chả lụa, giò thủ, ham and butter)", wh:"Daily, about 06:00–22:00. Queues are longest at 18:00–20:30."},
+    {id:"sg-bghien", t:"Cơm tấm Ba Ghiền", d:"Broken rice with a very large grilled pork rib. A Michelin Bib Gourmand pick in Phu Nhuan, a short taxi ride from the centre.", g:"food", tr:"Cơm tấm sườn (grilled pork chop), cơm thập cẩm (the full plate), extra mỡ hành (spring onion oil), rau má (pennywort juice)", wh:"84 Đặng Văn Ngữ, Phú Nhuận. Check opening hours before you go."},
+    {id:"sg-phohoa", t:"Phở Hòa Pasteur", d:"One of the best known phở shops in the city, with a Michelin Bib Gourmand. It opens early and stays open to the evening.", g:"food", tr:"Phở tái nạm (rare beef and flank), phở gân (tendon), with quẩy (fried dough sticks)", wh:"Daily, about 06:00–22:30. 260C Pasteur."},
+    {id:"sg-ocoanh", t:"Ốc Oanh, Vinh Khanh street", d:"A busy snail and seafood grill on Saigon's famous shellfish street. Michelin Plate. Open late, cash only.", g:"food night", tr:"Ốc (snails), càng ghẹ rang muối ớt (salt-chilli crab claws), bạch tuộc nướng (grilled octopus), chân gà nướng", wh:"Evenings until late. 534 Vĩnh Khánh. Cash only."},
+    {id:"sg-banhxeo46a", t:"Bánh xèo 46A", d:"Big crispy rice pancakes with shrimp, pork and sprouts, wrapped in herbs. Michelin Bib Gourmand. About 110,000 to 180,000 VND (2024).", g:"food", tr:"Bánh xèo đặc biệt (special, with shrimp and egg), gỏi cuốn (fresh rolls)", wh:"46A Đinh Công Tráng. Check opening hours before you go."},
+    {id:"sg-hongphat", t:"Hủ tiếu Nam Vang Hồng Phát", d:"Phnom Penh style noodle soup, run by the same family since 1975. A Michelin Bib Gourmand pick in District 3.", g:"food", tr:"Hủ tiếu Nam Vang (pork, liver and prawn noodle soup), chả giò tôm cua (crab and prawn rolls), sủi cảo chiên (fried dumplings)", wh:"389–391 Võ Văn Tần. Check opening hours before you go."}
+ ]},
+ { id:"mekong", r:"south", name:"Mekong Delta", vn:"Cần Thơ · Bến Tre", lat:10.045, lon:105.747, lab:"l", n:[1,2], wx:"good",
+   famous:"River life: floating markets, fruit orchards, canals and homestays.",
+   wxNote:"Rain most afternoons, but June–August is fruit season.",
+   access:"From Ho Chi Minh City: 175 km to Can Tho, about 3.5 h.",
+   exps:[
+    {id:"mk-float", t:"Cai Rang floating market", d:"Boats sell fruit and noodle soup. Busiest about 5:30 to 7:30, so go at sunrise. It is smaller than in older photos.", g:"food culture", w:1},
+    {id:"mk-canal", t:"Small boat through coconut canals", d:"Ben Tre's narrow green canals.", g:"nature chill"},
+    {id:"mk-bike", t:"Cycle the orchard islands", d:"Stay in a homestay by the river.", g:"chill adventure"},
+    {id:"mk-trasu", t:"Tra Su forest by boat", d:"A flooded cajuput forest near Chau Doc, seen by boat. Greenest when the water is high, from September to November.", g:"nature", f:"check"},
+    {id:"mk-fruit", t:"Fruit orchard lunch", d:"Durian, rambutan and mangosteen are in season.", g:"food"},
+    {id:"mk-bachuaxu", t:"Ba Chua Xu festival, Chau Doc", d:"UNESCO-listed festival at Sam Mountain with a bathing ceremony and a statue procession. Huge crowds. Ends on 1 June in 2027.", g:"festival culture", wh:"27 May–1 June 2027 (lunar dates), main day 30 May. It may end before you arrive.", f:"check"},
+    {id:"mk-okombok", t:"Ok Om Bok and Ngo boat races, Soc Trang", d:"Khmer moon festival with rowing races on the Maspero canal. Lanterns on the water at night. Held around November each year.", g:"festival culture", wh:"About 11–13 November 2027 (full moon of the 10th lunar month).", f:"off"},
+    {id:"mk-lotus", t:"Dong Thap Muoi lotus fields", d:"Pink lotus fields with boat rides and wooden bridges. Lotus bloom from June to November. About 150 km from Ho Chi Minh City.", g:"nature photo", wh:"June to November. Go early in the morning."},
+    {id:"mk-sadec", t:"Sa Dec flower village", d:"The flower capital of the Mekong. Peak is December to January. In June to July expect only roses, orchids and bonsai.", g:"nature photo", wh:"Best from late December to January. In June–July, mainly roses and orchids.", f:"check"}
+ ]},
+ { id:"cattien", r:"south", name:"Cat Tien National Park", short:"Cat Tien", vn:"Cát Tiên", lat:11.42, lon:107.43, lab:"r", minor:1, n:[1,2], wx:"mixed",
+   famous:"Lowland jungle with gibbons, a crocodile lake and night safaris.",
+   wxNote:"Wet and green, with leeches on the trails.",
+   access:"From Ho Chi Minh City: 150 km, about 4 h.",
+   exps:[
+    {id:"ct-gibbon", t:"Gibbon walk at dawn", d:"Dawn trek with a ranger to a listening post. You hear the gibbons before you see them. About 650,000 VND.", g:"nature", w:1},
+    {id:"ct-night", t:"Night safari", d:"A 2-hour spotlight drive from about 18:30. Often deer, civets, porcupines and wild boar. About 180,000 VND.", g:"nature adventure"},
+    {id:"ct-croc", t:"Crocodile Lake trek", d:"9 km by bike or jeep, then 5 km on foot to Bau Sau. Muddy with leeches in the wet season. Permit 60,000 VND.", g:"adventure nature", f:"check"},
+    {id:"ct-bike", t:"Cycle the jungle road", d:"Rent a bike for about 80,000 VND a day and ride the forest road. Walk the last stretch to the giant Tung tree.", g:"adventure"}
+ ]},
+ { id:"phuquoc", r:"south", name:"Phu Quoc", vn:"Phú Quốc", lat:10.23, lon:103.96, lab:"b", n:[3,3], wx:"poor",
+   famous:"An island of beaches, a 7.9 km cable car over the sea, and sunset bars.",
+   wxNote:"Rainy season with rough sea on the west coast. Many boat trips stop. Best November–April.",
+   access:"From Ho Chi Minh City: 1 h flight. From Hanoi: about 2 h 10 min.",
+   exps:[
+    {id:"pq-cable", t:"Hon Thom cable car", d:"7.9 km over the sea, the longest non-stop three-rope cable car. Ticket with park entry is about 850,000 VND.", g:"adventure"},
+    {id:"pq-snorkel", t:"Snorkel the An Thoi islands", d:"Best November–April. Many trips stop in June–July.", g:"water", w:1, f:"off"},
+    {id:"pq-sunset", t:"Sunset Town and Kiss Bridge", d:"An Italian-style town by the sea. The Kiss of the Sea show is about 21:00. Check if your ticket includes Kiss Bridge.", g:"chill photo"},
+    {id:"pq-beach", t:"Sao Beach", d:"White sand on the sheltered south-east coast. It is calmer than the west, but waves and rain are likely in June to July.", g:"water chill", f:"check"},
+    {id:"pq-night", t:"Night market seafood", d:"The Bach Dang riverside market was cleared in 2026. A short stretch near 54 Nguyen Trai may remain. Check before you go.", g:"food night", f:"check"},
+    {id:"pq-safari", t:"Vinpearl Safari", d:"An open-range zoo.", g:"nature"},
+    {id:"pq-grandworld", t:"Grand World, the Venice of Phu Quoc", d:"A canal with gondolas, an Italian-style street, a night market and shows. Free to walk, open 24 hours. Dry season is best.", g:"photo night", wh:"Streets open all day. The Venice show is at about 20:30.", f:"check"},
+    {id:"pq-bunquay", t:"Bún quậy Kiến Xây, Phu Quoc", d:"The best known bún quậy shop on the island. You mix your own dipping sauce at the table. Order at the counter.", g:"food", tr:"Bún quậy (rice noodles with seafood and pork, mix your own sauce)", wh:"Daily, about 07:00–23:45. 28 Bạch Đằng, Dương Đông."}
+ ]},
+ { id:"condao", r:"south", name:"Con Dao", vn:"Côn Đảo", lat:8.68, lon:106.61, lab:"r", n:[2,3], wx:"good",
+   famous:"Remote islands: sea turtles, the clearest water in Vietnam, and history.",
+   wxNote:"Some rain. Sea turtles nest from May to October.",
+   access:"From Ho Chi Minh City: 1 h flight on small planes. Book early.",
+   exps:[
+    {id:"cd-turtle", t:"Watch sea turtles nest at night", d:"Overnight with rangers on Bay Canh island, May to October. Few beds, so book early through the national park.", g:"nature", w:1},
+    {id:"cd-dive", t:"Scuba and snorkel", d:"Quiet reefs and clear water. Seas are calm from March to September. Rain mostly falls in the afternoon.", g:"water nature", w:1},
+    {id:"cd-history", t:"Con Dao prison history", d:"A French-era prison and Hang Duong cemetery. Prison open about 7:30 to 11:30 and 13:30 to 17:00.", g:"culture"},
+    {id:"cd-ride", t:"Scooter the coast road", d:"Empty roads, cliffs and beaches.", g:"adventure chill"}
+ ]}
+];
+var PHOTOS = /*PHOTOS*/{};
+var NET = /*NET*/{};
+var ROUTES = /*ROUTES*/{};
+var SPOTS = /*SPOTS*/{};
+var PBY = {}, EXP = {};
+PLACES.forEach(function(p){ PBY[p.id] = p; var xy = XY(p.lat, p.lon); p.x = xy[0]; p.y = xy[1];
+  p.exps.forEach(function(e){ e.tags = e.g.split(" "); EXP[e.id] = { e:e, p:p }; }); });
+
+function shotsHtml(aid, from, max){
+  var ph = PHOTOS[aid]; if (!ph || !ph.length) return "";
+  var out = "";
+  for (var i = from || 0; i < Math.min(ph.length, (from || 0) + (max || 3)); i++){
+    var x = ph[i];
+    out += '<button class="shot" type="button" data-ph="' + aid + '" data-i="' + i + '" title="Photo: ' + esc(x.a) + (x.lic ? " (" + esc(x.lic) + ")" : "") + '">' +
+      '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(x.t) + '" alt="' + esc(EXP[aid].e.t) + ', photo ' + (i + 1) + '"></button>';
+  }
+  return out;
+}
+var LEGS = [
+ ["hanoi","ninhbinh","road","100 km · 2 h"], ["hanoi","halong","road","150 km · 2.5 h"], ["hanoi","sapa","road","315 km · 5.5 h"],
+ ["hanoi","hagiang","road","285 km · 6–7 h"], ["hanoi","mucangchai","road","285 km · 6–7 h"], ["hanoi","puluong","road","140 km · 3.5 h"],
+ ["hanoi","bangioc","road","310 km · 6–7 h"], ["hagiang","hagiang","loop","The loop · 390 km · 3–4 days",null,"hagiang-loop"],
+ ["hanoi","phongnha","flight","Fly 1 h 15 min","l"], ["hanoi","danang","flight","Fly 1 h 20 min","l"], ["hanoi","hcmc","flight","Fly 2 h 10 min","r"],
+ ["danang","hcmc","flight","Fly 1 h 25 min","r"], ["danang","nhatrang","flight","Fly 1 h 10 min","l"], ["hcmc","dalat","flight","Fly 55 min","r"],
+ ["hcmc","phuquoc","flight","Fly 1 h","l"], ["hcmc","condao","flight","Fly 1 h","l"],
+ ["phongnha","hue","road","210 km · 4 h"], ["hue","haivan","road","75 km · 1.5 h"], ["haivan","danang","road","30 km · 45 min"],
+ ["danang","hoian","road","30 km · 45 min"], ["hoian","cham","boat","Boat 20–30 min"], ["danang","lyson","boat","145 km + boat · 3 h"],
+ ["hoian","quynhon","road","290 km · 5–6 h"], ["quynhon","nhatrang","road","215 km · 4 h"], ["nhatrang","dalat","road","135 km · 3.5 h"],
+ ["dalat","muine","road","155 km · 4 h"], ["muine","hcmc","road","195 km · 3 h"], ["hcmc","mekong","road","175 km · 3.5 h"],
+ ["hcmc","cattien","road","150 km · 4 h"]
+];
+var FLIGHTS = [
+ ["Hanoi","Da Nang","1 h 20 min"], ["Da Nang","Ho Chi Minh City","1 h 25 min"], ["Hanoi","Ho Chi Minh City","2 h 10 min"],
+ ["Hanoi","Hue","1 h 15 min"], ["Hanoi","Dong Hoi (Phong Nha)","1 h 15 min"], ["Da Nang","Nha Trang (Cam Ranh)","1 h 10 min"],
+ ["Ho Chi Minh City","Da Lat","55 min"], ["Ho Chi Minh City","Phu Quoc","1 h"], ["Ho Chi Minh City","Con Dao","1 h"],
+ ["Hanoi","Phu Quoc","2 h 10 min"]
+];
+
+/* ---------------- map drawing ---------------- */
+var svg = $("#map"), frame = $("#frame");
+svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+var out = [];
+out.push('<rect class="sea" x="-600" y="-600" width="' + (W + 1200) + '" height="' + (H + 1200) + '"/>');
+var g = "";
+for (var la = 10; la <= 22; la += 2){ var yy = XY(la, PJ.lon0)[1]; g += '<line x1="-600" x2="' + (W + 600) + '" y1="' + yy + '" y2="' + yy + '"/><text x="4" y="' + (yy - 3) + '">' + la + '°N</text>'; }
+for (var lo = 102; lo <= 110; lo += 2){ var xx = XY(0, lo)[0]; g += '<line y1="-600" y2="' + (H + 600) + '" x1="' + xx + '" x2="' + xx + '"/><text x="' + (xx + 3) + '" y="' + (H - 5) + '">' + lo + '°E</text>'; }
+out.push('<g class="grat">' + g + '</g>');
+["cn","la","kh","th","mm"].forEach(function(k){ if (GEO.paths[k]) out.push('<path class="nbr" d="' + GEO.paths[k] + '"/>'); });
+out.push('<path class="vn-fill" d="' + GEO.paths.vn + '"/>');
+out.push('<path class="vn-draw" pathLength="1" d="' + GEO.paths.vn + '"/>');
+out.push('<path class="vn-edge" d="' + GEO.paths.vn + '"/>');
+out.push('<g class="net"><path class="rd-minor" d="' + (NET.minor || "") + '"/><path class="rd-main" d="' + (NET.main || "") + '"/><path class="rd-major" d="' + (NET.major || "") + '"/></g>');
+[["LAOS",16.35,105.55],["CAMBODIA",12.9,104.9],["THAILAND",15.4,102.55],["CHINA",23.3,106.9]].forEach(function(c){
+  var p = XY(c[1], c[2]); out.push('<text class="ctry" x="' + p[0] + '" y="' + p[1] + '">' + c[0] + '</text>'); });
+var RL = [["north",[["NORTH",19.45,106.85]],"start"],["central",[["CENTRAL",16.95,108.55]],"start"],
+          ["coast",[["COAST &",11.12,110.3],["HIGHLANDS",10.84,110.3]],"end"],["south",[["SOUTH",9.25,103.1]],"start"]];
+RL.forEach(function(r){ r[1].forEach(function(t){ var p = XY(t[1], t[2]);
+  out.push('<text class="regl" style="fill:var(--' + r[0] + ')" text-anchor="' + r[2] + '" x="' + p[0] + '" y="' + p[1] + '">' + t[0] + '</text>'); }); });
+out.push('<g class="legs" id="legs"></g><path class="measure" id="measure" d=""/><g id="spots"></g><g id="pins"></g><g id="leglbls"></g><g id="mlbl"></g>');
+svg.innerHTML = out.join("");
+
+var legsG = $("#legs"), pinsG = $("#pins"), lblG = $("#leglbls");
+var legEls = [];
+function routePath(arr){ var s = ""; for (var i = 0; i < arr.length; i += 2){ var q = XY(arr[i], arr[i + 1]); s += (i ? "L" : "M") + q[0].toFixed(1) + "," + q[1].toFixed(1); } return s; }
+function legKey(L){ return L[5] || (L[0] + "-" + L[1]); }
+LEGS.forEach(function(L){
+  var a = PBY[L[0]], b = PBY[L[1]], d, mx, my, R = ROUTES[legKey(L)], paths = [];
+  if (L[2] !== "flight" && R){
+    var n = R.r.length / 2, mi = Math.floor(n / 2), q = XY(R.r[mi * 2], R.r[mi * 2 + 1]);
+    var road = document.createElementNS(NS, "path"); road.setAttribute("class", "leg " + (L[2] === "loop" ? "road loop" : "road")); road.setAttribute("d", routePath(R.r)); legsG.appendChild(road); paths.push(road);
+    if (R.b){ var bt = document.createElementNS(NS, "path"); bt.setAttribute("class", "leg boat"); bt.setAttribute("d", routePath(R.b)); legsG.appendChild(bt); paths.push(bt);
+      if (L[0] === "hoian"){ var bq = XY((R.b[0] + R.b[R.b.length - 2]) / 2, (R.b[1] + R.b[R.b.length - 1]) / 2); q = bq; } }
+    mx = q[0]; my = q[1];
+  } else if (L[2] === "flight"){
+    var dx = b.x - a.x, dy = b.y - a.y, len = Math.hypot(dx, dy), s = (L[4] === "r") ? 1 : -1;
+    var px = -dy / len * s, py = dx / len * s, off = Math.min(0.22 * len, 70);
+    var cx = (a.x + b.x) / 2 + px * off, cy = (a.y + b.y) / 2 + py * off;
+    d = "M" + a.x + "," + a.y + " Q" + cx + "," + cy + " " + b.x + "," + b.y;
+    mx = 0.25 * a.x + 0.5 * cx + 0.25 * b.x; my = 0.25 * a.y + 0.5 * cy + 0.25 * b.y;
+  } else { d = "M" + a.x + "," + a.y + " L" + b.x + "," + b.y; mx = (a.x + b.x) / 2; my = (a.y + b.y) / 2; }
+  if (!paths.length){ var path = document.createElementNS(NS, "path");
+    path.setAttribute("class", "leg " + L[2]); path.setAttribute("d", d); legsG.appendChild(path); paths.push(path); }
+  var lg = document.createElementNS(NS, "g"); lg.setAttribute("class", "leglbl " + L[2]);
+  var wpx = L[3].length * 6.4 + 12;
+  lg.innerHTML = '<rect x="' + (-wpx / 2) + '" y="-9" width="' + wpx + '" height="18" rx="9"/><text x="0" y="0">' + esc(L[3]) + '</text>';
+  lblG.appendChild(lg);
+  legEls.push({ a:L[0], b:L[1], mode:L[2], label:L[3], paths:paths, lbl:lg, mx:mx, my:my, len:(L[2] === "loop" ? 999 : Math.hypot(b.x - a.x, b.y - a.y)) });
+});
+
+var LAB = { r:[10,4,"start"], l:[-10,4,"end"], ru:[9,-5,"start"], ld:[-9,14,"end"], b:[0,20,"middle"] };
+PLACES.slice().sort(function(a, b){ return a.lat > b.lat ? -1 : 1; }).forEach(function(p, i){
+  var el = document.createElementNS(NS, "g");
+  el.setAttribute("class", "pin" + (p.minor ? " minor" : ""));
+  el.setAttribute("tabindex", "0"); el.setAttribute("role", "button");
+  el.setAttribute("aria-label", p.name + ". " + WX[p.wx][0]);
+  el.dataset.id = p.id;
+  var L = LAB[p.lab];
+  el.innerHTML = '<g class="pin-in" style="--d:' + (500 + i * 70) + 'ms"><circle class="hit" r="15"/>' +
+    (p.wx === "great" ? '<circle class="pulse" r="6"/>' : '') +
+    '<circle class="ring" r="10"/><circle class="dot" r="5.5" style="fill:var(--' + p.r + ')"/>' +
+    '<text class="lbl" x="' + L[0] + '" y="' + L[1] + '" text-anchor="' + L[2] + '">' + esc(p.short || p.name) + '</text></g>';
+  pinsG.appendChild(el); p.el = el;
+});
+var ORDER = PLACES.slice().sort(function(a, b){ return b.lat - a.lat; });
+var spotsG = $("#spots"), spotEls = {};
+Object.keys(SPOTS).forEach(function(aid){
+  var x = EXP[aid]; if (!x) return;
+  var q = XY(SPOTS[aid][0], SPOTS[aid][1]), g = document.createElementNS(NS, "g");
+  g.setAttribute("class", "spot"); g.setAttribute("role", "button"); g.setAttribute("aria-label", x.e.t); g.dataset.aid = aid;
+  g.innerHTML = '<circle class="hit" r="12"/><circle class="sd" r="4.5" style="stroke:var(--' + x.p.r + ')"/><text class="slbl" x="9" y="4">' + esc(x.e.t) + '</text>';
+  spotsG.appendChild(g); spotEls[aid] = { el:g, x:q[0], y:q[1], pid:x.p.id };
+});
+spotsG.addEventListener("click", function(ev){ var g = ev.target.closest(".spot"); if (g) selectSpot(g.dataset.aid); });
+function gmapsAt(lat, lon){ return "https://www.google.com/maps/search/?api=1&query=" + lat + "%2C" + lon; }
+function gmapsQ(q){ return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q); }
+function gdir(a, b, via){ return "https://www.google.com/maps/dir/?api=1&origin=" + a[0] + "%2C" + a[1] + "&destination=" + b[0] + "%2C" + b[1] + (via ? "&waypoints=" + encodeURIComponent(via) : "") + "&travelmode=driving"; }
+var LOOP_VIA = "23.067,104.995|23.123,105.142|23.276,105.361|23.236,105.405|23.161,105.407|22.935,105.205";
+function expMapUrl(e, p){ var s = SPOTS[e.id]; return s ? gmapsAt(s[0], s[1]) : gmapsQ(p.name + ", Vietnam"); }
+function extLink(url, label, ic){ return '<a class="lnk" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon(ic || "ext") + esc(label) + '</a>'; }
+
+/* ---------------- camera ---------------- */
+var vb = { x:0, y:0, w:W, h:H }, camBox = null, anim = 0, scaleU = 1;
+function boxUnits(b){ var p0 = XY(b[3], b[0]), p1 = XY(b[1], b[2]); return [p0[0], p0[1], p1[0], p1[1]]; }
+function frameFor(box){
+  var r = svg.getBoundingClientRect(), bw = box[2] - box[0], bh = box[3] - box[1];
+  if (!r.width || !r.height) return { x:box[0], y:box[1], w:bw, h:bh };
+  var capPx = cap.hidden ? 0 : cap.offsetHeight + 16, avail = Math.max(r.height - capPx, r.height * 0.45);
+  var ppu = Math.min(r.width / bw, avail / bh), w = r.width / ppu, h = r.height / ppu;
+  return { x:(box[0] + box[2]) / 2 - w / 2, y:(box[1] + box[3]) / 2 - (avail / ppu) / 2, w:w, h:h };
+}
+function fullView(){ return frameFor([0, 0, W, H]); }
+function setVB(v){
+  vb = v; svg.setAttribute("viewBox", v.x.toFixed(2) + " " + v.y.toFixed(2) + " " + v.w.toFixed(2) + " " + v.h.toFixed(2)); rescale();
+}
+function rescale(){
+  var r = svg.getBoundingClientRect(); if (!r.width || !r.height) return;
+  var ppu = Math.min(r.width / vb.w, r.height / vb.h), u = 1 / ppu; scaleU = u;
+  PLACES.forEach(function(p){ p.el.setAttribute("transform", "translate(" + p.x.toFixed(2) + " " + p.y.toFixed(2) + ") scale(" + u.toFixed(4) + ")"); });
+  legEls.forEach(function(L){ L.lbl.setAttribute("transform", "translate(" + L.mx.toFixed(2) + " " + L.my.toFixed(2) + ") scale(" + u.toFixed(4) + ")");
+    L.lbl.style.display = (L.len * ppu < 120) ? "none" : ""; });
+  if (mlbl.firstChild) mlbl.setAttribute("transform", "translate(" + mpos[0].toFixed(2) + " " + mpos[1].toFixed(2) + ") scale(" + u.toFixed(4) + ")");
+  svg.classList.toggle("z-minor", ppu >= 1.45);
+  svg.classList.toggle("z-close", ppu >= 2.4);
+  svg.classList.toggle("z-spots", ppu >= 3.4);
+  Object.keys(spotEls).forEach(function(k){ var o = spotEls[k]; o.el.setAttribute("transform", "translate(" + o.x.toFixed(2) + " " + o.y.toFixed(2) + ") scale(" + u.toFixed(4) + ")"); });
+  var kmPerPx = (111.2 / PJ.s) / ppu, steps = [0.1,0.2,0.5,1,2,5,10,20,25,50,100,200,250,500], km = 500;
+  for (var i = 0; i < steps.length; i++){ if (steps[i] / kmPerPx >= 46){ km = steps[i]; break; } }
+  $("#scaleBar").style.width = Math.round(km / kmPerPx) + "px"; $("#scaleTxt").textContent = km < 1 ? Math.round(km * 1000) + " m" : km + " km";
+}
+function ease(t){ return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+function fly(target, ms){
+  cancelAnimationFrame(anim);
+  if (reduce || !ms){ setVB(target); return; }
+  var from = { x:vb.x, y:vb.y, w:vb.w, h:vb.h }, t0 = performance.now();
+  function step(now){
+    var t = Math.min(1, (now - t0) / ms), e = ease(t);
+    setVB({ x:from.x + (target.x - from.x) * e, y:from.y + (target.y - from.y) * e, w:from.w + (target.w - from.w) * e, h:from.h + (target.h - from.h) * e });
+    if (t < 1) anim = requestAnimationFrame(step);
+  }
+  anim = requestAnimationFrame(step);
+}
+function goBox(box, ms){ camBox = box; fly(box ? frameFor(box) : fullView(), ms == null ? 850 : ms); }
+function refit(){ cancelAnimationFrame(anim); setVB(camBox ? frameFor(camBox) : fullView()); }
+if ("ResizeObserver" in window){ new ResizeObserver(refit).observe(frame); }
+window.addEventListener("resize", refit);
+
+/* zoom buttons */
+var seg = $("#zoomSeg");
+seg.innerHTML = '<button type="button" data-z="all" aria-pressed="true">All Vietnam</button>' + REGIONS.map(function(r){
+  return '<button type="button" data-z="' + r.id + '" aria-pressed="false"><span class="sw" style="--rc:var(--' + r.id + ')"></span>' + esc(r.name) + '</button>'; }).join("");
+function setZoomBtn(id){ $$("button", seg).forEach(function(b){ b.setAttribute("aria-pressed", String(b.dataset.z === id)); }); }
+function zoomRegion(id, ms){
+  setZoomBtn(id);
+  if (id === "all") goBox(null, ms); else goBox(boxUnits(RBY[id].box), ms);
+}
+seg.addEventListener("click", function(ev){ var b = ev.target.closest("button"); if (!b) return; stopTour(); clearSelection(true); zoomRegion(b.dataset.z); });
+
+/* free zoom and pan: mouse wheel, drag, double-click, two-finger pinch on phones, and the +/− buttons.
+   One finger on a phone still scrolls the page, so the map never traps the page. */
+var MAXPPU = 160, ptrs = {}, gest = null, dragged = false;
+function svgRect(){ return svg.getBoundingClientRect(); }
+function matchAspect(v){
+  var r = svgRect(); if (!r.width || !r.height) return v;
+  var a = r.width / r.height;
+  if (v.w / v.h > a){ var h = v.w / a; return { x:v.x, y:v.y - (h - v.h) / 2, w:v.w, h:h }; }
+  var w = v.h * a; return { x:v.x - (w - v.w) / 2, y:v.y, w:w, h:v.h };
+}
+function zoomLimits(){ var r = svgRect(); return { min:r.width / MAXPPU, max:fullView().w * 1.25 }; }
+function keepInside(v){
+  var cx = Math.min(Math.max(v.x + v.w / 2, 0), W), cy = Math.min(Math.max(v.y + v.h / 2, 0), H);
+  return { x:cx - v.w / 2, y:cy - v.h / 2, w:v.w, h:v.h };
+}
+function userView(v, ms){
+  stopTour(); setZoomBtn("");
+  v = keepInside(v); camBox = [v.x, v.y, v.x + v.w, v.y + v.h];
+  if (ms) fly(v, ms); else { cancelAnimationFrame(anim); setVB(v); }
+}
+/* Zoom by factor f and keep the map point under screen point (px, py) still. */
+function zoomAt(f, px, py, ms){
+  var r = svgRect(), v = matchAspect(vb), lim = zoomLimits();
+  var w = Math.min(Math.max(v.w / f, lim.min), lim.max), h = v.h * w / v.w;
+  var fx = (px - r.left) / r.width, fy = (py - r.top) / r.height;
+  var ux = v.x + fx * v.w, uy = v.y + fy * v.h;
+  userView({ x:ux - fx * w, y:uy - fy * h, w:w, h:h }, ms);
+}
+function zoomCenter(f){ var r = svgRect(); zoomAt(f, r.left + r.width / 2, r.top + r.height / 2, 260); }
+$("#zoomCtl").addEventListener("click", function(ev){
+  var b = ev.target.closest("[data-zm]"); if (!b) return;
+  if (b.dataset.zm === "in") zoomCenter(1.7);
+  else if (b.dataset.zm === "out") zoomCenter(1 / 1.7);
+  else { stopTour(); clearSelection(true); zoomRegion("all"); }
+});
+svg.addEventListener("wheel", function(ev){
+  ev.preventDefault();
+  var d = ev.deltaY * (ev.deltaMode === 1 ? 16 : ev.deltaMode === 2 ? 400 : 1);
+  zoomAt(Math.exp(-Math.max(-300, Math.min(300, d)) * 0.0022), ev.clientX, ev.clientY);
+}, { passive:false });
+svg.addEventListener("dblclick", function(ev){ ev.preventDefault(); zoomAt(2, ev.clientX, ev.clientY, 300); });
+function startGesture(){
+  var ids = Object.keys(ptrs), a = ptrs[ids[0]], b = ptrs[ids[1]] || a, v = matchAspect(vb);
+  return { v:v, n:ids.length, mx:(a.x + b.x) / 2, my:(a.y + b.y) / 2, d:Math.hypot(a.x - b.x, a.y - b.y) || 1, moved:false };
+}
+svg.addEventListener("pointerdown", function(ev){
+  if (ev.pointerType === "mouse" && ev.button !== 0) return;
+  ptrs[ev.pointerId] = { x:ev.clientX, y:ev.clientY }; dragged = false;
+  var n = Object.keys(ptrs).length;
+  gest = (ev.pointerType === "mouse" || n === 2) ? startGesture() : null;
+});
+window.addEventListener("pointermove", function(ev){
+  if (!ptrs[ev.pointerId]) return;
+  ptrs[ev.pointerId] = { x:ev.clientX, y:ev.clientY };
+  if (!gest) return;
+  var ids = Object.keys(ptrs); if (ids.length !== gest.n){ gest = null; return; }
+  var a = ptrs[ids[0]], b = ptrs[ids[1]] || a, mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+  if (!gest.moved && gest.n === 1 && Math.hypot(mx - gest.mx, my - gest.my) < 5) return;
+  if (!gest.moved){ gest.moved = true; dragged = true; svg.classList.add("dragging"); }
+  var r = svgRect(), v = gest.v, lim = zoomLimits();
+  var s = gest.n === 2 ? Math.hypot(a.x - b.x, a.y - b.y) / gest.d : 1;
+  var w = Math.min(Math.max(v.w / s, lim.min), lim.max), h = v.h * w / v.w;
+  var ux = v.x + (gest.mx - r.left) / r.width * v.w, uy = v.y + (gest.my - r.top) / r.height * v.h;
+  userView({ x:ux - (mx - r.left) / r.width * w, y:uy - (my - r.top) / r.height * h, w:w, h:h });
+});
+function endPointer(ev){
+  if (!ptrs[ev.pointerId]) return;
+  delete ptrs[ev.pointerId];
+  var n = Object.keys(ptrs).length;
+  if (!n){ gest = null; svg.classList.remove("dragging"); }
+  else gest = n === 2 ? startGesture() : null;
+}
+window.addEventListener("pointerup", endPointer);
+window.addEventListener("pointercancel", endPointer);
+/* Two fingers on the map zoom it, not the page. */
+svg.addEventListener("touchmove", function(ev){ if (ev.touches.length > 1) ev.preventDefault(); }, { passive:false });
+/* A drag must not also count as a tap on a pin. */
+svg.addEventListener("click", function(ev){ if (dragged){ dragged = false; ev.stopPropagation(); ev.preventDefault(); } }, true);
+
+/* ---------------- caption & selection ---------------- */
+var cap = $("#cap"), selected = null, capHidden = false;
+function overviewCaption(){
+  cap.style.removeProperty("--rc"); cap.hidden = capHidden;
+  cap.innerHTML = '<button class="cap-x" type="button" data-act="hide" aria-label="Hide this note">' + icon("close") + '</button><div class="cap-top"><span class="cap-reg">Vietnam · 4 regions · 24 places</span></div>' +
+    '<p>Tap a pin to see what the place is famous for. A <b>green pulse</b> means great weather in June–July. ' +
+    (matchMedia("(pointer: coarse)").matches ? 'Pinch with two fingers to zoom.' : 'Scroll to zoom, drag to move.') + '</p>';
+}
+function placeCaption(p, step){
+  var r = RBY[p.r], nStar = p.exps.filter(function(e){ return mine.has(e.id); }).length;
+  cap.style.setProperty("--rc", "var(--" + p.r + ")"); cap.hidden = false;
+  cap.innerHTML = '<button class="cap-x" type="button" data-act="close" aria-label="Close">' + icon("close") + '</button>' +
+    '<div class="cap-top"><span class="cap-reg"><span class="sw" style="--rc:var(--' + p.r + ')"></span>' + esc(r.name) + '</span>' +
+    '<span class="wx wx-' + p.wx + '">' + icon(WX[p.wx][1]) + WX[p.wx][0] + '</span>' +
+    (step ? '<span class="cap-step">Tour ' + step + ' / ' + ORDER.length + '</span>' : '') + '</div>' +
+    '<h2>' + esc(p.name) + '<span class="vn" lang="vi">' + esc(p.vn) + '</span></h2>' +
+    '<p>' + esc(p.famous) + '</p>' + capShots(p) +
+    '<div class="cap-act"><button class="btn primary" type="button" data-act="see">' + icon("list") + 'See ' + p.exps.length + ' activities' +
+    (nStar ? ' · ' + nStar + ' starred' : '') + '</button>' +
+    '<a class="btn" href="' + esc(gmapsAt(p.lat, p.lon)) + '" target="_blank" rel="noopener">' + icon("pin") + 'Google Maps</a></div>';
+}
+function capShots(p){
+  var html = "", n = 0;
+  p.exps.forEach(function(e){ if (n < 3 && PHOTOS[e.id] && PHOTOS[e.id].length){ html += shotsHtml(e.id, 0, 1); n++; } });
+  return html ? '<div class="cap-shots">' + html + '</div>' : "";
+}
+function markSpots(pid, aid){
+  Object.keys(spotEls).forEach(function(k){ var o = spotEls[k]; o.el.classList.toggle("on", o.pid === pid); o.el.classList.toggle("sel", k === aid); });
+  $$(".exp.spotsel").forEach(function(li){ li.classList.remove("spotsel"); });
+  if (aid){ var li = EXP[aid].p.card.querySelector('[data-exp="' + aid + '"]'); if (li) li.classList.add("spotsel"); }
+}
+var selSpot = null;
+function spotCaption(x){
+  var on = mine.has(x.e.id);
+  cap.style.setProperty("--rc", "var(--" + x.p.r + ")"); cap.hidden = false;
+  cap.innerHTML = '<button class="cap-x" type="button" data-act="close" aria-label="Close">' + icon("close") + '</button>' +
+    '<div class="cap-top"><button class="cap-back" type="button" data-act="back">← ' + esc(x.p.name) + '</button></div>' +
+    '<h2>' + esc(x.e.t) + '</h2><p>' + esc(x.e.d) + '</p>' +
+    (x.e.tr || x.e.wh ? '<p class="x">' + [x.e.tr ? '<b>Must try</b>' + esc(x.e.tr) : '', x.e.wh ? '<b>When</b>' + esc(x.e.wh) : ''].filter(Boolean).join('<br>') + '</p>' : '') +
+    (PHOTOS[x.e.id] && PHOTOS[x.e.id].length ? '<div class="cap-shots">' + shotsHtml(x.e.id) + '</div>' : '') +
+    '<div class="cap-act"><button class="btn primary" type="button" data-act="star" data-aid="' + x.e.id + '" aria-pressed="' + on + '">' +
+    '<svg class="ic' + (on ? ' fill' : '') + '" viewBox="0 0 16 16" aria-hidden="true"><path d="' + ICON.star + '"/></svg>' + (on ? "Starred" : "Star this") + '</button>' +
+    '<a class="btn" href="' + esc(expMapUrl(x.e, x.p)) + '" target="_blank" rel="noopener">' + icon("pin") + 'Google Maps</a></div>';
+}
+function selectSpot(aid, opts){
+  var x = EXP[aid]; if (!x) return; opts = opts || {};
+  stopTour();
+  if (selected !== x.p.id) selectPlace(x.p.id, { fly:false });
+  if (!SPOTS[aid]){ selectPlace(x.p.id); return; }
+  selSpot = aid; markSpots(x.p.id, aid); spotCaption(x);
+  if (opts.fly !== false){ var sp = 0.2, s0 = SPOTS[aid]; goBox(boxUnits([s0[1] - sp, s0[0] - sp * 0.8, s0[1] + sp, s0[0] + sp * 0.8])); }
+}
+function clearSelection(keepCam){
+  selected = null; selSpot = null; markSpots(null, null);
+  PLACES.forEach(function(p){ p.el.classList.remove("sel"); if (p.card) p.card.classList.remove("sel"); });
+  legEls.forEach(function(L){ L.paths.forEach(function(x){ x.classList.remove("hot"); }); L.lbl.classList.remove("show"); });
+  legsG.classList.remove("dimmed");
+  overviewCaption();
+  if (!keepCam){ setZoomBtn("all"); goBox(null); }
+}
+function selectPlace(id, opts){
+  opts = opts || {};
+  var p = PBY[id]; if (!p) return;
+  if (!opts.tour) stopTour();
+  selected = id;
+  PLACES.forEach(function(q){ q.el.classList.toggle("sel", q.id === id); if (q.card) q.card.classList.toggle("sel", q.id === id); });
+  selSpot = null; markSpots(id, null);
+  legEls.forEach(function(L){ var on = (L.a === id || L.b === id); L.paths.forEach(function(x){ x.classList.toggle("hot", on); }); L.lbl.classList.toggle("show", on); });
+  legsG.classList.add("dimmed");
+  pinsG.appendChild(p.el);
+  placeCaption(p, opts.step);
+  setZoomBtn(p.r);
+  if (opts.fly !== false){
+    var span = p.r === "central" ? 0.75 : 1.05;
+    goBox(boxUnits([p.lon - span, p.lat - span * 0.8, p.lon + span, p.lat + span * 0.8]), opts.ms);
+  }
+}
+cap.addEventListener("click", function(ev){
+  var b = ev.target.closest("[data-act]"); if (!b) return;
+  var a = b.dataset.act;
+  if (a === "hide"){ capHidden = true; cap.hidden = true; refit(); }
+  else if (a === "close"){ stopTour(); clearSelection(); }
+  else if (a === "tour") startTour();
+  else if (a === "back" && selected){ selectPlace(selected); }
+  else if (a === "star"){ togglePick(b.dataset.aid); }
+  else if (a === "central"){ zoomRegion("central"); }
+  else if (a === "see" && selected){ stopTour(); var c = PBY[selected].card; if (c){ if (c.classList.contains("hidden")) clearFilters(); c.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block:"start" }); } }
+});
+pinsG.addEventListener("click", function(ev){ var el = ev.target.closest(".pin"); if (el) selectPlace(el.dataset.id); });
+pinsG.addEventListener("keydown", function(ev){ if (ev.key !== "Enter" && ev.key !== " ") return; var el = ev.target.closest(".pin"); if (el){ ev.preventDefault(); selectPlace(el.dataset.id); } });
+
+/* ---------------- tour ---------------- */
+var touring = false, tourT = 0, tourI = 0, tourBtn = $("#tourBtn");
+function paintTourBtn(){ tourBtn.setAttribute("aria-pressed", String(touring)); tourBtn.innerHTML = touring ? icon("stop","fill") + "Stop tour" : icon("play","fill") + "Play tour"; }
+function startTour(){ touring = true; tourI = 0; paintTourBtn(); tourStep(); }
+function tourStep(){
+  if (!touring) return;
+  var p = ORDER[tourI];
+  selectPlace(p.id, { tour:true, step:tourI + 1, ms:1000 });
+  tourT = setTimeout(function(){ tourI++; if (tourI >= ORDER.length){ stopTour(); clearSelection(); } else tourStep(); }, reduce ? 4200 : 3600);
+}
+function stopTour(){ if (!touring) return; touring = false; clearTimeout(tourT); paintTourBtn(); }
+tourBtn.addEventListener("click", function(){ if (touring){ stopTour(); } else startTour(); });
+paintTourBtn();
+
+/* ---------------- list ---------------- */
+function nightsText(n){ if (!n[1]) return "Half-day stop on the way"; if (!n[0]) return "Day trip, or 1 night"; return n[0] === n[1] ? n[0] + " nights" : n[0] + "–" + n[1] + " nights"; }
+function routesHtml(p){
+  var items = LEGS.filter(function(L){ return L[0] === p.id || L[1] === p.id; }).map(function(L){
+    if (L[2] === "loop") return '<li>' + icon("route") + '<span>' + esc(L[3]) + '</span>' + extLink(gdir([22.823, 104.984], [22.823, 104.984], LOOP_VIA), "Route in Google Maps") + '</li>';
+    var o = PBY[L[0] === p.id ? L[1] : L[0]];
+    var ic = L[2] === "flight" ? "plane" : L[2] === "boat" ? "water" : "route";
+    return '<li>' + icon(ic) + '<span>' + esc(o.name) + ': ' + esc(L[3]) + '</span>' + (L[2] === "road" ? extLink(gdir([p.lat, p.lon], [o.lat, o.lon]), "Directions") : '') + '</li>';
+  });
+  return items.length ? '<ul class="routes" aria-label="Ways to travel">' + items.join("") + '</ul>' : "";
+}
+var regionsEl = $("#regions");
+regionsEl.innerHTML = REGIONS.map(function(r){
+  var ps = PLACES.filter(function(p){ return p.r === r.id; });
+  return '<section class="region" id="r-' + r.id + '" style="--rc:var(--' + r.id + ')">' +
+    '<header class="rhead"><div class="rtitle"><span class="sw"></span><h2>' + esc(r.name) + '</h2><span class="rcount">' + ps.length + ' places</span></div>' +
+    '<button class="btn" type="button" data-zoom="' + r.id + '">' + icon("pin") + 'Map</button>' +
+    '<p class="rwx">' + esc(r.wx) + '</p><p class="rhub">' + esc(r.hub) + '</p></header>' +
+    '<div class="cards">' + ps.map(function(p){
+      return '<article class="place" id="p-' + p.id + '" data-id="' + p.id + '" style="--rc:var(--' + p.r + ')">' +
+        '<div class="ph"><h3 class="ptitle"><button class="pname" type="button" data-select="' + p.id + '" title="Show on the map"><span class="sw"></span><span class="pn">' + esc(p.name) + '</span><span class="vn" lang="vi">' + esc(p.vn) + '</span></button></h3>' +
+        '<span class="wx wx-' + p.wx + '">' + icon(WX[p.wx][1]) + WX[p.wx][0] + '</span></div>' +
+        '<p class="famous">' + esc(p.famous) + '</p>' +
+        '<dl class="meta"><div><dt>June–July</dt><dd>' + esc(p.wxNote) + '</dd></div><div><dt>Getting there</dt><dd>' + esc(p.access) + '</dd></div>' +
+        '<div><dt>Stay</dt><dd>' + nightsText(p.n) + '</dd></div></dl>' + routesHtml(p) +
+        '<ul class="exps">' + p.exps.map(function(e){
+          var flags = (e.w ? '<span class="flag wish">On your list</span>' : '') + (e.f === "off" ? '<span class="flag off">Not in Jun–Jul</span>' : '') + (e.f === "check" ? '<span class="flag check">Unconfirmed</span>' : '');
+          return '<li class="exp" data-exp="' + e.id + '"><button class="exp-btn" type="button" aria-pressed="false" data-pick="' + e.id + '">' +
+            '<svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="' + ICON.star + '"/></svg>' +
+            '<span class="exp-text"><span class="exp-t">' + esc(e.t) + '</span>' + flags + '<span class="exp-d">' + esc(e.d) + '</span>' + extraHtml(e, "exp-x") + '</span></button>' +
+            '<span class="exp-tags">' + e.tags.map(function(t){ return '<span title="' + esc(TAGNAME[t]) + '">' + icon(t) + '</span>'; }).join("") + '</span>' +
+            '<span class="who" data-who="' + e.id + '" hidden></span>' +
+            '<span class="exp-links">' + (SPOTS[e.id] ? '<button class="lnk" type="button" data-spot="' + e.id + '">' + icon("pin") + 'Show on map</button>' : '') +
+            extLink(expMapUrl(e, p), SPOTS[e.id] ? "Google Maps" : "Google Maps (town)", "ext") + '</span>' +
+            (PHOTOS[e.id] && PHOTOS[e.id].length ? '<div class="shots">' + shotsHtml(e.id) + '</div>' : '') + '</li>';
+        }).join("") + '</ul></article>';
+    }).join("") + '</div></section>';
+}).join("");
+PLACES.forEach(function(p){ p.card = document.getElementById("p-" + p.id); });
+regionsEl.addEventListener("click", function(ev){
+  var b = ev.target.closest("button"); if (!b) return;
+  if (b.dataset.pick){ togglePick(b.dataset.pick); return; }
+  if (b.dataset.spot){ selectSpot(b.dataset.spot); if (window.innerWidth < 920) frame.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block:"center" }); return; }
+  if (b.dataset.select){ selectPlace(b.dataset.select); if (window.innerWidth < 920) frame.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block:"center" }); return; }
+  if (b.dataset.zoom){ stopTour(); clearSelection(true); zoomRegion(b.dataset.zoom); if (window.innerWidth < 920) frame.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block:"center" }); }
+});
+regionsEl.addEventListener("mouseover", function(ev){ var c = ev.target.closest(".place"); PLACES.forEach(function(p){ p.el.classList.toggle("hotp", !!c && p.id === c.dataset.id); }); });
+regionsEl.addEventListener("mouseleave", function(){ PLACES.forEach(function(p){ p.el.classList.remove("hotp"); }); });
+
+/* ---------------- filters ---------------- */
+var fWish = false, fWx = false, fTags = {};
+var filtersEl = $("#filters");
+filtersEl.innerHTML = '<span class="lab">Show</span>' +
+  '<button class="chip" type="button" data-f="wish" aria-pressed="false"><svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="' + ICON.star + '"/></svg>On your list</button>' +
+  '<button class="chip" type="button" data-f="wx" aria-pressed="false">' + icon("sun") + 'Good weather</button>' +
+  TAGS.map(function(t){ return '<button class="chip" type="button" data-f="' + t[0] + '" aria-pressed="false">' + icon(t[0]) + esc(t[1]) + '</button>'; }).join("") +
+  '<button class="chip clear" type="button" data-f="clear" hidden>Clear</button>';
+filtersEl.addEventListener("click", function(ev){
+  var b = ev.target.closest("[data-f]"); if (!b) return; var f = b.dataset.f;
+  if (f === "clear"){ clearFilters(); return; }
+  if (f === "wish") fWish = !fWish; else if (f === "wx") fWx = !fWx; else fTags[f] = !fTags[f];
+  applyFilters();
+});
+function clearFilters(){ fWish = false; fWx = false; fTags = {}; applyFilters(); }
+function applyFilters(){
+  var tagOn = Object.keys(fTags).filter(function(k){ return fTags[k]; });
+  $$(".chip", filtersEl).forEach(function(b){ var f = b.dataset.f; if (f === "clear") return;
+    b.setAttribute("aria-pressed", String(f === "wish" ? fWish : f === "wx" ? fWx : !!fTags[f])); });
+  var any = fWish || fWx || tagOn.length; $('[data-f="clear"]', filtersEl).hidden = !any;
+  var shownP = 0, shownE = 0;
+  PLACES.forEach(function(p){
+    var wxOk = !fWx || p.wx === "great" || p.wx === "good", count = 0;
+    p.exps.forEach(function(e){
+      var ok = wxOk && (!fWish || e.w) && (!tagOn.length || e.tags.some(function(t){ return fTags[t]; }));
+      var li = p.card.querySelector('[data-exp="' + e.id + '"]'); li.classList.toggle("hidden", !ok); if (ok) count++;
+    });
+    var vis = count > 0; p.card.classList.toggle("hidden", !vis); p.el.classList.toggle("dim", !!any && !vis);
+    if (vis){ shownP++; shownE += count; }
+  });
+  $$(".region").forEach(function(s){ s.hidden = !s.querySelector(".place:not(.hidden)"); });
+  $("#fnote").textContent = any ? ("Showing " + shownE + " activities in " + shownP + " places. Dimmed pins have no match.") : "Showing all 24 places. Use the filters to find what you like.";
+}
+applyFilters();
+
+/* ---------------- distance tool ---------------- */
+var dA = $("#dA"), dB = $("#dB"), measure = $("#measure"), mlbl = $("#mlbl"), mpos = [0, 0];
+var opts = REGIONS.map(function(r){ return '<optgroup label="' + esc(r.name) + '">' + PLACES.filter(function(p){ return p.r === r.id; }).map(function(p){
+  return '<option value="' + p.id + '">' + esc(p.name) + '</option>'; }).join("") + '</optgroup>'; }).join("");
+dA.innerHTML = opts; dB.innerHTML = opts; dA.value = "hanoi"; dB.value = "hoian";
+function km(a, b){
+  var R = 6371, t = Math.PI / 180, dLa = (b.lat - a.lat) * t, dLo = (b.lon - a.lon) * t;
+  var h = Math.sin(dLa / 2) * Math.sin(dLa / 2) + Math.cos(a.lat * t) * Math.cos(b.lat * t) * Math.sin(dLo / 2) * Math.sin(dLo / 2);
+  return Math.round(2 * R * Math.asin(Math.sqrt(h)));
+}
+function measureRun(draw){
+  var a = PBY[dA.value], b = PBY[dB.value], o = $("#dOut");
+  if (a === b){ o.textContent = "Pick two different places."; measure.setAttribute("d", ""); mlbl.innerHTML = ""; return; }
+  var k = km(a, b), leg = null;
+  legEls.forEach(function(L){ if ((L.a === a.id && L.b === b.id) || (L.a === b.id && L.b === a.id)) leg = L; });
+  var how = leg ? ("Usual way: " + leg.label + ".") :
+    k > 450 ? "Fly: take the nearest airports. Road takes a full day or more." :
+    k > 150 ? "Road or train. Road distance is usually 1.3–1.5 times the straight line." : "An easy road trip.";
+  o.innerHTML = '<strong>' + k.toLocaleString("en-IN") + ' km</strong> straight line from ' + esc(a.name) + ' to ' + esc(b.name) + '. ' + esc(how);
+  if (!draw){ rescale(); return; }
+  measure.setAttribute("d", "M" + a.x + "," + a.y + " L" + b.x + "," + b.y);
+  mpos = [(a.x + b.x) / 2, (a.y + b.y) / 2];
+  var txt = k.toLocaleString("en-IN") + " km", wpx = txt.length * 6.6 + 14;
+  mlbl.innerHTML = '<g class="leglbl show flight"><rect x="' + (-wpx / 2) + '" y="-9" width="' + wpx + '" height="18" rx="9"/><text x="0" y="0">' + txt + '</text></g>';
+  {
+    stopTour();
+    var pad = 0.35;
+    goBox(boxUnits([Math.min(a.lon, b.lon) - pad, Math.min(a.lat, b.lat) - pad, Math.max(a.lon, b.lon) + pad, Math.max(a.lat, b.lat) + pad]));
+    setZoomBtn(a.r === b.r ? a.r : "");
+    if (window.innerWidth < 920) frame.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block:"center" });
+  }
+  rescale();
+}
+dA.addEventListener("change", function(){ measureRun(true); });
+dB.addEventListener("change", function(){ measureRun(true); });
+measureRun(false);
+
+$("#flights tbody").innerHTML = FLIGHTS.map(function(f){ return '<tr><td>' + esc(f[0]) + '</td><td>' + esc(f[1]) + '</td><td class="num">' + esc(f[2]) + '</td></tr>'; }).join("");
+
+/* ---------------- photo viewer ---------------- */
+var lb = $("#lb"), lbImg = $("#lbImg"), lbAid = null, lbI = 0, lbBack = null;
+function safeUrl(u){ return /^https:\/\//.test(u || "") ? u : ""; }
+function paintLb(){
+  var ph = PHOTOS[lbAid], x = ph[lbI], ex = EXP[lbAid];
+  lbImg.onerror = function(){ lbImg.onerror = null; lbImg.src = x.t; };
+  lbImg.src = x.l; lbImg.alt = ex.e.t;
+  $("#lbT").textContent = ex.e.t;
+  $("#lbP").textContent = ex.p.name + " · " + ex.e.d;
+  var c = $("#lbC"); c.textContent = "Photo: " + x.a + " · ";
+  var lu = safeUrl(x.lu), pu = safeUrl(x.u);
+  if (x.lic){ if (lu){ var a1 = document.createElement("a"); a1.href = lu; a1.target = "_blank"; a1.rel = "noopener"; a1.textContent = x.lic; c.appendChild(a1); } else c.appendChild(document.createTextNode(x.lic)); c.appendChild(document.createTextNode(" · ")); }
+  if (pu){ var a2 = document.createElement("a"); a2.href = pu; a2.target = "_blank"; a2.rel = "noopener"; a2.textContent = "Wikimedia Commons"; c.appendChild(a2); }
+  $("#lbN").textContent = (lbI + 1) + " / " + ph.length;
+  $("#lbPrev").disabled = ph.length < 2; $("#lbNext").disabled = ph.length < 2;
+}
+function openLb(aid, i){ if (!PHOTOS[aid]) return; lbAid = aid; lbI = i; lbBack = document.activeElement; paintLb(); lb.hidden = false; $("#lbX").focus(); }
+function closeLb(){ lb.hidden = true; lbImg.removeAttribute("src"); if (lbBack && lbBack.focus) lbBack.focus(); }
+function stepLb(d){ var n = PHOTOS[lbAid].length; lbI = (lbI + d + n) % n; paintLb(); }
+document.addEventListener("click", function(ev){ var b = ev.target.closest && ev.target.closest(".shot"); if (b){ stopTour(); openLb(b.dataset.ph, +b.dataset.i); } });
+$("#lbPrev").addEventListener("click", function(){ stepLb(-1); });
+$("#lbNext").addEventListener("click", function(){ stepLb(1); });
+$("#lbX").addEventListener("click", closeLb);
+lb.addEventListener("click", function(ev){ if (ev.target === lb) closeLb(); });
+document.addEventListener("keydown", function(ev){
+  if (lb.hidden) return;
+  if (ev.key === "Escape"){ ev.stopPropagation(); closeLb(); } else if (ev.key === "ArrowLeft") stepLb(-1); else if (ev.key === "ArrowRight") stepLb(1);
+}, true);
+document.addEventListener("error", function(ev){
+  var t = ev.target; if (!t || t.tagName !== "IMG" || t === lbImg) return;
+  var b = t.closest(".shot"); if (b) b.hidden = true;
+}, true);
+
+/* ---------------- picks ---------------- */
+var LS = "vn-pick-map:mine";
+function readLocal(){ try { var v = JSON.parse(localStorage.getItem(LS) || "[]"); return Array.isArray(v) ? v.filter(function(x){ return typeof x === "string" && EXP[x]; }) : []; } catch (e){ return []; } }
+function saveLocal(){ try { localStorage.setItem(LS, JSON.stringify(Array.from(mine))); } catch (e){} }
+var mine = new Set(readLocal());
+var others = {}; // uid -> Set
+var dbApi = null, userApi = null, uid = null, dbLive = false, writing = false, dirty = false, wTimer = 0, mode = "local";
+
+function setStatus(kind){
+  mode = kind;
+  var el = $("#tStatus"), txt = {
+    local:["", "Saved in this browser. Use Copy list to share your picks."],
+    loading:["", "Connecting to shared picks…"],
+    slow:["warn", "Cannot reach shared picks yet. Your picks stay in this browser."],
+    saving:["", "Saving…"],
+    shared:["ok", "Saved. Claude can read your picks."],
+    readonly:["warn", "View only here. Use Copy list to share your picks."],
+    error:["warn", "Could not save. Try again, or use Copy list."],
+    sheet:["ok", "Saved to the group sheet."],
+    sheetname:["warn", "Add your name under Review picks to save to the group."],
+    sheetoff:["warn", "Cannot reach the group sheet. Your stars stay in this browser."]
+  }[kind];
+  el.className = "status " + txt[0]; el.lastElementChild.textContent = txt[1];
+}
+function togglePick(id){
+  if (!EXP[id]) return;
+  if (mine.has(id)) mine.delete(id); else mine.add(id);
+  renderPicks(); saveLocal();
+  if (sheetOn){ askName(); sheetQueue(); } else queueSave();
+}
+function picksByPlace(){
+  var m = {};
+  mine.forEach(function(id){ var x = EXP[id]; if (!x) return; (m[x.p.id] = m[x.p.id] || []).push(x.e); });
+  return m;
+}
+function renderPicks(){
+  $$(".exp-btn").forEach(function(b){ b.setAttribute("aria-pressed", String(mine.has(b.dataset.pick))); });
+  var by = picksByPlace(), pids = Object.keys(by), n = 0, lo = 0, hi = 0;
+  pids.forEach(function(pid){ n += by[pid].length; lo += PBY[pid].n[0]; hi += PBY[pid].n[1]; });
+  PLACES.forEach(function(p){ var on = !!by[p.id]; p.el.classList.toggle("picked", on); p.card.classList.toggle("picked", on); });
+  $("#tCount").textContent = n ? (n + (n === 1 ? " pick" : " picks") + " in " + pids.length + (pids.length === 1 ? " place" : " places")) : "No picks yet";
+  $("#tNights").textContent = n ? ("About " + (lo === hi ? lo : lo + "–" + hi) + " nights") : "Star activities to start";
+  $("#mLo").style.width = Math.min(lo, 14) / 14 * 100 + "%";
+  $("#mHi").style.width = Math.min(hi, 14) / 14 * 100 + "%";
+  $("#mText").textContent = !n ? "10-day trip = 9 nights" : lo > 9 ? "Too much for 10 days. Move some to trip 2." : hi > 9 ? "Tight for 10 days" : "Fits in 10 days";
+  $("#openDrawer").innerHTML = icon("list") + "Review picks";
+  $("#copyBtn").innerHTML = icon("copy") + "Copy list";
+  Object.keys(spotEls).forEach(function(k){ spotEls[k].el.classList.toggle("starred", mine.has(k)); });
+  if (selSpot && !touring) spotCaption(EXP[selSpot]); else if (selected && !touring) placeCaption(PBY[selected]);
+  renderDrawer(by, lo, hi);
+}
+var NM = "vn-pick-map:name", nameIn = $("#myName");
+try { nameIn.value = localStorage.getItem(NM) || ""; } catch (e){}
+nameIn.addEventListener("input", function(){ try { localStorage.setItem(NM, nameIn.value.trim()); } catch (e){} });
+function picksText(){
+  var who = nameIn.value.trim();
+  var by = picksByPlace(), lines = [(who ? who + "'s" : "My") + " Vietnam picks:"], lo = 0, hi = 0;
+  PLACES.forEach(function(p){ if (!by[p.id]) return; lo += p.n[0]; hi += p.n[1];
+    lines.push("- " + p.name + ": " + by[p.id].map(function(e){ return e.t; }).join("; ")); });
+  if (lines.length === 1) return "No picks yet.";
+  lines.push("About " + (lo === hi ? lo : lo + "-" + hi) + " nights.");
+  return lines.join("\n");
+}
+function renderDrawer(by, lo, hi){
+  var list = $("#dList"), pids = PLACES.filter(function(p){ return by[p.id]; });
+  $("#dSub").textContent = pids.length ? ("About " + (lo === hi ? lo : lo + "–" + hi) + " nights in total. A 10-day trip has 9 nights.") : "";
+  if (!pids.length){ list.innerHTML = '<p class="empty">Nothing starred yet. Tap the star next to any activity.</p>'; return; }
+  list.innerHTML = pids.map(function(p){
+    return '<div class="dgroup"><h3><span class="sw" style="--rc:var(--' + p.r + ')"></span>' + esc(p.name) + ' <span class="rcount">' + nightsText(p.n) + '</span></h3><ul>' +
+      by[p.id].map(function(e){ return '<li><span>' + esc(e.t) + '</span><button class="rm" type="button" data-rm="' + e.id + '" aria-label="Remove ' + esc(e.t) + '">' + icon("close") + '</button></li>'; }).join("") +
+      '</ul></div>'; }).join("");
+}
+var drawer = $("#drawer"), openBtn = $("#openDrawer");
+function setDrawer(open){ drawer.hidden = !open; openBtn.setAttribute("aria-expanded", String(open)); if (!open){ $("#copyBox").hidden = true; $("#copyMsg").lastElementChild.textContent = ""; } }
+openBtn.addEventListener("click", function(){ setDrawer(drawer.hidden); renderGroup(); });
+$("#closeDrawer").addEventListener("click", function(){ setDrawer(false); });
+document.addEventListener("keydown", function(ev){ if (ev.key === "Escape" && !drawer.hidden) setDrawer(false); });
+$("#dList").addEventListener("click", function(ev){ var b = ev.target.closest("[data-rm]"); if (b) togglePick(b.dataset.rm); });
+$("#copyBtn").addEventListener("click", function(){
+  var text = picksText(), box = $("#copyBox"), msg = $("#copyMsg").lastElementChild;
+  function fallback(){ box.value = text; box.hidden = false; box.focus(); box.select(); msg.textContent = "Select all and copy this text."; }
+  try {
+    navigator.clipboard.writeText(text).then(function(){ msg.textContent = "Copied. Paste it in your group chat."; }, fallback);
+  } catch (e){ fallback(); }
+});
+
+/* ---------------- shared picks (db) ---------------- */
+function queueSave(){
+  if (!dbApi || !uid) return;
+  dirty = true; setStatus(dbLive ? "saving" : "loading");
+  clearTimeout(wTimer); wTimer = setTimeout(flush, 700);
+}
+function flush(){
+  if (writing || !dirty || !dbApi || !uid || !dbLive) return;
+  writing = true; dirty = false; setStatus("saving");
+  dbApi.doc("picks/" + uid).set({ items: Array.from(mine), updatedAt: new Date().toISOString() }).then(function(){
+    writing = false; setStatus("shared"); if (dirty) flush();
+  }, function(err){
+    writing = false;
+    var code = err && err.code;
+    if (code === "invalid_argument"){ dbApi = null; setStatus("readonly"); }
+    else if (code === "unavailable"){ dirty = true; setTimeout(flush, 1500 + Math.random() * 1500); }
+    else { dirty = true; setStatus("error"); }
+  });
+}
+function renderOthers(){
+  var ids = Object.keys(others);
+  function paint(names){
+    $$(".who").forEach(function(el){
+      var id = el.dataset.who, who = ids.filter(function(u){ return others[u].has(id); });
+      el.hidden = !who.length;
+      el.textContent = who.length ? ("Also starred by " + who.map(function(u){ return (names[u] && names[u].name) || "a friend"; }).join(", ")) : "";
+    });
+  }
+  if (sheetOn){ var nm = {}; ids.forEach(function(u){ nm[u] = { name: sheetNames[u] }; }); paint(nm); return; }
+  if (ids.length && userApi){ userApi.profiles(ids).then(paint, function(){ paint({}); }); } else paint({});
+}
+/* ---------------- group sheet (website version) ---------------- */
+var sheetOn = false, sheetSaving = false, sheetDirty = false, sheetTimer = 0, sheetNames = {}, askedName = false;
+function randId(){ var a = new Uint8Array(10); try { crypto.getRandomValues(a); } catch (e){ for (var i = 0; i < 10; i++) a[i] = Math.floor(Math.random() * 256); }
+  return Array.prototype.map.call(a, function(b){ return ("0" + b.toString(36)).slice(-2); }).join(""); }
+var myId = (function(){ var v = null; try { v = localStorage.getItem("vn-pick-map:id"); } catch (e){}
+  if (!v || !/^[a-z0-9]{12,40}$/.test(v)){ v = randId(); try { localStorage.setItem("vn-pick-map:id", v); } catch (e){} } return v; })();
+// The sheet shows other people only a public id (a hash of their private id). The script tells us ours when we save.
+var myPub = (function(){ var v = null; try { v = localStorage.getItem("vn-pick-map:pub"); } catch (e){} return v && /^[a-f0-9]{16}$/.test(v) ? v : null; })();
+function askName(){ if (askedName || nameIn.value.trim()) return; askedName = true; setDrawer(true); nameIn.focus(); }
+function applyPeople(people){
+  others = {}; sheetNames = {};
+  (Array.isArray(people) ? people : []).forEach(function(pp){
+    if (!pp || !pp.id || pp.id === myId || pp.id === myPub) return;
+    others[pp.id] = new Set((Array.isArray(pp.items) ? pp.items : []).filter(function(x){ return EXP[x]; }));
+    sheetNames[pp.id] = String(pp.name || "").slice(0, 40);
+  });
+  renderOthers(); renderGroup();
+}
+function sheetLoad(){
+  fetch(SHEET_URL).then(function(r){ return r.json(); }).then(function(d){
+    if (d && d.ok){ applyPeople(d.people); if (!sheetSaving && !sheetDirty) setStatus(nameIn.value.trim() ? "sheet" : "sheetname"); }
+  }).catch(function(){ setStatus("sheetoff"); });
+}
+function sheetQueue(){ sheetDirty = true; clearTimeout(sheetTimer); sheetTimer = setTimeout(sheetFlush, 900); }
+function sheetFlush(){
+  if (sheetSaving || !sheetDirty) return;
+  var who = nameIn.value.trim();
+  if (!who){ setStatus("sheetname"); return; }
+  sheetSaving = true; sheetDirty = false; setStatus("saving");
+  var by = picksByPlace(), titles = [], places = [];
+  PLACES.forEach(function(p){ if (!by[p.id]) return; places.push(p.name); titles.push(p.name + ": " + by[p.id].map(function(e){ return e.t; }).join("; ")); });
+  fetch(SHEET_URL, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" },
+    body: JSON.stringify({ id:myId, name:who, items:Array.from(mine), titles:titles.join(" | "), places:places.join(", ") }) })
+  .then(function(r){ return r.json(); }).then(function(d){
+    sheetSaving = false;
+    if (d && typeof d.you === "string" && /^[a-f0-9]{16}$/.test(d.you) && d.you !== myPub){
+      myPub = d.you; try { localStorage.setItem("vn-pick-map:pub", myPub); } catch (e){}
+    }
+    if (d && d.ok){ applyPeople(d.people); setStatus("sheet"); } else setStatus("error");
+    if (sheetDirty) sheetFlush();
+  }).catch(function(){ sheetSaving = false; sheetDirty = true; setStatus("sheetoff"); });
+}
+function renderGroup(){
+  var box = $("#gBox"), ids = Object.keys(others);
+  box.hidden = !(sheetOn || ids.length);
+  if (box.hidden) return;
+  var me = nameIn.value.trim() || "You", count = {}, who = {};
+  function add(set, label){ set.forEach(function(a){ count[a] = (count[a] || 0) + 1; (who[a] = who[a] || []).push(label); }); }
+  add(mine, me + " (you)");
+  ids.forEach(function(u){ add(others[u], sheetNames[u] || "A friend"); });
+  var people = [me + " (you): " + mine.size].concat(ids.map(function(u){ return (sheetNames[u] || "A friend") + ": " + others[u].size; }));
+  var top = Object.keys(count).filter(function(a){ return count[a] >= 2 && EXP[a]; }).sort(function(a, b){ return count[b] - count[a]; }).slice(0, 25);
+  var list = $("#gList"); list.textContent = "";
+  var pe = document.createElement("p"); pe.className = "gpeople"; pe.textContent = "Stars so far · " + people.join(" · "); list.appendChild(pe);
+  if (!top.length){ var none = document.createElement("p"); none.className = "gpeople"; none.textContent = ids.length ? "No activity has 2 or more stars yet." : "Nobody else has saved stars yet. Send your friends the link."; list.appendChild(none); return; }
+  var ul = document.createElement("ul"); ul.className = "gtop";
+  top.forEach(function(a){
+    var li = document.createElement("li"), b = document.createElement("b"), t = document.createElement("span"), n = document.createElement("span");
+    b.textContent = "★ " + count[a]; t.textContent = EXP[a].e.t + " (" + EXP[a].p.name + ")"; n.className = "n"; n.textContent = "· " + who[a].join(", ");
+    li.appendChild(b); li.appendChild(t); li.appendChild(n); ul.appendChild(li);
+  });
+  list.appendChild(ul);
+}
+function startSheet(){
+  sheetOn = true; setStatus("loading");
+  var step = $(".steps li:nth-child(3)"); if (step) step.textContent = "Add your name under Review picks. Your stars save for the whole group.";
+  nameIn.addEventListener("input", function(){ renderGroup(); if (mine.size) sheetQueue(); });
+  sheetLoad();
+  setInterval(function(){ if (!document.hidden && !sheetSaving) sheetLoad(); }, 60000);
+}
+
+function startShared(){
+  if (!window.claude || typeof window.claude.use !== "function"){ if (SHEET_URL && /^https:\/\/script\.google\.com\//.test(SHEET_URL)) startSheet(); else setStatus("local"); return; }
+  setStatus("loading");
+  Promise.all([window.claude.use("db"), window.claude.use("user")]).then(function(r){
+    dbApi = r[0]; userApi = r[1];
+    if (!dbApi || !userApi){ dbApi = null; setStatus("local"); return null; }
+    return userApi.id();
+  }).then(function(id){
+    if (!dbApi) return;
+    if (!id){ dbApi = null; setStatus("local"); return; }
+    uid = id;
+    var timer = setTimeout(function(){ if (!dbLive) setStatus("slow"); }, 10000);
+    dbApi.collection("picks").onSnapshot(function(snap){
+      var myItems = null; others = {};
+      snap.docs.forEach(function(d){
+        if (!d.exists) return; var body = d.data() || {};
+        var items = Array.isArray(body.items) ? body.items.filter(function(x){ return typeof x === "string" && EXP[x]; }) : [];
+        if (d.id === uid) myItems = items; else others[d.id] = new Set(items);
+      });
+      var wasLive = dbLive;
+      if (!snap.metadata.fromCache){ clearTimeout(timer); dbLive = true; }
+      if (!wasLive && dbLive && !myItems && mine.size) dirty = true;
+      if (myItems && !writing && !snap.metadata.hasPendingWrites){
+        if (!wasLive && dbLive && dirty){ myItems.forEach(function(x){ mine.add(x); }); }
+        else if (!dirty){ mine = new Set(myItems); saveLocal(); }
+      }
+      if (dbLive && mode !== "saving" && mode !== "readonly" && mode !== "error") setStatus("shared");
+      renderPicks(); renderOthers();
+      if (dbLive && dirty) flush();
+    }, function(){ clearTimeout(timer); dbApi = null; setStatus("local"); });
+  }, function(){ dbApi = null; setStatus("local"); });
+}
+
+/* ---------------- Google Maps export (KML for Google My Maps) ---------------- */
+var KC = { north:"ffc25e3a", central:"ff125cc9", coast:"ffbf4776", south:"ff74850b", star:"ff0579a8" };
+var KICON = "https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png";
+function kx(t){ return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+function cdata(t){ return "<![CDATA[" + String(t).replace(/\]\]>/g, "]]&gt;") + "]]>"; }
+function kcoords(arr){ var o = []; for (var i = 0; i < arr.length; i += 2) o.push(arr[i + 1] + "," + arr[i] + ",0"); return o.join(" "); }
+function kmedia(urls){ return urls.length ? '<ExtendedData><Data name="gx_media_links"><value>' + kx(urls.join(" ")) + '</value></Data></ExtendedData>' : ""; }
+function kcredits(aid){ var ph = PHOTOS[aid]; return ph && ph.length ? '<p style="font-size:11px">Photos: ' + ph.slice(0, 3).map(function(x){ return kx(x.a) + (x.lic ? " (" + kx(x.lic) + ")" : ""); }).join(", ") + ', Wikimedia Commons</p>' : ""; }
+function buildKml(onlyStars){
+  var st = "";
+  Object.keys(KC).forEach(function(c){
+    st += '<Style id="p-' + c + '"><IconStyle><color>' + KC[c] + '</color><scale>1.2</scale><Icon><href>' + KICON + '</href></Icon></IconStyle></Style>' +
+          '<Style id="a-' + c + '"><IconStyle><color>' + KC[c] + '</color><scale>0.8</scale><Icon><href>' + KICON + '</href></Icon></IconStyle></Style>';
+  });
+  st += '<Style id="road"><LineStyle><color>ff4d4d2e</color><width>3</width></LineStyle></Style>' +
+        '<Style id="boat"><LineStyle><color>ffc08a2c</color><width>3</width></LineStyle></Style>' +
+        '<Style id="loop"><LineStyle><color>' + KC.north + '</color><width>4</width></LineStyle></Style>';
+  var places = "", acts = "", routes = "", keep = {};
+  PLACES.forEach(function(p){
+    var exps = p.exps.filter(function(e){ return !onlyStars || mine.has(e.id); });
+    if (onlyStars && !exps.length) return;
+    keep[p.id] = true;
+    var desc = '<p>' + kx(p.famous) + '</p><p><b>June–July:</b> ' + kx(p.wxNote) + '</p><p><b>Getting there:</b> ' + kx(p.access) + '</p><p><b>Stay:</b> ' + kx(nightsText(p.n)) + '</p>' +
+      '<p><b>' + (onlyStars ? "Our stars" : "Things to do") + ':</b><br>' + exps.map(function(e){ return (mine.has(e.id) ? "★ " : "• ") + kx(e.t); }).join("<br>") + '</p>';
+    var media = p.exps.filter(function(e){ return PHOTOS[e.id] && PHOTOS[e.id].length; }).slice(0, 3).map(function(e){ return PHOTOS[e.id][0].l; });
+    places += '<Placemark><name>' + kx(p.name) + '</name><description>' + cdata(desc) + '</description><styleUrl>#p-' + p.r + '</styleUrl>' + kmedia(media) +
+      '<Point><coordinates>' + p.lon + ',' + p.lat + ',0</coordinates></Point></Placemark>';
+    exps.forEach(function(e){
+      var sp = SPOTS[e.id]; if (!sp && !onlyStars) return;
+      var star = mine.has(e.id), lat = sp ? sp[0] : p.lat, lon = sp ? sp[1] : p.lon;
+      var d = '<p>' + kx(e.d) + '</p>' + (e.tr ? '<p><b>Must try:</b> ' + kx(e.tr) + '</p>' : '') + (e.wh ? '<p><b>When:</b> ' + kx(e.wh) + '</p>' : '') +
+        '<p>' + kx(p.name) + (sp ? "" : " (around town)") + '</p>' + kcredits(e.id);
+      acts += '<Placemark><name>' + (star ? "★ " : "") + kx(e.t) + '</name><description>' + cdata(d) + '</description><styleUrl>#a-' + (star ? "star" : p.r) + '</styleUrl>' +
+        kmedia((PHOTOS[e.id] || []).slice(0, 3).map(function(x){ return x.l; })) + '<Point><coordinates>' + lon + ',' + lat + ',0</coordinates></Point></Placemark>';
+    });
+  });
+  LEGS.forEach(function(L){
+    var R = ROUTES[legKey(L)]; if (!R || L[2] === "flight") return;
+    if (onlyStars && !(keep[L[0]] && keep[L[1]])) return;
+    var nm = L[2] === "loop" ? "Ha Giang Loop" : PBY[L[0]].name + " – " + PBY[L[1]].name;
+    routes += '<Placemark><name>' + kx(nm) + '</name><description>' + cdata(kx(L[3])) + '</description><styleUrl>#' + (L[2] === "loop" ? "loop" : "road") + '</styleUrl><LineString><tessellate>1</tessellate><coordinates>' + kcoords(R.r) + '</coordinates></LineString></Placemark>';
+    if (R.b) routes += '<Placemark><name>' + kx(nm + " (boat)") + '</name><styleUrl>#boat</styleUrl><LineString><coordinates>' + kcoords(R.b) + '</coordinates></LineString></Placemark>';
+  });
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>' + (onlyStars ? "Vietnam trip: our stars" : "Vietnam trip") + '</name>' + st +
+    '<Folder><name>Places</name>' + places + '</Folder><Folder><name>Activities</name>' + acts + '</Folder><Folder><name>Road routes</name>' + routes + '</Folder></Document></kml>\n';
+}
+var inClaude = !!(window.claude && typeof window.claude.use === "function");
+function saveKml(onlyStars, msgEl){
+  if (onlyStars && !mine.size){ msgEl.lastElementChild.textContent = "Star some activities first."; return; }
+  if (inClaude){ msgEl.lastElementChild.textContent = "Export works in the downloaded file or website version of this map."; return; }
+  var blob = new Blob([buildKml(onlyStars)], { type:"application/vnd.google-earth.kml+xml" });
+  var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = onlyStars ? "vietnam-trip-stars.kml" : "vietnam-trip.kml";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  msgEl.lastElementChild.textContent = "Saved " + a.download + ". Import it in Google My Maps.";
+}
+$("#kmlAll").innerHTML = icon("download") + "Export everything";
+$("#kmlMine").innerHTML = icon("download") + "Export only my stars";
+$("#kmlStars").innerHTML = icon("download") + "Export stars to Google Maps";
+$("#kmlMsg").innerHTML = "<i></i><span></span>"; $("#copyMsg").innerHTML = "<span></span>";
+$("#kmlAll").addEventListener("click", function(){ saveKml(false, $("#kmlMsg")); });
+$("#kmlMine").addEventListener("click", function(){ saveKml(true, $("#kmlMsg")); });
+$("#kmlStars").addEventListener("click", function(){ saveKml(true, $("#copyMsg")); });
+window.__buildKml = buildKml;
+
+/* ---------------- start ---------------- */
+var trayIn = $(".tray-in");
+function syncTray(){ document.documentElement.style.setProperty("--tray-h", trayIn.offsetHeight + "px"); }
+if ("ResizeObserver" in window) new ResizeObserver(syncTray).observe(trayIn);
+syncTray();
+overviewCaption();
+renderPicks();
+setStatus("local");
+requestAnimationFrame(function(){ setVB(fullView()); });
+setTimeout(startShared, 0);
+})();
+</script>
