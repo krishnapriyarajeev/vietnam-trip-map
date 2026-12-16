@@ -309,7 +309,13 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
 .status{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
 .status.ok i{background:var(--great)} .status.warn i{background:var(--mixed)}
-.tray .btn.primary{margin-left:auto}
+.tray #openTools{margin-left:auto}
+.thead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.thead h2{margin:0}
+.ttabs{display:inline-flex;margin-bottom:14px}
+.ttabs button{font-size:13.5px;padding:6px 12px}
+@media (max-width:480px){ .ttabs{display:flex;flex-wrap:nowrap} .ttabs button{flex:1;justify-content:center;padding:6px 8px} .ttabs button .ic{display:none} }
+.tpanel .dact:first-child{margin-top:0}
 .drawer{position:fixed;left:0;right:0;bottom:calc(var(--tray-h) + env(safe-area-inset-bottom,0px));z-index:19;max-height:68vh;overflow:auto;
   background:var(--card);border-top:1px solid var(--line);box-shadow:0 -12px 40px rgba(0,0,0,.18)}
 .drawer-in{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px}
@@ -411,31 +417,14 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
     <p class="fnote" id="fnote"></p>
     <div id="regions"></div>
 
-    <section class="tool" id="distTool">
-      <h2>How far is it?</h2>
-      <p class="sub">Pick two places. The map draws the line and gives the usual way to travel.</p>
-      <div class="dist">
-        <label for="dA">From</label><select id="dA"></select>
-        <label for="dB">To</label><select id="dB"></select>
+    <section class="tool" id="toolsEnd">
+      <h2>Trip tools</h2>
+      <p class="sub">Distances between places, flight times and the Google Maps file. Open them any time with <b>Trip tools</b> at the bottom of the screen.</p>
+      <div class="dact">
+        <button class="btn" type="button" data-tools="dist"><span data-ic="route"></span>How far is it?</button>
+        <button class="btn" type="button" data-tools="fly"><span data-ic="plane"></span>Flights</button>
+        <button class="btn" type="button" data-tools="gm"><span data-ic="pin"></span>Google Maps</button>
       </div>
-      <p class="dout" id="dOut"></p>
-    </section>
-
-    <section class="tool" id="gmTool">
-      <h2>Open it in Google Maps</h2>
-      <p class="sub">Export a map file with every place, activity spot, photo and road route. Import it once in Google My Maps. Then it shows in the Google Maps app and you can share it with friends.</p>
-      <div class="dact"><button class="btn primary" type="button" id="kmlAll"></button><button class="btn" type="button" id="kmlMine"></button><span class="status" id="kmlMsg"></span></div>
-      <ol class="howto">
-        <li>On a computer, open <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener">Google My Maps</a> and press <b>Create a new map</b>.</li>
-        <li>Press <b>Import</b> and pick the file <b>vietnam-trip.kml</b>.</li>
-        <li>On your phone, open Google Maps and go to <b>You → Maps</b>.</li>
-      </ol>
-    </section>
-
-    <section class="tool">
-      <h2>Main flights inside Vietnam</h2>
-      <p class="sub">Typical flight times. Domestic flights are cheap and frequent, so fly any leg over about 450 km.</p>
-      <div class="tablewrap"><table id="flights"><thead><tr><th>Between</th><th>And</th><th>Flight time</th></tr></thead><tbody></tbody></table></div>
     </section>
 
     <div class="notes">
@@ -465,6 +454,42 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
   </div>
 </div>
 
+<div class="drawer" id="toolsDrawer" hidden role="region" aria-label="Trip tools">
+  <div class="drawer-in">
+    <div class="thead"><h2>Trip tools</h2><button class="btn" type="button" id="closeTools">Close</button></div>
+    <div class="seg ttabs" id="toolTabs" role="group" aria-label="Choose a tool">
+      <button type="button" data-tab="dist" aria-pressed="true"><span data-ic="route"></span>How far?</button>
+      <button type="button" data-tab="fly" aria-pressed="false"><span data-ic="plane"></span>Flights</button>
+      <button type="button" data-tab="gm" aria-pressed="false"><span data-ic="pin"></span>Google Maps</button>
+    </div>
+
+    <div class="tpanel" id="tp-dist">
+      <p class="sub">Pick two places. The map draws the line and gives the usual way to travel.</p>
+      <div class="dist">
+        <label for="dA">From</label><select id="dA"></select>
+        <label for="dB">To</label><select id="dB"></select>
+      </div>
+      <p class="dout" id="dOut"></p>
+      <div class="dact"><button class="btn" type="button" id="dShow"><span data-ic="pin"></span>Show on the map</button></div>
+    </div>
+
+    <div class="tpanel" id="tp-fly" hidden>
+      <p class="sub">Typical flight times. Domestic flights are cheap and frequent, so fly any leg over about 450 km.</p>
+      <div class="tablewrap"><table id="flights"><thead><tr><th>Between</th><th>And</th><th>Flight time</th></tr></thead><tbody></tbody></table></div>
+    </div>
+
+    <div class="tpanel" id="tp-gm" hidden>
+      <p class="sub">Export a map file with every place, activity spot, photo and road route. Import it once in Google My Maps. Then it shows in the Google Maps app and you can share it with friends.</p>
+      <div class="dact"><button class="btn primary" type="button" id="kmlAll"></button><button class="btn" type="button" id="kmlMine"></button><span class="status" id="kmlMsg"></span></div>
+      <ol class="howto">
+        <li>On a computer, open <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener">Google My Maps</a> and press <b>Create a new map</b>.</li>
+        <li>Press <b>Import</b> and pick the file <b>vietnam-trip.kml</b>.</li>
+        <li>On your phone, open Google Maps and go to <b>You → Maps</b>.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
   <figure><img id="lbImg" alt=""><figcaption><b id="lbT"></b><span id="lbP"></span><span class="credit" id="lbC"></span></figcaption></figure>
   <div class="lb-nav"><button type="button" id="lbPrev">Previous</button><span id="lbN"></span><button type="button" id="lbNext">Next</button><button type="button" id="lbX">Close</button></div>
@@ -478,6 +503,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
       <div class="mtext"><span id="mText">10-day trip = 9 nights</span></div>
     </div>
     <span class="status" id="tStatus"><i></i><span>Picks save in this browser</span></span>
+    <button class="btn" type="button" id="openTools" aria-expanded="false" aria-controls="toolsDrawer"><span data-ic="route"></span>Trip tools</button>
     <button class="btn primary" id="openDrawer" aria-expanded="false" aria-controls="drawer"></button>
   </div>
 </div>
@@ -1401,7 +1427,6 @@ function measureRun(draw){
     var pad = 0.35;
     goBox(boxUnits([Math.min(a.lon, b.lon) - pad, Math.min(a.lat, b.lat) - pad, Math.max(a.lon, b.lon) + pad, Math.max(a.lat, b.lat) + pad]));
     setZoomBtn(a.r === b.r ? a.r : "");
-    if (window.innerWidth < 920) frame.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block:"center" });
   }
   rescale();
 }
@@ -1517,7 +1542,29 @@ function renderDrawer(by, lo, hi){
       '</ul></div>'; }).join("");
 }
 var drawer = $("#drawer"), openBtn = $("#openDrawer");
-function setDrawer(open){ drawer.hidden = !open; openBtn.setAttribute("aria-expanded", String(open)); if (!open){ $("#copyBox").hidden = true; $("#copyMsg").lastElementChild.textContent = ""; } }
+function setDrawer(open){ if (open) setTools(false); drawer.hidden = !open; openBtn.setAttribute("aria-expanded", String(open)); if (!open){ $("#copyBox").hidden = true; $("#copyMsg").lastElementChild.textContent = ""; } }
+
+/* Trip tools panel: How far, Flights and Google Maps, one tab each. It opens from the bottom bar and from the card at the end of the list. */
+var toolsD = $("#toolsDrawer"), toolsBtn = $("#openTools");
+$$("[data-ic]").forEach(function(s){ s.outerHTML = icon(s.getAttribute("data-ic")); });
+function showToolTab(t){
+  $$("#toolTabs [data-tab]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.dataset.tab === t)); });
+  ["dist", "fly", "gm"].forEach(function(id){ $("#tp-" + id).hidden = id !== t; });
+}
+function setTools(open, tab){
+  if (open && !drawer.hidden) setDrawer(false);
+  if (tab) showToolTab(tab);
+  toolsD.hidden = !open; toolsBtn.setAttribute("aria-expanded", String(open));
+}
+toolsBtn.addEventListener("click", function(){ setTools(toolsD.hidden); });
+$("#closeTools").addEventListener("click", function(){ setTools(false); });
+$("#toolTabs").addEventListener("click", function(ev){ var b = ev.target.closest("[data-tab]"); if (b) showToolTab(b.dataset.tab); });
+document.addEventListener("click", function(ev){ var b = ev.target.closest && ev.target.closest("[data-tools]"); if (b) setTools(true, b.dataset.tools); });
+document.addEventListener("keydown", function(ev){ if (ev.key === "Escape" && !toolsD.hidden) setTools(false); });
+$("#dShow").addEventListener("click", function(){
+  measureRun(true); setTools(false);
+  frame.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: window.innerWidth < 920 ? "start" : "nearest" });
+});
 openBtn.addEventListener("click", function(){ setDrawer(drawer.hidden); renderGroup(); });
 $("#closeDrawer").addEventListener("click", function(){ setDrawer(false); });
 document.addEventListener("keydown", function(ev){ if (ev.key === "Escape" && !drawer.hidden) setDrawer(false); });
