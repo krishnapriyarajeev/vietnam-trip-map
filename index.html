@@ -370,9 +370,9 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
 
 <div class="app">
   <header class="head">
-    <p class="eyebrow">Trip planner · 3 friends · June–July 2027</p>
+    <p class="eyebrow">Trip planner · 3 friends · May–June 2027</p>
     <h1>Vietnam <span class="red">Pick Map</span></h1>
-    <p class="lede">24 places in 4 regions. Each one shows what it is famous for, how June–July weather treats it, and how to get there. Star the things you want to do. Claude builds the plan only from your stars.</p>
+    <p class="lede">24 places in 4 regions. Each one shows what it is famous for, how May–June weather treats it, and how to get there. Star the things you want to do. Claude builds the plan only from your stars.</p>
     <ol class="steps">
       <li>Tap a pin or a place below</li>
       <li>Star the activities you want</li>
@@ -389,7 +389,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
       <li><span class="sw" style="--rc:var(--central)"></span>Central</li>
       <li><span class="sw" style="--rc:var(--coast)"></span>Coast &amp; Highlands</li>
       <li><span class="sw" style="--rc:var(--south)"></span>South</li>
-      <li><span class="lg-pulse"></span>Pulse: great weather in Jun–Jul</li>
+      <li><span class="lg-pulse"></span>Pulse: great weather in May–Jun</li>
       <li><span class="lg-gold"></span>You starred something here</li>
       <li><span class="lg-line"></span>Road route</li>
       <li><span class="lg-line" style="border-top:2px solid var(--road)"></span>Main roads</li>
@@ -432,7 +432,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
     </section>
 
     <div class="notes">
-      <p>Weather notes show the usual June–July pattern, not a forecast. Hoi An lantern nights in 2027: 19 May, 18 June and 17 July. Da Nang fireworks festival 2027 dates are not out yet; in 2026 it ran from 30 May to 11 July.</p>
+      <p>Weather notes show the usual May–June pattern, not a forecast. Hoi An lantern nights in 2027: 19 May and 18 June. Da Nang fireworks festival 2027 dates are not out yet; in 2026 it ran from 30 May to 11 July. Avoid 30 April to 3 May if you can: it is a national holiday weekend, so it is crowded and prices rise.</p>
       <p>Photos come from Wikimedia Commons. Tap a photo to see who took it and its license.</p>
       <p>Roads: Natural Earth. Road routes and activity spots: © OpenStreetMap contributors (OSRM, Nominatim).</p>
       <p>Road routes follow real roads. Flight lines show connections only. Times are typical and can change with traffic and weather.</p>
@@ -563,17 +563,17 @@ function extraHtml(e, cls){
          (e.wh ? '<span class="' + cls + '"><b>When</b>' + esc(e.wh) + '</span>' : '');
 }
 var TAGNAME = {}; TAGS.forEach(function(t){ TAGNAME[t[0]] = t[1]; });
-var WX = { great:["Great in Jun–Jul","sun"], good:["Good in Jun–Jul","suncloud"], mixed:["Mixed in Jun–Jul","rain"], poor:["Poor in Jun–Jul","storm"] };
+var WX = { great:["Great in May–Jun","sun"], good:["Good in May–Jun","suncloud"], mixed:["Mixed in May–Jun","rain"], poor:["Poor in May–Jun","storm"] };
 
 var REGIONS = [
   { id:"north", name:"North", hub:"Hub airport: Hanoi (HAN)", box:[102.7,19.85,108.1,23.55],
-    wx:"Hot (33–36°C), humid and rainy. The rice terraces are at their greenest. Storms can cancel bay cruises and close mountain roads." },
+    wx:"Hot (33–36°C) and humid. May is drier. Rain builds in June, when storms can cancel bay cruises and close mountain roads. Tam Coc rice turns gold in late May." },
   { id:"central", name:"Central", hub:"Airports: Da Nang (DAD), Hue (HUI), Dong Hoi (VDH), Quy Nhon (UIH)", box:[105.9,13.5,109.6,18.0],
-    wx:"The best region for June–July. Dry, sunny and hot (32–38°C), with a calm sea for boats and diving." },
+    wx:"The best region for May–June. Dry, sunny and hot (32–38°C), with a calm sea for boats and diving." },
   { id:"coast", name:"Coast & Highlands", hub:"Airports: Nha Trang (CXR), Da Lat (DLI)", box:[107.4,10.6,109.6,12.7],
     wx:"The coast is dry and the sea is calm, so diving is good. The hills around Da Lat are cool (17–24°C), with rain most afternoons." },
   { id:"south", name:"South", hub:"Hub airport: Ho Chi Minh City (SGN)", box:[103.5,8.4,107.9,11.8],
-    wx:"Rainy season: hot (32–34°C), with a heavy shower most afternoons, often for about an hour. The Mekong has fruit season. Phu Quoc has rough sea." }
+    wx:"The rainy season starts in May: hot (32–34°C), with a heavy shower most afternoons, often for about an hour. Mekong fruit is coming into season. Phu Quoc has rough sea." }
 ];
 var RBY = {}; REGIONS.forEach(function(r){ RBY[r.id] = r; });
 
@@ -581,7 +581,7 @@ var RBY = {}; REGIONS.forEach(function(r){ RBY[r.id] = r; });
 var PLACES = [
  { id:"hanoi", r:"north", name:"Hanoi", vn:"Hà Nội", lat:21.028, lon:105.852, lab:"l", n:[1,2], wx:"mixed",
    famous:"The capital. Old Quarter street food, beer corners, lakes and coffee culture.",
-   wxNote:"34–36°C and humid, with heavy afternoon storms. Walk the streets in the evening.",
+   wxNote:"Hot and humid, often 33–36°C. June has more heavy storms than May. Walk the streets in the evening.",
    access:"International airport (HAN). Most direct flights from India land here or in Ho Chi Minh City.",
    exps:[
     {id:"h-food", t:"Old Quarter street-food walk", d:"Bún chả, phở, bánh mì and egg coffee. Go at night with a local guide or on your own.", g:"food", w:1},
@@ -617,28 +617,28 @@ var PLACES = [
     {id:"nb-bike", t:"Cycle the rice-field lanes", d:"Flat, quiet lanes between the peaks.", g:"adventure chill"},
     {id:"nb-hoalu", t:"Hoa Lu, the old capital", d:"Temples of Vietnam's 10th-century capital.", g:"culture"},
     {id:"nb-food", t:"Goat meat and crispy burnt rice", d:"Thịt dê (goat meat) and cơm cháy (crispy burnt rice) are Ninh Binh's two famous dishes.", g:"food"},
-    {id:"nb-goldfest", t:"Tam Coc Golden Season Festival", d:"Held when the Tam Cốc rice turns gold. Product parades, folk songs and farm-life shows beside the Ngô Đồng River.", g:"festival nature photo", wh:"Usually late May to early June (2026: 23–31 May), so it may end before you arrive.", f:"check"},
+    {id:"nb-goldfest", t:"Tam Coc Golden Season Festival", d:"Held when the Tam Cốc rice turns gold. Product parades, folk songs and farm-life shows beside the Ngô Đồng River.", g:"festival nature photo", wh:"Usually late May to early June (2026: 23–31 May). 2027 dates not out yet.", f:"check"},
     {id:"nb-lotus", t:"Hang Mua lotus pond", d:"A lotus pond below Mua Cave, in bloom from late May to August and full in June. Go at 5 to 8 am. Entry was 100,000 VND in 2025.", g:"nature photo", wh:"Late May to August, full bloom in June. Go at 05:00–08:00."},
     {id:"nb-baidinh", t:"Bái Đính Pagoda", d:"The largest Buddhist temple complex in Vietnam, with a 10 m bronze Buddha. Entry is free. An electric cart is 30,000 VND each way.", g:"culture photo", wh:"Daily, about 06:00–18:00. Allow 2–3 hours."}
  ]},
  { id:"halong", r:"north", name:"Ha Long & Lan Ha Bay", short:"Ha Long Bay", vn:"Vịnh Hạ Long", lat:20.86, lon:107.1, lab:"r", n:[1,2], wx:"mixed",
    famous:"UNESCO bay with about 1,600 limestone islands. Overnight cruises and kayaks.",
-   wxNote:"Cruises run and the sea is warm, but storms can cancel trips at short notice. Storm season starts in June.",
+   wxNote:"Cruises run and the sea is warm. May is usually drier. Storm season starts in June and can cancel trips at short notice.",
    access:"From Hanoi: about 150 km to Ha Long, 2.5 h on the expressway.",
    exps:[
     {id:"hl-cruise", t:"Overnight cruise in Lan Ha Bay", d:"Quieter than Ha Long Bay, with more swim and kayak stops. Sailings stop in storm warnings, so book a flexible fare.", g:"water nature chill"},
-    {id:"hl-kayak", t:"Kayak into lagoons and caves", d:"Paddle under rock arches into hidden lagoons. Trips stop in storm warnings, and June to August is storm season.", g:"adventure water"},
+    {id:"hl-kayak", t:"Kayak into lagoons and caves", d:"Paddle under rock arches into hidden lagoons. Trips stop in storm warnings, which are more likely in June than May.", g:"adventure water"},
     {id:"hl-climb", t:"Rock climbing on sea cliffs", d:"Guided climbs on Lan Ha's limestone, for beginners too.", g:"adventure", f:"check"},
     {id:"hl-catba", t:"Cat Ba National Park hike", d:"A 2.5 km jungle trail to the Ngự Lâm peak lookout, 45 to 60 minutes up. Entry about 80,000 VND. June has leeches and rain.", g:"adventure nature"},
     {id:"hl-cave", t:"Sung Sot (Surprise) Cave", d:"One of the biggest caves in the bay.", g:"nature"},
     {id:"hl-bars", t:"Cat Ba town bars", d:"A small, lively bar street by the harbour.", g:"night"},
-    {id:"hl-quanlan", t:"Quan Lan Festival, boat races", d:"Two village teams stage a mock battle and a rowing race on Quan Lạn island. The main day is the 18th of the 6th lunar month.", g:"festival culture", wh:"About 13–22 July 2027, main day 21 July (lunar dates, not yet announced)."},
+    {id:"hl-quanlan", t:"Quan Lan Festival, boat races", d:"Two village teams stage a mock battle and a rowing race on Quan Lạn island. The main day is the 18th of the 6th lunar month.", g:"festival culture", wh:"About 13–22 July 2027, main day 21 July (lunar dates, not yet announced).", f:"off"},
     {id:"hl-vuifest", t:"VUI-Fest Ha Long night show", d:"Bai Chay night festival with food stalls, DJs and a 9 pm light and fireworks show. The show ticket is 50,000 VND.", g:"festival night food", wh:"Show at 21:00 nightly since April 2026. Check that it still runs in 2027.", f:"check"},
     {id:"hl-f-gocbang", t:"Gốc Bàng bánh cuốn chả mực", d:"A street stall in Hồng Gai for steamed rice rolls with squid cake, Ha Long's signature dish. About 40,000 to 50,000 VND.", g:"food", tr:"Bánh cuốn chả mực (steamed rice rolls with hand-pounded squid cake); buy chả mực to take home", wh:"Alley 1, Nhà Hát Street, Hồng Gai. Opening hours not confirmed."}
  ]},
  { id:"sapa", r:"north", name:"Sapa", vn:"Sa Pa", lat:22.336, lon:103.844, lab:"l", n:[2,3], wx:"mixed",
    famous:"Rice terraces, hill-tribe homestays, and Fansipan, the highest peak in Indochina (3,143 m).",
-   wxNote:"Rainy season. The terraces are very green, but clouds often hide the views. Cool, 18–25°C.",
+   wxNote:"The terraces fill with water, then turn green. Rain builds from May to June, and clouds can hide the views. Cool, 18–25°C.",
    access:"From Hanoi: 315 km, about 5.5 h by bus, or a night train to Lao Cai and 1 h by road.",
    exps:[
     {id:"sp-trek", t:"Trek the Muong Hoa valley", d:"1–2 days through rice terraces and villages, with a Hmong guide.", g:"adventure nature"},
@@ -651,10 +651,10 @@ var PLACES = [
  ]},
  { id:"hagiang", r:"north", name:"Ha Giang Loop", vn:"Hà Giang", lat:23.2, lon:105.35, lab:"r", n:[3,4], wx:"mixed",
    famous:"Vietnam's most famous motorbike loop: Ma Pi Leng Pass, a karst plateau and the Nho Que River.",
-   wxNote:"Very green, with rain. Landslides can close roads after storms. Go with an experienced driver.",
+   wxNote:"Green, with rain that builds in June. Landslides can close roads after storms. Go with an experienced driver.",
    access:"From Hanoi: 285 km, 6–7 h by sleeper bus. The loop itself is about 390 km.",
    exps:[
-    {id:"hg-loop", t:"3–4 day motorbike loop with an easy rider", d:"A local driver rides, you sit behind. Foreigners may need a border permit (about 250,000 VND). June to August is wet and slippery.", g:"adventure nature", w:1},
+    {id:"hg-loop", t:"3–4 day motorbike loop with an easy rider", d:"A local driver rides, you sit behind. Foreigners may need a border permit (about 250,000 VND). Roads get wetter and more slippery from June.", g:"adventure nature", w:1},
     {id:"hg-mpl", t:"Ma Pi Leng Pass", d:"A cliff road high above a deep green canyon.", g:"nature photo"},
     {id:"hg-boat", t:"Boat on the Nho Que River", d:"About 250,000 VND for a boat through Tu San, one of the deepest canyons in Southeast Asia. Go when it is not crowded.", g:"nature water"},
     {id:"hg-party", t:"Homestay nights with the group", d:"Dinner, karaoke and corn wine with riders from other groups.", g:"night culture"},
@@ -665,25 +665,25 @@ var PLACES = [
  ]},
  { id:"mucangchai", r:"north", name:"Mu Cang Chai", vn:"Mù Cang Chải", lat:21.85, lon:104.09, lab:"l", minor:1, n:[1,2], wx:"mixed",
    famous:"The most dramatic rice terraces in Vietnam, and paragliding at Khau Pha Pass.",
-   wxNote:"In June the terraces fill with water and shine like mirrors. Golden rice comes in late September.",
+   wxNote:"From late May to mid June the terraces fill with water and shine like mirrors. Golden rice comes in late September.",
    access:"From Hanoi: 285 km, 6–7 h by road.",
    exps:[
-    {id:"mcc-terraces", t:"Walk the La Pan Tan terraces", d:"Flooded mirror terraces from late May to mid June, then deep green in July. La Pán Tẩn and Mam Xoi are the main viewpoints.", g:"nature photo"},
-    {id:"mcc-para", t:"Paraglide at Khau Pha Pass", d:"The main season is September–October. Ask the operators about June.", g:"adventure", f:"check"},
-    {id:"mcc-goldfest", t:"Mu Cang Chai Golden Season Festival", d:"Late September rice harvest, with a paragliding festival over the golden terraces. Not possible in June or July.", g:"festival adventure photo", wh:"Late September to October.", f:"off"}
+    {id:"mcc-terraces", t:"Walk the La Pan Tan terraces", d:"Flooded mirror terraces from late May to mid June, then green. La Pán Tẩn and Mam Xoi are the main viewpoints.", g:"nature photo"},
+    {id:"mcc-para", t:"Paraglide at Khau Pha Pass", d:"The main season is September–October. Ask the operators about May or June.", g:"adventure", f:"check"},
+    {id:"mcc-goldfest", t:"Mu Cang Chai Golden Season Festival", d:"Late September rice harvest, with a paragliding festival over the golden terraces. Not possible in May or June.", g:"festival adventure photo", wh:"Late September to October.", f:"off"}
  ]},
  { id:"puluong", r:"north", name:"Pu Luong", vn:"Pù Luông", lat:20.47, lon:105.17, lab:"l", minor:1, n:[2,2], wx:"good",
    famous:"A quiet nature reserve: bamboo homestays, rice terraces and water wheels.",
    wxNote:"Green and fresh, with some rain.",
    access:"From Hanoi: 140 km, about 3.5 h by road.",
    exps:[
-    {id:"pl-trek", t:"Trek between Thai villages", d:"Easy village trails past terraces and water wheels. July is wet and slippery, so June is the safer month.", g:"adventure nature"},
+    {id:"pl-trek", t:"Trek between Thai villages", d:"Easy village trails past terraces and water wheels. Both May and June work. Paths get slippery after rain.", g:"adventure nature"},
     {id:"pl-stay", t:"Bamboo eco-lodge with a pool", d:"Slow days with a view over the valley.", g:"chill"},
     {id:"pl-ride", t:"Scooter the valley road", d:"A quiet road with very little traffic.", g:"adventure chill"}
  ]},
  { id:"bangioc", r:"north", name:"Ban Gioc Waterfall", short:"Ban Gioc Falls", vn:"Thác Bản Giốc", lat:22.855, lon:106.723, lab:"r", minor:1, n:[2,3], wx:"good",
    famous:"The biggest waterfall in Vietnam, on the China border.",
-   wxNote:"The rainy season gives the strongest flow. June–September is the time to see it full.",
+   wxNote:"The flow builds with the rain. It is fullest from June to September, so June beats May here.",
    access:"From Hanoi: 310 km, 6–7 h by road. Best on a 2–3 day Cao Bang loop.",
    exps:[
     {id:"bg-raft", t:"Bamboo raft to the foot of the falls", d:"Feel the spray from the biggest waterfall in Vietnam.", g:"nature water"},
@@ -736,11 +736,11 @@ var PLACES = [
     {id:"hv-elephant", t:"Elephant Springs", d:"A jungle stream with rock pools for a swim. Busy at weekends, so go on a weekday morning.", g:"nature water"}
  ]},
  { id:"danang", r:"central", name:"Da Nang", vn:"Đà Nẵng", lat:16.054, lon:108.22, lab:"ru", n:[2,3], wx:"great",
-   famous:"Beach city with nightlife, Ba Na Hills, and the fireworks festival in June–July.",
+   famous:"Beach city with nightlife, Ba Na Hills, and the summer fireworks festival.",
    wxNote:"Calm sea and sun. Surf season is September–March only.",
    access:"International airport (DAD). The main hub for the centre.",
    exps:[
-    {id:"dn-fire", t:"International Fireworks Festival", d:"Saturday night shows. The 2026 edition ran 30 May to 11 July. Seats 1 to 4 million VND. 2027 dates not out yet.", g:"festival night", w:1},
+    {id:"dn-fire", t:"International Fireworks Festival", d:"Saturday night shows. The 2026 edition ran 30 May to 11 July. Seats 1 to 4 million VND.", g:"festival night", wh:"Official 2027 dates are not out yet. Travel listings suggest 29 May to 10 July, with shows on Saturdays.", w:1},
     {id:"dn-ironman", t:"Watch IRONMAN 70.3 Da Nang", d:"A 1.9 km sea swim, 90 km bike ride and 21.1 km run. Watch from the beachfront, and expect road closures that morning.", g:"festival adventure", wh:"Listed for Sunday 9 May 2027, early morning. In 2026 the race base was East Sea Park; the 2027 course is not confirmed.", f:"check"},
     {id:"dn-bana", t:"Ba Na Hills", d:"Cable car, the Golden Bridge held by giant hands, and an alpine coaster.", g:"adventure photo", w:1},
     {id:"dn-sontra", t:"Son Tra peninsula", d:"See rare red-shanked douc langurs and the Lady Buddha.", g:"nature", w:1},
@@ -766,7 +766,7 @@ var PLACES = [
    wxNote:"Hot and dry. The old town is best before 08:00 and after 17:00.",
    access:"From Da Nang airport: 30 km, about 45 min.",
    exps:[
-    {id:"ha-lantern", t:"Lantern Festival (full-moon night)", d:"Lights go down, lanterns go up, and candles float on the river. 19 May, 18 June and 17 July 2027.", g:"festival chill culture", w:1},
+    {id:"ha-lantern", t:"Lantern Festival (full-moon night)", d:"Lights go down, lanterns go up, and candles float on the river. 19 May and 18 June 2027.", g:"festival chill culture", w:1},
     {id:"ha-old", t:"Old town at sunrise", d:"Empty streets and yellow walls before 08:00.", g:"culture chill photo", w:1},
     {id:"ha-cafes", t:"Cafe hopping", d:"Rooftop cafes, coconut coffee and quiet courtyards.", g:"cafe chill", w:1},
     {id:"ha-boat", t:"Candle-lit river boat", d:"Float a lantern on the Thu Bon River at dusk.", g:"chill"},
@@ -788,7 +788,7 @@ var PLACES = [
  ]},
  { id:"cham", r:"central", name:"Cham Islands", vn:"Cù Lao Chàm", lat:15.95, lon:108.51, lab:"r", minor:1, n:[0,1], wx:"great",
    famous:"A marine reserve 18 km off Hoi An. Snorkel and dive on coral reefs.",
-   wxNote:"Boats run from March to September. June–August is the calmest time.",
+   wxNote:"Boats run from March to September. The sea is calmest from June.",
    access:"From Hoi An: 20–30 min by speedboat from Cua Dai.",
    exps:[
     {id:"ch-snorkel", t:"Snorkel on the coral reefs", d:"Reef fish, corals and clear water.", g:"water nature", w:1},
@@ -797,7 +797,7 @@ var PLACES = [
  ]},
  { id:"lyson", r:"central", name:"Ly Son Island", short:"Ly Son", vn:"Đảo Lý Sơn", lat:15.38, lon:109.12, lab:"r", minor:1, n:[1,2], wx:"great",
    famous:"A volcanic island with crater views, garlic fields and clear water.",
-   wxNote:"Calm sea in summer, so the boats run.",
+   wxNote:"Calm sea in May and June, so the boats run.",
    access:"From Da Nang: 145 km (about 2.5 h) to Sa Ky port, then 30 min by speedboat.",
    exps:[
     {id:"ls-crater", t:"Thoi Loi crater and To Vo rock arch", d:"Volcano views and a sunset arch.", g:"nature adventure"},
@@ -827,7 +827,7 @@ var PLACES = [
     {id:"nt-mud", t:"Hot mineral mud bath", d:"Mud and hot-spring pools.", g:"chill"},
     {id:"nt-ponagar", t:"Po Nagar towers", d:"Cham temples still in use today.", g:"culture"},
     {id:"nt-night", t:"Beach bars and night market", d:"The busiest night scene on the coast.", g:"night food"},
-    {id:"nt-seafest", t:"Nha Trang Sea Festival", d:"Beach festival with a street carnival, concerts and fireworks. 2026 edition: 17-19 Jul. 2027 dates are not out yet.", g:"festival night", wh:"June or July in recent years (2026: 17–19 July). 2027 dates not out yet.", f:"check"},
+    {id:"nt-seafest", t:"Nha Trang Sea Festival", d:"Beach festival with a street carnival, concerts and fireworks. 2026 edition: 17-19 Jul. 2027 dates are not out yet.", g:"festival night", wh:"June or July in recent years (2026: 17–19 July). 2027 dates not out yet, and it may fall in July, after your trip.", f:"check"},
     {id:"nt-yensao", t:"Salanganes' Nest Festival, Hon Noi", d:"Bird's nest harvesters honour the founders of their trade on an island about 20 km from Nha Trang. Ask a local tour office if visitors can join.", g:"festival culture", wh:"Expected 14 June 2027 (10th of the 5th lunar month). Visitor access is not confirmed.", f:"check"},
     {id:"nt-ponagar-fest", t:"Po Nagar (Tháp Bà) Festival", d:"Cham and Vietnamese festival at the towers, with robe changing, lantern release and folk shows. 26-29 Apr 2027.", g:"festival culture", wh:"26–29 April 2027 (20th–23rd day of the 3rd lunar month).", f:"off"},
     {id:"nt-honchong", t:"Hòn Chồng rocks", d:"Stacked granite boulders by the sea. Free and open all day. Best at sunrise or sunset, with cafes on the slope.", g:"photo nature chill", tr:"Cà phê phin (phin coffee) and fresh fruit juice at Hòn Chồng Cafe", wh:"Open all day, free. Best at sunrise or sunset."},
@@ -852,7 +852,7 @@ var PLACES = [
     {id:"dl-bars", t:"100 Roofs maze bar", d:"A maze of tunnels and stairs with a rooftop garden. Open until midnight. You must order a drink to go in.", g:"night"},
     {id:"dl-flowerfest", t:"Da Lat Flower Festival", d:"Big flower show with jazz and a street carnival, held in December every two years. 11th edition planned 19-31 Dec 2026.", g:"festival nature photo", wh:"December, every 2 years. The next one is likely in December 2028.", f:"off"},
     {id:"dl-flowerpark", t:"Da Lat Flower Park", d:"City garden by Xuân Hương Lake with giant flower arches and art displays. Roses, hydrangeas, lavender and orchids grow here.", g:"nature photo chill", wh:"Open daily, quietest in the morning. Hydrangeas bloom May–October."},
-    {id:"dl-hydrangea", t:"Trại Mát hydrangea fields", d:"Hillside hydrangea garden with photo stairs, about 2 ha. Season is May to October, so June-July is good. Ticket about 15,000-20,000 VND.", g:"nature photo", wh:"Blooms May–October. Open 07:00–17:00."},
+    {id:"dl-hydrangea", t:"Trại Mát hydrangea fields", d:"Hillside hydrangea garden with photo stairs, about 2 ha. Season is May to October, so May and June are good. Ticket about 15,000-20,000 VND.", g:"nature photo", wh:"Blooms May–October. Open 07:00–17:00."},
     {id:"dl-valley", t:"Valley of Love gardens", d:"Heart-shaped lake and flower gardens north of town. Entry about 30,000 VND. Best light at 08:00-10:00.", g:"nature photo chill", wh:"Best light at 08:00–10:00."},
     {id:"dl-caudat", t:"Cầu Đất tea hill", d:"Tea hills with wind turbines, a wooden bridge and a container cafe, 23 km out. Go at dawn for clouds. Entry is free.", g:"photo nature chill", wh:"Hill open 07:30–17:00. For clouds, be there at 05:30–06:30."},
     {id:"dl-linhphuoc", t:"Linh Phước (Bottle) Pagoda", d:"Pagoda covered in mosaic, with a 49 m dragon made of beer bottles. Free entry. Best after 15:30 for warm light.", g:"culture photo", wh:"About 08:00–17:00. Cover shoulders and knees. 8 km from town."},
@@ -876,9 +876,9 @@ var PLACES = [
     {id:"mn-red", t:"Sandboarding on the Red Dunes", d:"Best at sunset.", g:"adventure"},
     {id:"mn-fairy", t:"Fairy Stream walk", d:"Walk barefoot up a shallow stream past red rock.", g:"nature chill"},
     {id:"mn-fish", t:"Fishing village at dawn", d:"Colourful boats at the village entrance and a small morning market for fresh seafood. Go at dawn.", g:"culture"},
-    {id:"mn-kite", t:"Kitesurf lessons", d:"Wind is usually best Nov to Apr. June and July are lighter, so ask the school about wind before you book.", g:"water", f:"check"},
+    {id:"mn-kite", t:"Kitesurf lessons", d:"Wind is usually best Nov to Apr. May and June are lighter, so ask the school about wind before you book.", g:"water", f:"check"},
     {id:"mn-food", t:"Seafood on Bo Ke street", d:"Pick live seafood and they cook it. Try mực một nắng (sun-dried squid) on the Bờ Kè strip in Hàm Tiến.", g:"food"},
-    {id:"mn-cau-ngu", t:"Phan Thiet Whale (Cầu Ngư) Festival", d:"Fishermen's festival with a sea boat parade, lantern release and street food. 2026 ran 1-8 Aug. 2027 dates not out.", g:"festival culture", wh:"Early August in recent years (2026: 1–8 August). 2027 dates not out yet.", f:"check"},
+    {id:"mn-cau-ngu", t:"Phan Thiet Whale (Cầu Ngư) Festival", d:"Fishermen's festival with a sea boat parade, lantern release and street food. 2026 ran 1-8 Aug. 2027 dates not out.", g:"festival culture", wh:"Early August in recent years (2026: 1–8 August). 2027 dates not out yet.", f:"off"},
     {id:"mn-goicamai", t:"Gỏi cá mai Vân Anh", d:"Raw mai fish salad wrapped in rice paper, a Phan Thiết dish. Open about 09:00 to 21:45.", g:"food", tr:"Gỏi cá mai (mai fish salad), also cá trích (herring) and cá suốt", wh:"Daily 09:00–21:45. 19 Huỳnh Thúc Kháng."}
  ]},
  { id:"hcmc", r:"south", name:"Ho Chi Minh City", vn:"Sài Gòn", lat:10.776, lon:106.7, lab:"l", n:[2,2], wx:"mixed",
@@ -914,18 +914,18 @@ var PLACES = [
  ]},
  { id:"mekong", r:"south", name:"Mekong Delta", vn:"Cần Thơ · Bến Tre", lat:10.045, lon:105.747, lab:"l", n:[1,2], wx:"good",
    famous:"River life: floating markets, fruit orchards, canals and homestays.",
-   wxNote:"Rain most afternoons, but June–August is fruit season.",
+   wxNote:"Rain most afternoons. Fruit season starts in May and is fuller in June.",
    access:"From Ho Chi Minh City: 175 km to Can Tho, about 3.5 h.",
    exps:[
     {id:"mk-float", t:"Cai Rang floating market", d:"Boats sell fruit and noodle soup. Busiest about 5:30 to 7:30, so go at sunrise. It is smaller than in older photos.", g:"food culture", w:1},
     {id:"mk-canal", t:"Small boat through coconut canals", d:"Ben Tre's narrow green canals.", g:"nature chill"},
     {id:"mk-bike", t:"Cycle the orchard islands", d:"Stay in a homestay by the river.", g:"chill adventure"},
     {id:"mk-trasu", t:"Tra Su forest by boat", d:"A flooded cajuput forest near Chau Doc, seen by boat. Greenest when the water is high, from September to November.", g:"nature", f:"check"},
-    {id:"mk-fruit", t:"Fruit orchard lunch", d:"Durian, rambutan and mangosteen are in season.", g:"food"},
-    {id:"mk-bachuaxu", t:"Ba Chua Xu festival, Chau Doc", d:"UNESCO-listed festival at Sam Mountain with a bathing ceremony and a statue procession. Huge crowds. Ends on 1 June in 2027.", g:"festival culture", wh:"27 May–1 June 2027 (lunar dates), main day 30 May. It may end before you arrive.", f:"check"},
+    {id:"mk-fruit", t:"Fruit orchard lunch", d:"Durian, rambutan and mangosteen ripen together from June, with the first fruit in May.", g:"food"},
+    {id:"mk-bachuaxu", t:"Ba Chua Xu festival, Chau Doc", d:"UNESCO-listed festival at Sam Mountain with a bathing ceremony and a statue procession. Huge crowds. Ends on 1 June in 2027.", g:"festival culture", wh:"27 May–1 June 2027 (lunar dates), main day 30 May.", f:"check"},
     {id:"mk-okombok", t:"Ok Om Bok and Ngo boat races, Soc Trang", d:"Khmer moon festival with rowing races on the Maspero canal. Lanterns on the water at night. Held around November each year.", g:"festival culture", wh:"About 11–13 November 2027 (full moon of the 10th lunar month).", f:"off"},
     {id:"mk-lotus", t:"Dong Thap Muoi lotus fields", d:"Pink lotus fields with boat rides and wooden bridges. Lotus bloom from June to November. About 150 km from Ho Chi Minh City.", g:"nature photo", wh:"June to November. Go early in the morning."},
-    {id:"mk-sadec", t:"Sa Dec flower village", d:"The flower capital of the Mekong. Peak is December to January. In June to July expect only roses, orchids and bonsai.", g:"nature photo", wh:"Best from late December to January. In June–July, mainly roses and orchids.", f:"check"}
+    {id:"mk-sadec", t:"Sa Dec flower village", d:"The flower capital of the Mekong. Peak is December to January. In May and June expect only roses, orchids and bonsai.", g:"nature photo", wh:"Best from late December to January. In May–June, mainly roses and orchids.", f:"check"}
  ]},
  { id:"cattien", r:"south", name:"Cat Tien National Park", short:"Cat Tien", vn:"Cát Tiên", lat:11.42, lon:107.43, lab:"r", minor:1, n:[1,2], wx:"mixed",
    famous:"Lowland jungle with gibbons, a crocodile lake and night safaris.",
@@ -939,13 +939,13 @@ var PLACES = [
  ]},
  { id:"phuquoc", r:"south", name:"Phu Quoc", vn:"Phú Quốc", lat:10.23, lon:103.96, lab:"b", n:[3,3], wx:"poor",
    famous:"An island of beaches, a 7.9 km cable car over the sea, and sunset bars.",
-   wxNote:"Rainy season with rough sea on the west coast. Many boat trips stop. Best November–April.",
+   wxNote:"The rainy season starts, with rough sea on the west coast. June is wetter than May. Many boat trips stop. Best November–April.",
    access:"From Ho Chi Minh City: 1 h flight. From Hanoi: about 2 h 10 min.",
    exps:[
     {id:"pq-cable", t:"Hon Thom cable car", d:"7.9 km over the sea, the longest non-stop three-rope cable car. Ticket with park entry is about 850,000 VND.", g:"adventure"},
-    {id:"pq-snorkel", t:"Snorkel the An Thoi islands", d:"Best November–April. Many trips stop in June–July.", g:"water", w:1, f:"off"},
+    {id:"pq-snorkel", t:"Snorkel the An Thoi islands", d:"Best November–April. Many trips stop in the rainy season, from May.", g:"water", w:1, f:"off"},
     {id:"pq-sunset", t:"Sunset Town and Kiss Bridge", d:"An Italian-style town by the sea. The Kiss of the Sea show is about 21:00. Check if your ticket includes Kiss Bridge.", g:"chill photo"},
-    {id:"pq-beach", t:"Sao Beach", d:"White sand on the sheltered south-east coast. It is calmer than the west, but waves and rain are likely in June to July.", g:"water chill", f:"check"},
+    {id:"pq-beach", t:"Sao Beach", d:"White sand on the sheltered south-east coast. It is calmer than the west, but waves and rain are likely in May and June.", g:"water chill", f:"check"},
     {id:"pq-night", t:"Night market seafood", d:"The Bach Dang riverside market was cleared in 2026. A short stretch near 54 Nguyen Trai may remain. Check before you go.", g:"food night", f:"check"},
     {id:"pq-safari", t:"Vinpearl Safari", d:"An open-range zoo.", g:"nature"},
     {id:"pq-grandworld", t:"Grand World, the Venice of Phu Quoc", d:"A canal with gondolas, an Italian-style street, a night market and shows. Free to walk, open 24 hours. Dry season is best.", g:"photo night", wh:"Streets open all day. The Venice show is at about 20:30.", f:"check"},
@@ -1223,7 +1223,7 @@ var cap = $("#cap"), selected = null, capHidden = false;
 function overviewCaption(){
   cap.style.removeProperty("--rc"); cap.hidden = capHidden;
   cap.innerHTML = '<button class="cap-x" type="button" data-act="hide" aria-label="Hide this note">' + icon("close") + '</button><div class="cap-top"><span class="cap-reg">Vietnam · 4 regions · 24 places</span></div>' +
-    '<p>Tap a pin to see what the place is famous for. A <b>green pulse</b> means great weather in June–July. ' +
+    '<p>Tap a pin to see what the place is famous for. A <b>green pulse</b> means great weather in May–June. ' +
     (matchMedia("(pointer: coarse)").matches ? 'Pinch with two fingers to zoom.' : 'Scroll to zoom, drag to move.') + '</p>';
 }
 function placeCaption(p, step){
@@ -1346,10 +1346,10 @@ regionsEl.innerHTML = REGIONS.map(function(r){
         '<div class="ph"><h3 class="ptitle"><button class="pname" type="button" data-select="' + p.id + '" title="Show on the map"><span class="sw"></span><span class="pn">' + esc(p.name) + '</span><span class="vn" lang="vi">' + esc(p.vn) + '</span></button></h3>' +
         '<span class="wx wx-' + p.wx + '">' + icon(WX[p.wx][1]) + WX[p.wx][0] + '</span></div>' +
         '<p class="famous">' + esc(p.famous) + '</p>' +
-        '<dl class="meta"><div><dt>June–July</dt><dd>' + esc(p.wxNote) + '</dd></div><div><dt>Getting there</dt><dd>' + esc(p.access) + '</dd></div>' +
+        '<dl class="meta"><div><dt>May–June</dt><dd>' + esc(p.wxNote) + '</dd></div><div><dt>Getting there</dt><dd>' + esc(p.access) + '</dd></div>' +
         '<div><dt>Stay</dt><dd>' + nightsText(p.n) + '</dd></div></dl>' + routesHtml(p) +
         '<ul class="exps">' + p.exps.map(function(e){
-          var flags = (e.w ? '<span class="flag wish">On your list</span>' : '') + (e.f === "off" ? '<span class="flag off">Not in Jun–Jul</span>' : '') + (e.f === "check" ? '<span class="flag check">Unconfirmed</span>' : '');
+          var flags = (e.w ? '<span class="flag wish">On your list</span>' : '') + (e.f === "off" ? '<span class="flag off">Not in May–Jun</span>' : '') + (e.f === "check" ? '<span class="flag check">Unconfirmed</span>' : '');
           return '<li class="exp" data-exp="' + e.id + '"><button class="exp-btn" type="button" aria-pressed="false" data-pick="' + e.id + '">' +
             '<svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="' + ICON.star + '"/></svg>' +
             '<span class="exp-text"><span class="exp-t">' + esc(e.t) + '</span>' + flags + '<span class="exp-d">' + esc(e.d) + '</span>' + extraHtml(e, "exp-x") + '</span></button>' +
@@ -1748,7 +1748,7 @@ function buildKml(onlyStars){
     var exps = p.exps.filter(function(e){ return !onlyStars || mine.has(e.id); });
     if (onlyStars && !exps.length) return;
     keep[p.id] = true;
-    var desc = '<p>' + kx(p.famous) + '</p><p><b>June–July:</b> ' + kx(p.wxNote) + '</p><p><b>Getting there:</b> ' + kx(p.access) + '</p><p><b>Stay:</b> ' + kx(nightsText(p.n)) + '</p>' +
+    var desc = '<p>' + kx(p.famous) + '</p><p><b>May–June:</b> ' + kx(p.wxNote) + '</p><p><b>Getting there:</b> ' + kx(p.access) + '</p><p><b>Stay:</b> ' + kx(nightsText(p.n)) + '</p>' +
       '<p><b>' + (onlyStars ? "Our stars" : "Things to do") + ':</b><br>' + exps.map(function(e){ return (mine.has(e.id) ? "★ " : "• ") + kx(e.t); }).join("<br>") + '</p>';
     var media = p.exps.filter(function(e){ return PHOTOS[e.id] && PHOTOS[e.id].length; }).slice(0, 3).map(function(e){ return PHOTOS[e.id][0].l; });
     places += '<Placemark><name>' + kx(p.name) + '</name><description>' + cdata(desc) + '</description><styleUrl>#p-' + p.r + '</styleUrl>' + kmedia(media) +
